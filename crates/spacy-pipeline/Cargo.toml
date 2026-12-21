@@ -1,0 +1,16 @@
+[package]
+name = "spacy-pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+spacy-core = { workspace = true }
+spacy-strings = { workspace = true }
+spacy-tokenizer = { workspace = true }
+spacy-syntax = { workspace = true }
+spacy-nn = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+fancy-regex = { workspace = true }
+ndarray = { workspace = true }

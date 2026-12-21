@@ -1,0 +1,13 @@
+[package]
+name = "spacy-nn"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+spacy-strings = { workspace = true }
+ndarray = { workspace = true }
+ndarray-npy = { workspace = true }
+zip = { workspace = true }
+rmp = { workspace = true }
+serde_json = { workspace = true }

@@ -1,0 +1,742 @@
+[
+ {
+  "note": "tags only",
+  "words": [
+   "I",
+   "like",
+   "foxes",
+   "."
+  ],
+  "spaces": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "tags": [
+   "PRP",
+   "VBP",
+   "NNS",
+   "."
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "I",
+    "tag_": "PRP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "like",
+    "tag_": "VBP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "foxes",
+    "tag_": "NNS",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": ".",
+    "tag_": ".",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "I",
+    "tag_": "PRP",
+    "pos_": "PRON",
+    "lemma_": "I",
+    "morph_": "Case=Nom|Number=Sing|Person=1|PronType=Prs",
+    "dep_": ""
+   },
+   {
+    "text": "like",
+    "tag_": "VBP",
+    "pos_": "VERB",
+    "lemma_": "",
+    "morph_": "Tense=Pres|VerbForm=Fin",
+    "dep_": ""
+   },
+   {
+    "text": "foxes",
+    "tag_": "NNS",
+    "pos_": "NOUN",
+    "lemma_": "",
+    "morph_": "Number=Plur",
+    "dep_": ""
+   },
+   {
+    "text": ".",
+    "tag_": ".",
+    "pos_": "PUNCT",
+    "lemma_": "",
+    "morph_": "PunctType=Peri",
+    "dep_": ""
+   }
+  ]
+ },
+ {
+  "note": "proper nouns",
+  "words": [
+   "The",
+   "New",
+   "York",
+   "Times"
+  ],
+  "spaces": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "tags": [
+   "DT",
+   "NNP",
+   "NNP",
+   "NNP"
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "The",
+    "tag_": "DT",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "New",
+    "tag_": "NNP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "York",
+    "tag_": "NNP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "Times",
+    "tag_": "NNP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "The",
+    "tag_": "DT",
+    "pos_": "DET",
+    "lemma_": "",
+    "morph_": "Definite=Def|PronType=Art",
+    "dep_": ""
+   },
+   {
+    "text": "New",
+    "tag_": "NNP",
+    "pos_": "PROPN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": ""
+   },
+   {
+    "text": "York",
+    "tag_": "NNP",
+    "pos_": "PROPN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": ""
+   },
+   {
+    "text": "Times",
+    "tag_": "NNP",
+    "pos_": "PROPN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": ""
+   }
+  ]
+ },
+ {
+  "note": "verbs/adverbs",
+  "words": [
+   "running",
+   "quickly"
+  ],
+  "spaces": [
+   true,
+   false
+  ],
+  "tags": [
+   "VBG",
+   "RB"
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "running",
+    "tag_": "VBG",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "quickly",
+    "tag_": "RB",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "running",
+    "tag_": "VBG",
+    "pos_": "VERB",
+    "lemma_": "",
+    "morph_": "Aspect=Prog|Tense=Pres|VerbForm=Part",
+    "dep_": ""
+   },
+   {
+    "text": "quickly",
+    "tag_": "RB",
+    "pos_": "ADV",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ]
+ },
+ {
+  "note": "quotes",
+  "words": [
+   "'",
+   "Quoted",
+   "''",
+   "text",
+   "''"
+  ],
+  "spaces": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "tags": [
+   "``",
+   "NNP",
+   "''",
+   "NN",
+   "''"
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "'",
+    "tag_": "``",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "Quoted",
+    "tag_": "NNP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "''",
+    "tag_": "''",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "text",
+    "tag_": "NN",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "''",
+    "tag_": "''",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "'",
+    "tag_": "``",
+    "pos_": "PUNCT",
+    "lemma_": "",
+    "morph_": "PunctSide=Ini|PunctType=Quot",
+    "dep_": ""
+   },
+   {
+    "text": "Quoted",
+    "tag_": "NNP",
+    "pos_": "PROPN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": ""
+   },
+   {
+    "text": "''",
+    "tag_": "''",
+    "pos_": "PUNCT",
+    "lemma_": "",
+    "morph_": "PunctSide=Fin|PunctType=Quot",
+    "dep_": ""
+   },
+   {
+    "text": "text",
+    "tag_": "NN",
+    "pos_": "NOUN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": ""
+   },
+   {
+    "text": "''",
+    "tag_": "''",
+    "pos_": "PUNCT",
+    "lemma_": "",
+    "morph_": "PunctSide=Fin|PunctType=Quot",
+    "dep_": ""
+   }
+  ]
+ },
+ {
+  "note": "single",
+  "words": [
+   "New"
+  ],
+  "spaces": [
+   false
+  ],
+  "tags": [
+   "NNP"
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "New",
+    "tag_": "NNP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "New",
+    "tag_": "NNP",
+    "pos_": "PROPN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": ""
+   }
+  ]
+ },
+ {
+  "note": "with deps",
+  "words": [
+   "John",
+   "'s",
+   "car"
+  ],
+  "spaces": [
+   true,
+   true,
+   false
+  ],
+  "tags": [
+   "NNP",
+   "POS",
+   "NN"
+  ],
+  "deps": [
+   "nsubj",
+   "case",
+   "dobj"
+  ],
+  "before": [
+   {
+    "text": "John",
+    "tag_": "NNP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "nsubj"
+   },
+   {
+    "text": "'s",
+    "tag_": "POS",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "case"
+   },
+   {
+    "text": "car",
+    "tag_": "NN",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "dobj"
+   }
+  ],
+  "after": [
+   {
+    "text": "John",
+    "tag_": "NNP",
+    "pos_": "PROPN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": "nsubj"
+   },
+   {
+    "text": "'s",
+    "tag_": "POS",
+    "pos_": "PART",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "case"
+   },
+   {
+    "text": "car",
+    "tag_": "NN",
+    "pos_": "NOUN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": "dobj"
+   }
+  ]
+ },
+ {
+  "note": "full",
+  "words": [
+   "The",
+   "cat",
+   "sat",
+   "on",
+   "the",
+   "mat"
+  ],
+  "spaces": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "tags": [
+   "DT",
+   "NN",
+   "VBD",
+   "IN",
+   "DT",
+   "NN"
+  ],
+  "deps": [
+   "det",
+   "nsubj",
+   "ROOT",
+   "prep",
+   "det",
+   "pobj"
+  ],
+  "before": [
+   {
+    "text": "The",
+    "tag_": "DT",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "det"
+   },
+   {
+    "text": "cat",
+    "tag_": "NN",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "nsubj"
+   },
+   {
+    "text": "sat",
+    "tag_": "VBD",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "ROOT"
+   },
+   {
+    "text": "on",
+    "tag_": "IN",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "prep"
+   },
+   {
+    "text": "the",
+    "tag_": "DT",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "det"
+   },
+   {
+    "text": "mat",
+    "tag_": "NN",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "pobj"
+   }
+  ],
+  "after": [
+   {
+    "text": "The",
+    "tag_": "DT",
+    "pos_": "DET",
+    "lemma_": "",
+    "morph_": "Definite=Def|PronType=Art",
+    "dep_": "det"
+   },
+   {
+    "text": "cat",
+    "tag_": "NN",
+    "pos_": "NOUN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": "nsubj"
+   },
+   {
+    "text": "sat",
+    "tag_": "VBD",
+    "pos_": "VERB",
+    "lemma_": "",
+    "morph_": "Tense=Past|VerbForm=Fin",
+    "dep_": "ROOT"
+   },
+   {
+    "text": "on",
+    "tag_": "IN",
+    "pos_": "ADP",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": "prep"
+   },
+   {
+    "text": "the",
+    "tag_": "DT",
+    "pos_": "DET",
+    "lemma_": "",
+    "morph_": "Definite=Def|PronType=Art",
+    "dep_": "det"
+   },
+   {
+    "text": "mat",
+    "tag_": "NN",
+    "pos_": "NOUN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": "pobj"
+   }
+  ]
+ },
+ {
+  "note": "whitespace token",
+  "words": [
+   "  "
+  ],
+  "spaces": [
+   false
+  ],
+  "tags": [
+   "_SP"
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "  ",
+    "tag_": "_SP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "  ",
+    "tag_": "_SP",
+    "pos_": "SPACE",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ]
+ },
+ {
+  "note": "numbers+contraction",
+  "words": [
+   "3",
+   "cats",
+   "weren't"
+  ],
+  "spaces": [
+   true,
+   true,
+   false
+  ],
+  "tags": [
+   "CD",
+   "NNS",
+   "VBD"
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "3",
+    "tag_": "CD",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "cats",
+    "tag_": "NNS",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "weren't",
+    "tag_": "VBD",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "3",
+    "tag_": "CD",
+    "pos_": "NUM",
+    "lemma_": "",
+    "morph_": "NumType=Card",
+    "dep_": ""
+   },
+   {
+    "text": "cats",
+    "tag_": "NNS",
+    "pos_": "NOUN",
+    "lemma_": "",
+    "morph_": "Number=Plur",
+    "dep_": ""
+   },
+   {
+    "text": "weren't",
+    "tag_": "VBD",
+    "pos_": "VERB",
+    "lemma_": "",
+    "morph_": "Tense=Past|VerbForm=Fin",
+    "dep_": ""
+   }
+  ]
+ },
+ {
+  "note": "abbrev",
+  "words": [
+   "U.S.",
+   "banks"
+  ],
+  "spaces": [
+   true,
+   false
+  ],
+  "tags": [
+   "NNP",
+   "NNS"
+  ],
+  "deps": null,
+  "before": [
+   {
+    "text": "U.S.",
+    "tag_": "NNP",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   },
+   {
+    "text": "banks",
+    "tag_": "NNS",
+    "pos_": "",
+    "lemma_": "",
+    "morph_": "",
+    "dep_": ""
+   }
+  ],
+  "after": [
+   {
+    "text": "U.S.",
+    "tag_": "NNP",
+    "pos_": "PROPN",
+    "lemma_": "",
+    "morph_": "Number=Sing",
+    "dep_": ""
+   },
+   {
+    "text": "banks",
+    "tag_": "NNS",
+    "pos_": "NOUN",
+    "lemma_": "",
+    "morph_": "Number=Plur",
+    "dep_": ""
+   }
+  ]
+ }
+]

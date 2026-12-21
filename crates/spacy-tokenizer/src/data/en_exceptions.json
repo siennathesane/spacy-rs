@@ -1,0 +1,13328 @@
+{
+"\t": [
+[
+"\t",
+null
+]
+],
+"\n": [
+[
+"\n",
+null
+]
+],
+" ": [
+[
+" ",
+null
+]
+],
+"'": [
+[
+"'",
+null
+]
+],
+"''": [
+[
+"''",
+null
+]
+],
+"'Cause": [
+[
+"'Cause",
+"because"
+]
+],
+"'Cos": [
+[
+"'Cos",
+"because"
+]
+],
+"'Coz": [
+[
+"'Coz",
+"because"
+]
+],
+"'Cuz": [
+[
+"'Cuz",
+"because"
+]
+],
+"'S": [
+[
+"'S",
+"'s"
+]
+],
+"'bout": [
+[
+"'bout",
+"about"
+]
+],
+"'cause": [
+[
+"'cause",
+"because"
+]
+],
+"'cos": [
+[
+"'cos",
+"because"
+]
+],
+"'coz": [
+[
+"'coz",
+"because"
+]
+],
+"'cuz": [
+[
+"'cuz",
+"because"
+]
+],
+"'d": [
+[
+"'d",
+null
+]
+],
+"'em": [
+[
+"'em",
+"them"
+]
+],
+"'ll": [
+[
+"'ll",
+"will"
+]
+],
+"'nuff": [
+[
+"'nuff",
+"enough"
+]
+],
+"'re": [
+[
+"'re",
+"are"
+]
+],
+"'s": [
+[
+"'s",
+"'s"
+]
+],
+"(*_*)": [
+[
+"(*_*)",
+null
+]
+],
+"(-8": [
+[
+"(-8",
+null
+]
+],
+"(-:": [
+[
+"(-:",
+null
+]
+],
+"(-;": [
+[
+"(-;",
+null
+]
+],
+"(-_-)": [
+[
+"(-_-)",
+null
+]
+],
+"(._.)": [
+[
+"(._.)",
+null
+]
+],
+"(:": [
+[
+"(:",
+null
+]
+],
+"(;": [
+[
+"(;",
+null
+]
+],
+"(=": [
+[
+"(=",
+null
+]
+],
+"(>_<)": [
+[
+"(>_<)",
+null
+]
+],
+"(^_^)": [
+[
+"(^_^)",
+null
+]
+],
+"(o:": [
+[
+"(o:",
+null
+]
+],
+"(¬_¬)": [
+[
+"(¬_¬)",
+null
+]
+],
+"(ಠ_ಠ)": [
+[
+"(ಠ_ಠ)",
+null
+]
+],
+"(╯°□°）╯︵┻━┻": [
+[
+"(╯°□°）╯︵┻━┻",
+null
+]
+],
+")-:": [
+[
+")-:",
+null
+]
+],
+"):": [
+[
+"):",
+null
+]
+],
+"-_-": [
+[
+"-_-",
+null
+]
+],
+"-__-": [
+[
+"-__-",
+null
+]
+],
+"._.": [
+[
+"._.",
+null
+]
+],
+"0.0": [
+[
+"0.0",
+null
+]
+],
+"0.o": [
+[
+"0.o",
+null
+]
+],
+"0_0": [
+[
+"0_0",
+null
+]
+],
+"0_o": [
+[
+"0_o",
+null
+]
+],
+"10a.m.": [
+[
+"10",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"10am": [
+[
+"10",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"10p.m.": [
+[
+"10",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"10pm": [
+[
+"10",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"11a.m.": [
+[
+"11",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"11am": [
+[
+"11",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"11p.m.": [
+[
+"11",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"11pm": [
+[
+"11",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"12a.m.": [
+[
+"12",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"12am": [
+[
+"12",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"12p.m.": [
+[
+"12",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"12pm": [
+[
+"12",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"1a.m.": [
+[
+"1",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"1am": [
+[
+"1",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"1p.m.": [
+[
+"1",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"1pm": [
+[
+"1",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"2a.m.": [
+[
+"2",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"2am": [
+[
+"2",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"2p.m.": [
+[
+"2",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"2pm": [
+[
+"2",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"3a.m.": [
+[
+"3",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"3am": [
+[
+"3",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"3p.m.": [
+[
+"3",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"3pm": [
+[
+"3",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"4a.m.": [
+[
+"4",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"4am": [
+[
+"4",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"4p.m.": [
+[
+"4",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"4pm": [
+[
+"4",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"5a.m.": [
+[
+"5",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"5am": [
+[
+"5",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"5p.m.": [
+[
+"5",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"5pm": [
+[
+"5",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"6a.m.": [
+[
+"6",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"6am": [
+[
+"6",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"6p.m.": [
+[
+"6",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"6pm": [
+[
+"6",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"7a.m.": [
+[
+"7",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"7am": [
+[
+"7",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"7p.m.": [
+[
+"7",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"7pm": [
+[
+"7",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"8)": [
+[
+"8)",
+null
+]
+],
+"8-)": [
+[
+"8-)",
+null
+]
+],
+"8-D": [
+[
+"8-D",
+null
+]
+],
+"8D": [
+[
+"8D",
+null
+]
+],
+"8a.m.": [
+[
+"8",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"8am": [
+[
+"8",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"8p.m.": [
+[
+"8",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"8pm": [
+[
+"8",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+"9a.m.": [
+[
+"9",
+null
+],
+[
+"a.m.",
+"a.m."
+]
+],
+"9am": [
+[
+"9",
+null
+],
+[
+"am",
+"a.m."
+]
+],
+"9p.m.": [
+[
+"9",
+null
+],
+[
+"p.m.",
+"p.m."
+]
+],
+"9pm": [
+[
+"9",
+null
+],
+[
+"pm",
+"p.m."
+]
+],
+":'(": [
+[
+":'(",
+null
+]
+],
+":')": [
+[
+":')",
+null
+]
+],
+":'-(": [
+[
+":'-(",
+null
+]
+],
+":'-)": [
+[
+":'-)",
+null
+]
+],
+":(": [
+[
+":(",
+null
+]
+],
+":((": [
+[
+":((",
+null
+]
+],
+":(((": [
+[
+":(((",
+null
+]
+],
+":()": [
+[
+":()",
+null
+]
+],
+":)": [
+[
+":)",
+null
+]
+],
+":))": [
+[
+":))",
+null
+]
+],
+":)))": [
+[
+":)))",
+null
+]
+],
+":*": [
+[
+":*",
+null
+]
+],
+":-(": [
+[
+":-(",
+null
+]
+],
+":-((": [
+[
+":-((",
+null
+]
+],
+":-(((": [
+[
+":-(((",
+null
+]
+],
+":-)": [
+[
+":-)",
+null
+]
+],
+":-))": [
+[
+":-))",
+null
+]
+],
+":-)))": [
+[
+":-)))",
+null
+]
+],
+":-*": [
+[
+":-*",
+null
+]
+],
+":-/": [
+[
+":-/",
+null
+]
+],
+":-0": [
+[
+":-0",
+null
+]
+],
+":-3": [
+[
+":-3",
+null
+]
+],
+":->": [
+[
+":->",
+null
+]
+],
+":-D": [
+[
+":-D",
+null
+]
+],
+":-O": [
+[
+":-O",
+null
+]
+],
+":-P": [
+[
+":-P",
+null
+]
+],
+":-X": [
+[
+":-X",
+null
+]
+],
+":-]": [
+[
+":-]",
+null
+]
+],
+":-o": [
+[
+":-o",
+null
+]
+],
+":-p": [
+[
+":-p",
+null
+]
+],
+":-x": [
+[
+":-x",
+null
+]
+],
+":-|": [
+[
+":-|",
+null
+]
+],
+":-}": [
+[
+":-}",
+null
+]
+],
+":/": [
+[
+":/",
+null
+]
+],
+":0": [
+[
+":0",
+null
+]
+],
+":1": [
+[
+":1",
+null
+]
+],
+":3": [
+[
+":3",
+null
+]
+],
+":>": [
+[
+":>",
+null
+]
+],
+":D": [
+[
+":D",
+null
+]
+],
+":O": [
+[
+":O",
+null
+]
+],
+":P": [
+[
+":P",
+null
+]
+],
+":X": [
+[
+":X",
+null
+]
+],
+":]": [
+[
+":]",
+null
+]
+],
+":o": [
+[
+":o",
+null
+]
+],
+":o)": [
+[
+":o)",
+null
+]
+],
+":p": [
+[
+":p",
+null
+]
+],
+":x": [
+[
+":x",
+null
+]
+],
+":|": [
+[
+":|",
+null
+]
+],
+":}": [
+[
+":}",
+null
+]
+],
+":’(": [
+[
+":’(",
+null
+]
+],
+":’)": [
+[
+":’)",
+null
+]
+],
+":’-(": [
+[
+":’-(",
+null
+]
+],
+":’-)": [
+[
+":’-)",
+null
+]
+],
+";)": [
+[
+";)",
+null
+]
+],
+";-)": [
+[
+";-)",
+null
+]
+],
+";-D": [
+[
+";-D",
+null
+]
+],
+";D": [
+[
+";D",
+null
+]
+],
+";_;": [
+[
+";_;",
+null
+]
+],
+"<.<": [
+[
+"<.<",
+null
+]
+],
+"</3": [
+[
+"</3",
+null
+]
+],
+"<3": [
+[
+"<3",
+null
+]
+],
+"<33": [
+[
+"<33",
+null
+]
+],
+"<333": [
+[
+"<333",
+null
+]
+],
+"<space>": [
+[
+"<space>",
+null
+]
+],
+"=(": [
+[
+"=(",
+null
+]
+],
+"=)": [
+[
+"=)",
+null
+]
+],
+"=/": [
+[
+"=/",
+null
+]
+],
+"=3": [
+[
+"=3",
+null
+]
+],
+"=D": [
+[
+"=D",
+null
+]
+],
+"=[": [
+[
+"=[",
+null
+]
+],
+"=]": [
+[
+"=]",
+null
+]
+],
+"=|": [
+[
+"=|",
+null
+]
+],
+">.<": [
+[
+">.<",
+null
+]
+],
+">.>": [
+[
+">.>",
+null
+]
+],
+">:(": [
+[
+">:(",
+null
+]
+],
+">:o": [
+[
+">:o",
+null
+]
+],
+"><(((*>": [
+[
+"><(((*>",
+null
+]
+],
+"@_@": [
+[
+"@_@",
+null
+]
+],
+"Adm.": [
+[
+"Adm.",
+null
+]
+],
+"Ain't": [
+[
+"Ai",
+null
+],
+[
+"n't",
+"not"
+]
+],
+"Aint": [
+[
+"Ai",
+null
+],
+[
+"nt",
+"not"
+]
+],
+"Ain’t": [
+[
+"Ai",
+null
+],
+[
+"n’t",
+"not"
+]
+],
+"Ak.": [
+[
+"Ak.",
+"Alaska"
+]
+],
+"Ala.": [
+[
+"Ala.",
+"Alabama"
+]
+],
+"Apr.": [
+[
+"Apr.",
+"April"
+]
+],
+"Aren't": [
+[
+"Are",
+"are"
+],
+[
+"n't",
+"not"
+]
+],
+"Arent": [
+[
+"Are",
+"are"
+],
+[
+"nt",
+"not"
+]
+],
+"Aren’t": [
+[
+"Are",
+"are"
+],
+[
+"n’t",
+"not"
+]
+],
+"Ariz.": [
+[
+"Ariz.",
+"Arizona"
+]
+],
+"Ark.": [
+[
+"Ark.",
+"Arkansas"
+]
+],
+"Aug.": [
+[
+"Aug.",
+"August"
+]
+],
+"Bros.": [
+[
+"Bros.",
+null
+]
+],
+"C'mon": [
+[
+"C'm",
+"come"
+],
+[
+"on",
+null
+]
+],
+"C++": [
+[
+"C++",
+null
+]
+],
+"Calif.": [
+[
+"Calif.",
+"California"
+]
+],
+"Can't": [
+[
+"Ca",
+"can"
+],
+[
+"n't",
+"not"
+]
+],
+"Can't've": [
+[
+"Ca",
+"can"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Cannot": [
+[
+"Can",
+"can"
+],
+[
+"not",
+null
+]
+],
+"Cant": [
+[
+"Ca",
+"can"
+],
+[
+"nt",
+"not"
+]
+],
+"Cantve": [
+[
+"Ca",
+"can"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Can’t": [
+[
+"Ca",
+"can"
+],
+[
+"n’t",
+"not"
+]
+],
+"Can’t’ve": [
+[
+"Ca",
+"can"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Co.": [
+[
+"Co.",
+null
+]
+],
+"Colo.": [
+[
+"Colo.",
+"Colorado"
+]
+],
+"Conn.": [
+[
+"Conn.",
+"Connecticut"
+]
+],
+"Corp.": [
+[
+"Corp.",
+null
+]
+],
+"Could've": [
+[
+"Could",
+"could"
+],
+[
+"'ve",
+null
+]
+],
+"Couldn't": [
+[
+"Could",
+"could"
+],
+[
+"n't",
+"not"
+]
+],
+"Couldn't've": [
+[
+"Could",
+"could"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Couldnt": [
+[
+"Could",
+"could"
+],
+[
+"nt",
+"not"
+]
+],
+"Couldntve": [
+[
+"Could",
+"could"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Couldn’t": [
+[
+"Could",
+"could"
+],
+[
+"n’t",
+"not"
+]
+],
+"Couldn’t’ve": [
+[
+"Could",
+"could"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Couldve": [
+[
+"Could",
+"could"
+],
+[
+"ve",
+null
+]
+],
+"Could’ve": [
+[
+"Could",
+"could"
+],
+[
+"’ve",
+null
+]
+],
+"C’mon": [
+[
+"C’m",
+"come"
+],
+[
+"on",
+null
+]
+],
+"D.C.": [
+[
+"D.C.",
+null
+]
+],
+"Daren't": [
+[
+"Dare",
+"dare"
+],
+[
+"n't",
+"not"
+]
+],
+"Darent": [
+[
+"Dare",
+"dare"
+],
+[
+"nt",
+"not"
+]
+],
+"Daren’t": [
+[
+"Dare",
+"dare"
+],
+[
+"n’t",
+"not"
+]
+],
+"Dec.": [
+[
+"Dec.",
+"December"
+]
+],
+"Del.": [
+[
+"Del.",
+"Delaware"
+]
+],
+"Didn't": [
+[
+"Did",
+"do"
+],
+[
+"n't",
+"not"
+]
+],
+"Didn't've": [
+[
+"Did",
+"do"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Didnt": [
+[
+"Did",
+"do"
+],
+[
+"nt",
+"not"
+]
+],
+"Didntve": [
+[
+"Did",
+"do"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Didn’t": [
+[
+"Did",
+"do"
+],
+[
+"n’t",
+"not"
+]
+],
+"Didn’t’ve": [
+[
+"Did",
+"do"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Doesn't": [
+[
+"Does",
+"does"
+],
+[
+"n't",
+"not"
+]
+],
+"Doesn't've": [
+[
+"Does",
+"does"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Doesnt": [
+[
+"Does",
+"does"
+],
+[
+"nt",
+"not"
+]
+],
+"Doesntve": [
+[
+"Does",
+"does"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Doesn’t": [
+[
+"Does",
+"does"
+],
+[
+"n’t",
+"not"
+]
+],
+"Doesn’t’ve": [
+[
+"Does",
+"does"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Doin": [
+[
+"Doin",
+"doing"
+]
+],
+"Doin'": [
+[
+"Doin'",
+"doing"
+]
+],
+"Doin’": [
+[
+"Doin’",
+"doing"
+]
+],
+"Don't": [
+[
+"Do",
+"do"
+],
+[
+"n't",
+"not"
+]
+],
+"Don't've": [
+[
+"Do",
+"do"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Dont": [
+[
+"Do",
+"do"
+],
+[
+"nt",
+"not"
+]
+],
+"Dontve": [
+[
+"Do",
+"do"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Don’t": [
+[
+"Do",
+"do"
+],
+[
+"n’t",
+"not"
+]
+],
+"Don’t’ve": [
+[
+"Do",
+"do"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Dr.": [
+[
+"Dr.",
+null
+]
+],
+"E.G.": [
+[
+"E.G.",
+null
+]
+],
+"E.g.": [
+[
+"E.g.",
+null
+]
+],
+"Feb.": [
+[
+"Feb.",
+"February"
+]
+],
+"Fla.": [
+[
+"Fla.",
+"Florida"
+]
+],
+"Ga.": [
+[
+"Ga.",
+"Georgia"
+]
+],
+"Gen.": [
+[
+"Gen.",
+null
+]
+],
+"Goin": [
+[
+"Goin",
+"going"
+]
+],
+"Goin'": [
+[
+"Goin'",
+"going"
+]
+],
+"Goin’": [
+[
+"Goin’",
+"going"
+]
+],
+"Gonna": [
+[
+"Gon",
+"going"
+],
+[
+"na",
+"to"
+]
+],
+"Gotta": [
+[
+"Got",
+"got"
+],
+[
+"ta",
+"to"
+]
+],
+"Gov.": [
+[
+"Gov.",
+null
+]
+],
+"Hadn't": [
+[
+"Had",
+"have"
+],
+[
+"n't",
+"not"
+]
+],
+"Hadn't've": [
+[
+"Had",
+"have"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Hadnt": [
+[
+"Had",
+"have"
+],
+[
+"nt",
+"not"
+]
+],
+"Hadntve": [
+[
+"Had",
+"have"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Hadn’t": [
+[
+"Had",
+"have"
+],
+[
+"n’t",
+"not"
+]
+],
+"Hadn’t’ve": [
+[
+"Had",
+"have"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Hasn't": [
+[
+"Has",
+"has"
+],
+[
+"n't",
+"not"
+]
+],
+"Hasnt": [
+[
+"Has",
+"has"
+],
+[
+"nt",
+"not"
+]
+],
+"Hasn’t": [
+[
+"Has",
+"has"
+],
+[
+"n’t",
+"not"
+]
+],
+"Haven't": [
+[
+"Have",
+"have"
+],
+[
+"n't",
+"not"
+]
+],
+"Havent": [
+[
+"Have",
+"have"
+],
+[
+"nt",
+"not"
+]
+],
+"Haven’t": [
+[
+"Have",
+"have"
+],
+[
+"n’t",
+"not"
+]
+],
+"Havin": [
+[
+"Havin",
+"having"
+]
+],
+"Havin'": [
+[
+"Havin'",
+"having"
+]
+],
+"Havin’": [
+[
+"Havin’",
+"having"
+]
+],
+"He'd": [
+[
+"He",
+"he"
+],
+[
+"'d",
+"'d"
+]
+],
+"He'd've": [
+[
+"He",
+"he"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"He'll": [
+[
+"He",
+"he"
+],
+[
+"'ll",
+"will"
+]
+],
+"He'll've": [
+[
+"He",
+"he"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"He's": [
+[
+"He",
+"he"
+],
+[
+"'s",
+"'s"
+]
+],
+"Hed": [
+[
+"He",
+"he"
+],
+[
+"d",
+"'d"
+]
+],
+"Hedve": [
+[
+"He",
+"he"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Hellve": [
+[
+"He",
+"he"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Hes": [
+[
+"He",
+"he"
+],
+[
+"s",
+null
+]
+],
+"He’d": [
+[
+"He",
+"he"
+],
+[
+"’d",
+"'d"
+]
+],
+"He’d’ve": [
+[
+"He",
+"he"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"He’ll": [
+[
+"He",
+"he"
+],
+[
+"’ll",
+"will"
+]
+],
+"He’ll’ve": [
+[
+"He",
+"he"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"He’s": [
+[
+"He",
+"he"
+],
+[
+"’s",
+"'s"
+]
+],
+"How'd": [
+[
+"How",
+"how"
+],
+[
+"'d",
+"'d"
+]
+],
+"How'd've": [
+[
+"How",
+"how"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"How'd'y": [
+[
+"How",
+"how"
+],
+[
+"'d",
+null
+],
+[
+"'y",
+"you"
+]
+],
+"How'll": [
+[
+"How",
+"how"
+],
+[
+"'ll",
+"will"
+]
+],
+"How'll've": [
+[
+"How",
+"how"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"How're": [
+[
+"How",
+"how"
+],
+[
+"'re",
+"are"
+]
+],
+"How's": [
+[
+"How",
+"how"
+],
+[
+"'s",
+"'s"
+]
+],
+"How've": [
+[
+"How",
+"how"
+],
+[
+"'ve",
+null
+]
+],
+"Howd": [
+[
+"How",
+"how"
+],
+[
+"d",
+"'d"
+]
+],
+"Howdve": [
+[
+"How",
+"how"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Howll": [
+[
+"How",
+"how"
+],
+[
+"ll",
+"will"
+]
+],
+"Howllve": [
+[
+"How",
+"how"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Howre": [
+[
+"How",
+"how"
+],
+[
+"re",
+"are"
+]
+],
+"Hows": [
+[
+"How",
+"how"
+],
+[
+"s",
+null
+]
+],
+"Howve": [
+[
+"How",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"How’d": [
+[
+"How",
+"how"
+],
+[
+"’d",
+"'d"
+]
+],
+"How’d’ve": [
+[
+"How",
+"how"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"How’d’y": [
+[
+"How",
+"how"
+],
+[
+"’d",
+null
+],
+[
+"’y",
+"you"
+]
+],
+"How’ll": [
+[
+"How",
+"how"
+],
+[
+"’ll",
+"will"
+]
+],
+"How’ll’ve": [
+[
+"How",
+"how"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"How’re": [
+[
+"How",
+"how"
+],
+[
+"’re",
+"are"
+]
+],
+"How’s": [
+[
+"How",
+"how"
+],
+[
+"’s",
+"'s"
+]
+],
+"How’ve": [
+[
+"How",
+"how"
+],
+[
+"’ve",
+null
+]
+],
+"I'd": [
+[
+"I",
+"i"
+],
+[
+"'d",
+"'d"
+]
+],
+"I'd've": [
+[
+"I",
+"i"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"I'll": [
+[
+"I",
+"i"
+],
+[
+"'ll",
+"will"
+]
+],
+"I'll've": [
+[
+"I",
+"i"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"I'm": [
+[
+"I",
+"i"
+],
+[
+"'m",
+"am"
+]
+],
+"I'ma": [
+[
+"I",
+"i"
+],
+[
+"'m",
+"am"
+],
+[
+"a",
+"gonna"
+]
+],
+"I've": [
+[
+"I",
+"i"
+],
+[
+"'ve",
+"have"
+]
+],
+"I.E.": [
+[
+"I.E.",
+null
+]
+],
+"I.e.": [
+[
+"I.e.",
+null
+]
+],
+"Ia.": [
+[
+"Ia.",
+"Iowa"
+]
+],
+"Id": [
+[
+"I",
+"i"
+],
+[
+"d",
+"'d"
+]
+],
+"Id.": [
+[
+"Id.",
+"Idaho"
+]
+],
+"Idve": [
+[
+"I",
+"i"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Ill.": [
+[
+"Ill.",
+"Illinois"
+]
+],
+"Illve": [
+[
+"I",
+"i"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Im": [
+[
+"I",
+"i"
+],
+[
+"m",
+null
+]
+],
+"Ima": [
+[
+"I",
+"i"
+],
+[
+"m",
+"am"
+],
+[
+"a",
+"gonna"
+]
+],
+"Inc.": [
+[
+"Inc.",
+null
+]
+],
+"Ind.": [
+[
+"Ind.",
+"Indiana"
+]
+],
+"Isn't": [
+[
+"Is",
+"is"
+],
+[
+"n't",
+"not"
+]
+],
+"Isnt": [
+[
+"Is",
+"is"
+],
+[
+"nt",
+"not"
+]
+],
+"Isn’t": [
+[
+"Is",
+"is"
+],
+[
+"n’t",
+"not"
+]
+],
+"It'd": [
+[
+"It",
+"it"
+],
+[
+"'d",
+"'d"
+]
+],
+"It'd've": [
+[
+"It",
+"it"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"It'll": [
+[
+"It",
+"it"
+],
+[
+"'ll",
+"will"
+]
+],
+"It'll've": [
+[
+"It",
+"it"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"It's": [
+[
+"It",
+"it"
+],
+[
+"'s",
+"'s"
+]
+],
+"Itd": [
+[
+"It",
+"it"
+],
+[
+"d",
+"'d"
+]
+],
+"Itdve": [
+[
+"It",
+"it"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Itll": [
+[
+"It",
+"it"
+],
+[
+"ll",
+"will"
+]
+],
+"Itllve": [
+[
+"It",
+"it"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"It’d": [
+[
+"It",
+"it"
+],
+[
+"’d",
+"'d"
+]
+],
+"It’d’ve": [
+[
+"It",
+"it"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"It’ll": [
+[
+"It",
+"it"
+],
+[
+"’ll",
+"will"
+]
+],
+"It’ll’ve": [
+[
+"It",
+"it"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"It’s": [
+[
+"It",
+"it"
+],
+[
+"’s",
+"'s"
+]
+],
+"Ive": [
+[
+"I",
+"i"
+],
+[
+"ve",
+"have"
+]
+],
+"I’d": [
+[
+"I",
+"i"
+],
+[
+"’d",
+"'d"
+]
+],
+"I’d’ve": [
+[
+"I",
+"i"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"I’ll": [
+[
+"I",
+"i"
+],
+[
+"’ll",
+"will"
+]
+],
+"I’ll’ve": [
+[
+"I",
+"i"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"I’m": [
+[
+"I",
+"i"
+],
+[
+"’m",
+"am"
+]
+],
+"I’ma": [
+[
+"I",
+"i"
+],
+[
+"’m",
+"am"
+],
+[
+"a",
+"gonna"
+]
+],
+"I’ve": [
+[
+"I",
+"i"
+],
+[
+"’ve",
+"have"
+]
+],
+"Jan.": [
+[
+"Jan.",
+"January"
+]
+],
+"Jr.": [
+[
+"Jr.",
+null
+]
+],
+"Jul.": [
+[
+"Jul.",
+"July"
+]
+],
+"Jun.": [
+[
+"Jun.",
+"June"
+]
+],
+"Kan.": [
+[
+"Kan.",
+"Kansas"
+]
+],
+"Kans.": [
+[
+"Kans.",
+"Kansas"
+]
+],
+"Ky.": [
+[
+"Ky.",
+"Kentucky"
+]
+],
+"La.": [
+[
+"La.",
+"Louisiana"
+]
+],
+"Let's": [
+[
+"Let",
+"let"
+],
+[
+"'s",
+"us"
+]
+],
+"Let’s": [
+[
+"Let",
+"let"
+],
+[
+"’s",
+"us"
+]
+],
+"Lovin": [
+[
+"Lovin",
+"loving"
+]
+],
+"Lovin'": [
+[
+"Lovin'",
+"loving"
+]
+],
+"Lovin’": [
+[
+"Lovin’",
+"loving"
+]
+],
+"Ltd.": [
+[
+"Ltd.",
+null
+]
+],
+"Ma'am": [
+[
+"Ma'am",
+"madam"
+]
+],
+"Mar.": [
+[
+"Mar.",
+"March"
+]
+],
+"Mass.": [
+[
+"Mass.",
+"Massachusetts"
+]
+],
+"Mayn't": [
+[
+"May",
+"may"
+],
+[
+"n't",
+"not"
+]
+],
+"Mayn't've": [
+[
+"May",
+"may"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Maynt": [
+[
+"May",
+"may"
+],
+[
+"nt",
+"not"
+]
+],
+"Mayntve": [
+[
+"May",
+"may"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Mayn’t": [
+[
+"May",
+"may"
+],
+[
+"n’t",
+"not"
+]
+],
+"Mayn’t’ve": [
+[
+"May",
+"may"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Ma’am": [
+[
+"Ma’am",
+"madam"
+]
+],
+"Md.": [
+[
+"Md.",
+null
+]
+],
+"Messrs.": [
+[
+"Messrs.",
+null
+]
+],
+"Mich.": [
+[
+"Mich.",
+"Michigan"
+]
+],
+"Might've": [
+[
+"Might",
+"might"
+],
+[
+"'ve",
+null
+]
+],
+"Mightn't": [
+[
+"Might",
+"might"
+],
+[
+"n't",
+"not"
+]
+],
+"Mightn't've": [
+[
+"Might",
+"might"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Mightnt": [
+[
+"Might",
+"might"
+],
+[
+"nt",
+"not"
+]
+],
+"Mightntve": [
+[
+"Might",
+"might"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Mightn’t": [
+[
+"Might",
+"might"
+],
+[
+"n’t",
+"not"
+]
+],
+"Mightn’t’ve": [
+[
+"Might",
+"might"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Mightve": [
+[
+"Might",
+"might"
+],
+[
+"ve",
+null
+]
+],
+"Might’ve": [
+[
+"Might",
+"might"
+],
+[
+"’ve",
+null
+]
+],
+"Minn.": [
+[
+"Minn.",
+"Minnesota"
+]
+],
+"Miss.": [
+[
+"Miss.",
+"Mississippi"
+]
+],
+"Mo.": [
+[
+"Mo.",
+null
+]
+],
+"Mont.": [
+[
+"Mont.",
+null
+]
+],
+"Mr.": [
+[
+"Mr.",
+null
+]
+],
+"Mrs.": [
+[
+"Mrs.",
+null
+]
+],
+"Ms.": [
+[
+"Ms.",
+null
+]
+],
+"Mt.": [
+[
+"Mt.",
+"Mount"
+]
+],
+"Must've": [
+[
+"Must",
+"must"
+],
+[
+"'ve",
+null
+]
+],
+"Mustn't": [
+[
+"Must",
+"must"
+],
+[
+"n't",
+"not"
+]
+],
+"Mustn't've": [
+[
+"Must",
+"must"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Mustnt": [
+[
+"Must",
+"must"
+],
+[
+"nt",
+"not"
+]
+],
+"Mustntve": [
+[
+"Must",
+"must"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Mustn’t": [
+[
+"Must",
+"must"
+],
+[
+"n’t",
+"not"
+]
+],
+"Mustn’t’ve": [
+[
+"Must",
+"must"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Mustve": [
+[
+"Must",
+"must"
+],
+[
+"ve",
+null
+]
+],
+"Must’ve": [
+[
+"Must",
+"must"
+],
+[
+"’ve",
+null
+]
+],
+"N.C.": [
+[
+"N.C.",
+"North Carolina"
+]
+],
+"N.D.": [
+[
+"N.D.",
+"North Dakota"
+]
+],
+"N.H.": [
+[
+"N.H.",
+"New Hampshire"
+]
+],
+"N.J.": [
+[
+"N.J.",
+"New Jersey"
+]
+],
+"N.M.": [
+[
+"N.M.",
+"New Mexico"
+]
+],
+"N.Y.": [
+[
+"N.Y.",
+"New York"
+]
+],
+"Neb.": [
+[
+"Neb.",
+"Nebraska"
+]
+],
+"Nebr.": [
+[
+"Nebr.",
+"Nebraska"
+]
+],
+"Needn't": [
+[
+"Need",
+"need"
+],
+[
+"n't",
+"not"
+]
+],
+"Needn't've": [
+[
+"Need",
+"need"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Neednt": [
+[
+"Need",
+"need"
+],
+[
+"nt",
+"not"
+]
+],
+"Needntve": [
+[
+"Need",
+"need"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Needn’t": [
+[
+"Need",
+"need"
+],
+[
+"n’t",
+"not"
+]
+],
+"Needn’t’ve": [
+[
+"Need",
+"need"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Nev.": [
+[
+"Nev.",
+"Nevada"
+]
+],
+"Not've": [
+[
+"Not",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Nothin": [
+[
+"Nothin",
+"nothing"
+]
+],
+"Nothin'": [
+[
+"Nothin'",
+"nothing"
+]
+],
+"Nothin’": [
+[
+"Nothin’",
+"nothing"
+]
+],
+"Notve": [
+[
+"Not",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Not’ve": [
+[
+"Not",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Nov.": [
+[
+"Nov.",
+"November"
+]
+],
+"Nuthin": [
+[
+"Nuthin",
+"nothing"
+]
+],
+"Nuthin'": [
+[
+"Nuthin'",
+"nothing"
+]
+],
+"Nuthin’": [
+[
+"Nuthin’",
+"nothing"
+]
+],
+"O'clock": [
+[
+"O'clock",
+"o'clock"
+]
+],
+"O.O": [
+[
+"O.O",
+null
+]
+],
+"O.o": [
+[
+"O.o",
+null
+]
+],
+"O_O": [
+[
+"O_O",
+null
+]
+],
+"O_o": [
+[
+"O_o",
+null
+]
+],
+"Oct.": [
+[
+"Oct.",
+"October"
+]
+],
+"Okla.": [
+[
+"Okla.",
+"Oklahoma"
+]
+],
+"Ol": [
+[
+"Ol",
+"old"
+]
+],
+"Ol'": [
+[
+"Ol'",
+"old"
+]
+],
+"Ol’": [
+[
+"Ol’",
+"old"
+]
+],
+"Ore.": [
+[
+"Ore.",
+"Oregon"
+]
+],
+"Oughtn't": [
+[
+"Ought",
+"ought"
+],
+[
+"n't",
+"not"
+]
+],
+"Oughtn't've": [
+[
+"Ought",
+"ought"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Oughtnt": [
+[
+"Ought",
+"ought"
+],
+[
+"nt",
+"not"
+]
+],
+"Oughtntve": [
+[
+"Ought",
+"ought"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Oughtn’t": [
+[
+"Ought",
+"ought"
+],
+[
+"n’t",
+"not"
+]
+],
+"Oughtn’t’ve": [
+[
+"Ought",
+"ought"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"O’clock": [
+[
+"O’clock",
+"o'clock"
+]
+],
+"Pa.": [
+[
+"Pa.",
+"Pennsylvania"
+]
+],
+"Ph.D.": [
+[
+"Ph.D.",
+null
+]
+],
+"Prof.": [
+[
+"Prof.",
+null
+]
+],
+"Rep.": [
+[
+"Rep.",
+null
+]
+],
+"Rev.": [
+[
+"Rev.",
+null
+]
+],
+"S.C.": [
+[
+"S.C.",
+"South Carolina"
+]
+],
+"Sen.": [
+[
+"Sen.",
+null
+]
+],
+"Sep.": [
+[
+"Sep.",
+"September"
+]
+],
+"Sept.": [
+[
+"Sept.",
+"September"
+]
+],
+"Shan't": [
+[
+"Sha",
+"shall"
+],
+[
+"n't",
+"not"
+]
+],
+"Shan't've": [
+[
+"Sha",
+"shall"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Shant": [
+[
+"Sha",
+"shall"
+],
+[
+"nt",
+"not"
+]
+],
+"Shantve": [
+[
+"Sha",
+"shall"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Shan’t": [
+[
+"Sha",
+"shall"
+],
+[
+"n’t",
+"not"
+]
+],
+"Shan’t’ve": [
+[
+"Sha",
+"shall"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"She'd": [
+[
+"She",
+"she"
+],
+[
+"'d",
+"'d"
+]
+],
+"She'd've": [
+[
+"She",
+"she"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"She'll": [
+[
+"She",
+"she"
+],
+[
+"'ll",
+"will"
+]
+],
+"She'll've": [
+[
+"She",
+"she"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"She's": [
+[
+"She",
+"she"
+],
+[
+"'s",
+"'s"
+]
+],
+"Shedve": [
+[
+"She",
+"she"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Shellve": [
+[
+"She",
+"she"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Shes": [
+[
+"She",
+"she"
+],
+[
+"s",
+null
+]
+],
+"She’d": [
+[
+"She",
+"she"
+],
+[
+"’d",
+"'d"
+]
+],
+"She’d’ve": [
+[
+"She",
+"she"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"She’ll": [
+[
+"She",
+"she"
+],
+[
+"’ll",
+"will"
+]
+],
+"She’ll’ve": [
+[
+"She",
+"she"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"She’s": [
+[
+"She",
+"she"
+],
+[
+"’s",
+"'s"
+]
+],
+"Should've": [
+[
+"Should",
+"should"
+],
+[
+"'ve",
+null
+]
+],
+"Shouldn't": [
+[
+"Should",
+"should"
+],
+[
+"n't",
+"not"
+]
+],
+"Shouldn't've": [
+[
+"Should",
+"should"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Shouldnt": [
+[
+"Should",
+"should"
+],
+[
+"nt",
+"not"
+]
+],
+"Shouldntve": [
+[
+"Should",
+"should"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Shouldn’t": [
+[
+"Should",
+"should"
+],
+[
+"n’t",
+"not"
+]
+],
+"Shouldn’t’ve": [
+[
+"Should",
+"should"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Shouldve": [
+[
+"Should",
+"should"
+],
+[
+"ve",
+null
+]
+],
+"Should’ve": [
+[
+"Should",
+"should"
+],
+[
+"’ve",
+null
+]
+],
+"Somethin": [
+[
+"Somethin",
+"something"
+]
+],
+"Somethin'": [
+[
+"Somethin'",
+"something"
+]
+],
+"Somethin’": [
+[
+"Somethin’",
+"something"
+]
+],
+"St.": [
+[
+"St.",
+null
+]
+],
+"Tenn.": [
+[
+"Tenn.",
+"Tennessee"
+]
+],
+"That'd": [
+[
+"That",
+"that"
+],
+[
+"'d",
+"'d"
+]
+],
+"That'd've": [
+[
+"That",
+"that"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"That'll": [
+[
+"That",
+"that"
+],
+[
+"'ll",
+"will"
+]
+],
+"That'll've": [
+[
+"That",
+"that"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"That's": [
+[
+"That",
+"that"
+],
+[
+"'s",
+"'s"
+]
+],
+"Thatd": [
+[
+"That",
+"that"
+],
+[
+"d",
+"'d"
+]
+],
+"Thatdve": [
+[
+"That",
+"that"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Thatll": [
+[
+"That",
+"that"
+],
+[
+"ll",
+"will"
+]
+],
+"Thatllve": [
+[
+"That",
+"that"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Thats": [
+[
+"That",
+"that"
+],
+[
+"s",
+null
+]
+],
+"That’d": [
+[
+"That",
+"that"
+],
+[
+"’d",
+"'d"
+]
+],
+"That’d’ve": [
+[
+"That",
+"that"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"That’ll": [
+[
+"That",
+"that"
+],
+[
+"’ll",
+"will"
+]
+],
+"That’ll’ve": [
+[
+"That",
+"that"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"That’s": [
+[
+"That",
+"that"
+],
+[
+"’s",
+"'s"
+]
+],
+"There'd": [
+[
+"There",
+"there"
+],
+[
+"'d",
+"'d"
+]
+],
+"There'd've": [
+[
+"There",
+"there"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"There'll": [
+[
+"There",
+"there"
+],
+[
+"'ll",
+"will"
+]
+],
+"There'll've": [
+[
+"There",
+"there"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"There're": [
+[
+"There",
+"there"
+],
+[
+"'re",
+"are"
+]
+],
+"There's": [
+[
+"There",
+"there"
+],
+[
+"'s",
+"'s"
+]
+],
+"There've": [
+[
+"There",
+"there"
+],
+[
+"'ve",
+null
+]
+],
+"Thered": [
+[
+"There",
+"there"
+],
+[
+"d",
+"'d"
+]
+],
+"Theredve": [
+[
+"There",
+"there"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Therell": [
+[
+"There",
+"there"
+],
+[
+"ll",
+"will"
+]
+],
+"Therellve": [
+[
+"There",
+"there"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Therere": [
+[
+"There",
+"there"
+],
+[
+"re",
+"are"
+]
+],
+"Theres": [
+[
+"There",
+"there"
+],
+[
+"s",
+null
+]
+],
+"Thereve": [
+[
+"There",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"There’d": [
+[
+"There",
+"there"
+],
+[
+"’d",
+"'d"
+]
+],
+"There’d’ve": [
+[
+"There",
+"there"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"There’ll": [
+[
+"There",
+"there"
+],
+[
+"’ll",
+"will"
+]
+],
+"There’ll’ve": [
+[
+"There",
+"there"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"There’re": [
+[
+"There",
+"there"
+],
+[
+"’re",
+"are"
+]
+],
+"There’s": [
+[
+"There",
+"there"
+],
+[
+"’s",
+"'s"
+]
+],
+"There’ve": [
+[
+"There",
+"there"
+],
+[
+"’ve",
+null
+]
+],
+"These'd": [
+[
+"These",
+"these"
+],
+[
+"'d",
+"'d"
+]
+],
+"These'd've": [
+[
+"These",
+"these"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"These'll": [
+[
+"These",
+"these"
+],
+[
+"'ll",
+"will"
+]
+],
+"These'll've": [
+[
+"These",
+"these"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"These're": [
+[
+"These",
+"these"
+],
+[
+"'re",
+"are"
+]
+],
+"These've": [
+[
+"These",
+"these"
+],
+[
+"'ve",
+null
+]
+],
+"Thesed": [
+[
+"These",
+"these"
+],
+[
+"d",
+"'d"
+]
+],
+"Thesedve": [
+[
+"These",
+"these"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Thesell": [
+[
+"These",
+"these"
+],
+[
+"ll",
+"will"
+]
+],
+"Thesellve": [
+[
+"These",
+"these"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Thesere": [
+[
+"These",
+"these"
+],
+[
+"re",
+"are"
+]
+],
+"Theseve": [
+[
+"These",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"These’d": [
+[
+"These",
+"these"
+],
+[
+"’d",
+"'d"
+]
+],
+"These’d’ve": [
+[
+"These",
+"these"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"These’ll": [
+[
+"These",
+"these"
+],
+[
+"’ll",
+"will"
+]
+],
+"These’ll’ve": [
+[
+"These",
+"these"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"These’re": [
+[
+"These",
+"these"
+],
+[
+"’re",
+"are"
+]
+],
+"These’ve": [
+[
+"These",
+"these"
+],
+[
+"’ve",
+null
+]
+],
+"They'd": [
+[
+"They",
+"they"
+],
+[
+"'d",
+"'d"
+]
+],
+"They'd've": [
+[
+"They",
+"they"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"They'll": [
+[
+"They",
+"they"
+],
+[
+"'ll",
+"will"
+]
+],
+"They'll've": [
+[
+"They",
+"they"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"They're": [
+[
+"They",
+"they"
+],
+[
+"'re",
+"are"
+]
+],
+"They've": [
+[
+"They",
+"they"
+],
+[
+"'ve",
+"have"
+]
+],
+"Theyd": [
+[
+"They",
+"they"
+],
+[
+"d",
+"'d"
+]
+],
+"Theydve": [
+[
+"They",
+"they"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Theyll": [
+[
+"They",
+"they"
+],
+[
+"ll",
+"will"
+]
+],
+"Theyllve": [
+[
+"They",
+"they"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Theyre": [
+[
+"They",
+"they"
+],
+[
+"re",
+"are"
+]
+],
+"Theyve": [
+[
+"They",
+"they"
+],
+[
+"ve",
+"have"
+]
+],
+"They’d": [
+[
+"They",
+"they"
+],
+[
+"’d",
+"'d"
+]
+],
+"They’d’ve": [
+[
+"They",
+"they"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"They’ll": [
+[
+"They",
+"they"
+],
+[
+"’ll",
+"will"
+]
+],
+"They’ll’ve": [
+[
+"They",
+"they"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"They’re": [
+[
+"They",
+"they"
+],
+[
+"’re",
+"are"
+]
+],
+"They’ve": [
+[
+"They",
+"they"
+],
+[
+"’ve",
+"have"
+]
+],
+"This'd": [
+[
+"This",
+"this"
+],
+[
+"'d",
+"'d"
+]
+],
+"This'd've": [
+[
+"This",
+"this"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"This'll": [
+[
+"This",
+"this"
+],
+[
+"'ll",
+"will"
+]
+],
+"This'll've": [
+[
+"This",
+"this"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"This's": [
+[
+"This",
+"this"
+],
+[
+"'s",
+"'s"
+]
+],
+"Thisd": [
+[
+"This",
+"this"
+],
+[
+"d",
+"'d"
+]
+],
+"Thisdve": [
+[
+"This",
+"this"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Thisll": [
+[
+"This",
+"this"
+],
+[
+"ll",
+"will"
+]
+],
+"Thisllve": [
+[
+"This",
+"this"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Thiss": [
+[
+"This",
+"this"
+],
+[
+"s",
+null
+]
+],
+"This’d": [
+[
+"This",
+"this"
+],
+[
+"’d",
+"'d"
+]
+],
+"This’d’ve": [
+[
+"This",
+"this"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"This’ll": [
+[
+"This",
+"this"
+],
+[
+"’ll",
+"will"
+]
+],
+"This’ll’ve": [
+[
+"This",
+"this"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"This’s": [
+[
+"This",
+"this"
+],
+[
+"’s",
+"'s"
+]
+],
+"Those'd": [
+[
+"Those",
+"those"
+],
+[
+"'d",
+"'d"
+]
+],
+"Those'd've": [
+[
+"Those",
+"those"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"Those'll": [
+[
+"Those",
+"those"
+],
+[
+"'ll",
+"will"
+]
+],
+"Those'll've": [
+[
+"Those",
+"those"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"Those're": [
+[
+"Those",
+"those"
+],
+[
+"'re",
+"are"
+]
+],
+"Those've": [
+[
+"Those",
+"those"
+],
+[
+"'ve",
+null
+]
+],
+"Thosed": [
+[
+"Those",
+"those"
+],
+[
+"d",
+"'d"
+]
+],
+"Thosedve": [
+[
+"Those",
+"those"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Thosell": [
+[
+"Those",
+"those"
+],
+[
+"ll",
+"will"
+]
+],
+"Thosellve": [
+[
+"Those",
+"those"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Thosere": [
+[
+"Those",
+"those"
+],
+[
+"re",
+"are"
+]
+],
+"Thoseve": [
+[
+"Those",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"Those’d": [
+[
+"Those",
+"those"
+],
+[
+"’d",
+"'d"
+]
+],
+"Those’d’ve": [
+[
+"Those",
+"those"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"Those’ll": [
+[
+"Those",
+"those"
+],
+[
+"’ll",
+"will"
+]
+],
+"Those’ll’ve": [
+[
+"Those",
+"those"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"Those’re": [
+[
+"Those",
+"those"
+],
+[
+"’re",
+"are"
+]
+],
+"Those’ve": [
+[
+"Those",
+"those"
+],
+[
+"’ve",
+null
+]
+],
+"V.V": [
+[
+"V.V",
+null
+]
+],
+"V_V": [
+[
+"V_V",
+null
+]
+],
+"Va.": [
+[
+"Va.",
+"Virginia"
+]
+],
+"Wash.": [
+[
+"Wash.",
+"Washington"
+]
+],
+"Wasn't": [
+[
+"Was",
+"was"
+],
+[
+"n't",
+"not"
+]
+],
+"Wasnt": [
+[
+"Was",
+"was"
+],
+[
+"nt",
+"not"
+]
+],
+"Wasn’t": [
+[
+"Was",
+"was"
+],
+[
+"n’t",
+"not"
+]
+],
+"We'd": [
+[
+"We",
+"we"
+],
+[
+"'d",
+"'d"
+]
+],
+"We'd've": [
+[
+"We",
+"we"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"We'll": [
+[
+"We",
+"we"
+],
+[
+"'ll",
+"will"
+]
+],
+"We'll've": [
+[
+"We",
+"we"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"We're": [
+[
+"We",
+"we"
+],
+[
+"'re",
+"are"
+]
+],
+"We've": [
+[
+"We",
+"we"
+],
+[
+"'ve",
+"have"
+]
+],
+"Wed": [
+[
+"We",
+"we"
+],
+[
+"d",
+"'d"
+]
+],
+"Wedve": [
+[
+"We",
+"we"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Wellve": [
+[
+"We",
+"we"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Weren't": [
+[
+"Were",
+"were"
+],
+[
+"n't",
+"not"
+]
+],
+"Werent": [
+[
+"Were",
+"were"
+],
+[
+"nt",
+"not"
+]
+],
+"Weren’t": [
+[
+"Were",
+"were"
+],
+[
+"n’t",
+"not"
+]
+],
+"Weve": [
+[
+"We",
+"we"
+],
+[
+"ve",
+"have"
+]
+],
+"We’d": [
+[
+"We",
+"we"
+],
+[
+"’d",
+"'d"
+]
+],
+"We’d’ve": [
+[
+"We",
+"we"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"We’ll": [
+[
+"We",
+"we"
+],
+[
+"’ll",
+"will"
+]
+],
+"We’ll’ve": [
+[
+"We",
+"we"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"We’re": [
+[
+"We",
+"we"
+],
+[
+"’re",
+"are"
+]
+],
+"We’ve": [
+[
+"We",
+"we"
+],
+[
+"’ve",
+"have"
+]
+],
+"What'd": [
+[
+"What",
+"what"
+],
+[
+"'d",
+"'d"
+]
+],
+"What'd've": [
+[
+"What",
+"what"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"What'll": [
+[
+"What",
+"what"
+],
+[
+"'ll",
+"will"
+]
+],
+"What'll've": [
+[
+"What",
+"what"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"What're": [
+[
+"What",
+"what"
+],
+[
+"'re",
+"are"
+]
+],
+"What's": [
+[
+"What",
+"what"
+],
+[
+"'s",
+"'s"
+]
+],
+"What've": [
+[
+"What",
+"what"
+],
+[
+"'ve",
+null
+]
+],
+"Whatd": [
+[
+"What",
+"what"
+],
+[
+"d",
+"'d"
+]
+],
+"Whatdve": [
+[
+"What",
+"what"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Whatll": [
+[
+"What",
+"what"
+],
+[
+"ll",
+"will"
+]
+],
+"Whatllve": [
+[
+"What",
+"what"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Whatre": [
+[
+"What",
+"what"
+],
+[
+"re",
+"are"
+]
+],
+"Whats": [
+[
+"What",
+"what"
+],
+[
+"s",
+null
+]
+],
+"Whatve": [
+[
+"What",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"What’d": [
+[
+"What",
+"what"
+],
+[
+"’d",
+"'d"
+]
+],
+"What’d’ve": [
+[
+"What",
+"what"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"What’ll": [
+[
+"What",
+"what"
+],
+[
+"’ll",
+"will"
+]
+],
+"What’ll’ve": [
+[
+"What",
+"what"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"What’re": [
+[
+"What",
+"what"
+],
+[
+"’re",
+"are"
+]
+],
+"What’s": [
+[
+"What",
+"what"
+],
+[
+"’s",
+"'s"
+]
+],
+"What’ve": [
+[
+"What",
+"what"
+],
+[
+"’ve",
+null
+]
+],
+"When'd": [
+[
+"When",
+"when"
+],
+[
+"'d",
+"'d"
+]
+],
+"When'd've": [
+[
+"When",
+"when"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"When'll": [
+[
+"When",
+"when"
+],
+[
+"'ll",
+"will"
+]
+],
+"When'll've": [
+[
+"When",
+"when"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"When're": [
+[
+"When",
+"when"
+],
+[
+"'re",
+"are"
+]
+],
+"When's": [
+[
+"When",
+"when"
+],
+[
+"'s",
+"'s"
+]
+],
+"When've": [
+[
+"When",
+"when"
+],
+[
+"'ve",
+null
+]
+],
+"Whend": [
+[
+"When",
+"when"
+],
+[
+"d",
+"'d"
+]
+],
+"Whendve": [
+[
+"When",
+"when"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Whenll": [
+[
+"When",
+"when"
+],
+[
+"ll",
+"will"
+]
+],
+"Whenllve": [
+[
+"When",
+"when"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Whenre": [
+[
+"When",
+"when"
+],
+[
+"re",
+"are"
+]
+],
+"Whens": [
+[
+"When",
+"when"
+],
+[
+"s",
+null
+]
+],
+"Whenve": [
+[
+"When",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"When’d": [
+[
+"When",
+"when"
+],
+[
+"’d",
+"'d"
+]
+],
+"When’d’ve": [
+[
+"When",
+"when"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"When’ll": [
+[
+"When",
+"when"
+],
+[
+"’ll",
+"will"
+]
+],
+"When’ll’ve": [
+[
+"When",
+"when"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"When’re": [
+[
+"When",
+"when"
+],
+[
+"’re",
+"are"
+]
+],
+"When’s": [
+[
+"When",
+"when"
+],
+[
+"’s",
+"'s"
+]
+],
+"When’ve": [
+[
+"When",
+"when"
+],
+[
+"’ve",
+null
+]
+],
+"Where'd": [
+[
+"Where",
+"where"
+],
+[
+"'d",
+"'d"
+]
+],
+"Where'd've": [
+[
+"Where",
+"where"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"Where'll": [
+[
+"Where",
+"where"
+],
+[
+"'ll",
+"will"
+]
+],
+"Where'll've": [
+[
+"Where",
+"where"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"Where're": [
+[
+"Where",
+"where"
+],
+[
+"'re",
+"are"
+]
+],
+"Where's": [
+[
+"Where",
+"where"
+],
+[
+"'s",
+"'s"
+]
+],
+"Where've": [
+[
+"Where",
+"where"
+],
+[
+"'ve",
+null
+]
+],
+"Whered": [
+[
+"Where",
+"where"
+],
+[
+"d",
+"'d"
+]
+],
+"Wheredve": [
+[
+"Where",
+"where"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Wherell": [
+[
+"Where",
+"where"
+],
+[
+"ll",
+"will"
+]
+],
+"Wherellve": [
+[
+"Where",
+"where"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Wherere": [
+[
+"Where",
+"where"
+],
+[
+"re",
+"are"
+]
+],
+"Wheres": [
+[
+"Where",
+"where"
+],
+[
+"s",
+null
+]
+],
+"Whereve": [
+[
+"Where",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"Where’d": [
+[
+"Where",
+"where"
+],
+[
+"’d",
+"'d"
+]
+],
+"Where’d’ve": [
+[
+"Where",
+"where"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"Where’ll": [
+[
+"Where",
+"where"
+],
+[
+"’ll",
+"will"
+]
+],
+"Where’ll’ve": [
+[
+"Where",
+"where"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"Where’re": [
+[
+"Where",
+"where"
+],
+[
+"’re",
+"are"
+]
+],
+"Where’s": [
+[
+"Where",
+"where"
+],
+[
+"’s",
+"'s"
+]
+],
+"Where’ve": [
+[
+"Where",
+"where"
+],
+[
+"’ve",
+null
+]
+],
+"Who'd": [
+[
+"Who",
+"who"
+],
+[
+"'d",
+"'d"
+]
+],
+"Who'd've": [
+[
+"Who",
+"who"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"Who'll": [
+[
+"Who",
+"who"
+],
+[
+"'ll",
+"will"
+]
+],
+"Who'll've": [
+[
+"Who",
+"who"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"Who're": [
+[
+"Who",
+"who"
+],
+[
+"'re",
+"are"
+]
+],
+"Who's": [
+[
+"Who",
+"who"
+],
+[
+"'s",
+"'s"
+]
+],
+"Who've": [
+[
+"Who",
+"who"
+],
+[
+"'ve",
+null
+]
+],
+"Whod": [
+[
+"Who",
+"who"
+],
+[
+"d",
+"'d"
+]
+],
+"Whodve": [
+[
+"Who",
+"who"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Wholl": [
+[
+"Who",
+"who"
+],
+[
+"ll",
+"will"
+]
+],
+"Whollve": [
+[
+"Who",
+"who"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Whos": [
+[
+"Who",
+"who"
+],
+[
+"s",
+null
+]
+],
+"Whove": [
+[
+"Who",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"Who’d": [
+[
+"Who",
+"who"
+],
+[
+"’d",
+"'d"
+]
+],
+"Who’d’ve": [
+[
+"Who",
+"who"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"Who’ll": [
+[
+"Who",
+"who"
+],
+[
+"’ll",
+"will"
+]
+],
+"Who’ll’ve": [
+[
+"Who",
+"who"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"Who’re": [
+[
+"Who",
+"who"
+],
+[
+"’re",
+"are"
+]
+],
+"Who’s": [
+[
+"Who",
+"who"
+],
+[
+"’s",
+"'s"
+]
+],
+"Who’ve": [
+[
+"Who",
+"who"
+],
+[
+"’ve",
+null
+]
+],
+"Why'd": [
+[
+"Why",
+"why"
+],
+[
+"'d",
+"'d"
+]
+],
+"Why'd've": [
+[
+"Why",
+"why"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"Why'll": [
+[
+"Why",
+"why"
+],
+[
+"'ll",
+"will"
+]
+],
+"Why'll've": [
+[
+"Why",
+"why"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"Why're": [
+[
+"Why",
+"why"
+],
+[
+"'re",
+"are"
+]
+],
+"Why's": [
+[
+"Why",
+"why"
+],
+[
+"'s",
+"'s"
+]
+],
+"Why've": [
+[
+"Why",
+"why"
+],
+[
+"'ve",
+null
+]
+],
+"Whyd": [
+[
+"Why",
+"why"
+],
+[
+"d",
+"'d"
+]
+],
+"Whydve": [
+[
+"Why",
+"why"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Whyll": [
+[
+"Why",
+"why"
+],
+[
+"ll",
+"will"
+]
+],
+"Whyllve": [
+[
+"Why",
+"why"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Whyre": [
+[
+"Why",
+"why"
+],
+[
+"re",
+"are"
+]
+],
+"Whys": [
+[
+"Why",
+"why"
+],
+[
+"s",
+null
+]
+],
+"Whyve": [
+[
+"Why",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"Why’d": [
+[
+"Why",
+"why"
+],
+[
+"’d",
+"'d"
+]
+],
+"Why’d’ve": [
+[
+"Why",
+"why"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"Why’ll": [
+[
+"Why",
+"why"
+],
+[
+"’ll",
+"will"
+]
+],
+"Why’ll’ve": [
+[
+"Why",
+"why"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"Why’re": [
+[
+"Why",
+"why"
+],
+[
+"’re",
+"are"
+]
+],
+"Why’s": [
+[
+"Why",
+"why"
+],
+[
+"’s",
+"'s"
+]
+],
+"Why’ve": [
+[
+"Why",
+"why"
+],
+[
+"’ve",
+null
+]
+],
+"Wis.": [
+[
+"Wis.",
+"Wisconsin"
+]
+],
+"Won't": [
+[
+"Wo",
+"will"
+],
+[
+"n't",
+"not"
+]
+],
+"Won't've": [
+[
+"Wo",
+"will"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Wont": [
+[
+"Wo",
+"will"
+],
+[
+"nt",
+"not"
+]
+],
+"Wontve": [
+[
+"Wo",
+"will"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Won’t": [
+[
+"Wo",
+"will"
+],
+[
+"n’t",
+"not"
+]
+],
+"Won’t’ve": [
+[
+"Wo",
+"will"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Would've": [
+[
+"Would",
+"would"
+],
+[
+"'ve",
+null
+]
+],
+"Wouldn't": [
+[
+"Would",
+"would"
+],
+[
+"n't",
+"not"
+]
+],
+"Wouldn't've": [
+[
+"Would",
+"would"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"Wouldnt": [
+[
+"Would",
+"would"
+],
+[
+"nt",
+"not"
+]
+],
+"Wouldntve": [
+[
+"Would",
+"would"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"Wouldn’t": [
+[
+"Would",
+"would"
+],
+[
+"n’t",
+"not"
+]
+],
+"Wouldn’t’ve": [
+[
+"Would",
+"would"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"Wouldve": [
+[
+"Would",
+"would"
+],
+[
+"ve",
+null
+]
+],
+"Would’ve": [
+[
+"Would",
+"would"
+],
+[
+"’ve",
+null
+]
+],
+"XD": [
+[
+"XD",
+null
+]
+],
+"XDD": [
+[
+"XDD",
+null
+]
+],
+"You'd": [
+[
+"You",
+"you"
+],
+[
+"'d",
+"'d"
+]
+],
+"You'd've": [
+[
+"You",
+"you"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"You'll": [
+[
+"You",
+"you"
+],
+[
+"'ll",
+"will"
+]
+],
+"You'll've": [
+[
+"You",
+"you"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"You're": [
+[
+"You",
+"you"
+],
+[
+"'re",
+"are"
+]
+],
+"You've": [
+[
+"You",
+"you"
+],
+[
+"'ve",
+"have"
+]
+],
+"Youd": [
+[
+"You",
+"you"
+],
+[
+"d",
+"'d"
+]
+],
+"Youdve": [
+[
+"You",
+"you"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"Youll": [
+[
+"You",
+"you"
+],
+[
+"ll",
+"will"
+]
+],
+"Youllve": [
+[
+"You",
+"you"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"Youre": [
+[
+"You",
+"you"
+],
+[
+"re",
+"are"
+]
+],
+"Youve": [
+[
+"You",
+"you"
+],
+[
+"ve",
+"have"
+]
+],
+"You’d": [
+[
+"You",
+"you"
+],
+[
+"’d",
+"'d"
+]
+],
+"You’d’ve": [
+[
+"You",
+"you"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"You’ll": [
+[
+"You",
+"you"
+],
+[
+"’ll",
+"will"
+]
+],
+"You’ll’ve": [
+[
+"You",
+"you"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"You’re": [
+[
+"You",
+"you"
+],
+[
+"’re",
+"are"
+]
+],
+"You’ve": [
+[
+"You",
+"you"
+],
+[
+"’ve",
+"have"
+]
+],
+"[-:": [
+[
+"[-:",
+null
+]
+],
+"[:": [
+[
+"[:",
+null
+]
+],
+"[=": [
+[
+"[=",
+null
+]
+],
+"\\\")": [
+[
+"\\\")",
+null
+]
+],
+"\\n": [
+[
+"\\n",
+null
+]
+],
+"\\t": [
+[
+"\\t",
+null
+]
+],
+"]=": [
+[
+"]=",
+null
+]
+],
+"^_^": [
+[
+"^_^",
+null
+]
+],
+"^__^": [
+[
+"^__^",
+null
+]
+],
+"^___^": [
+[
+"^___^",
+null
+]
+],
+"a.": [
+[
+"a.",
+null
+]
+],
+"a.m.": [
+[
+"a.m.",
+null
+]
+],
+"ain't": [
+[
+"ai",
+null
+],
+[
+"n't",
+"not"
+]
+],
+"aint": [
+[
+"ai",
+null
+],
+[
+"nt",
+"not"
+]
+],
+"ain’t": [
+[
+"ai",
+null
+],
+[
+"n’t",
+"not"
+]
+],
+"and/or": [
+[
+"and/or",
+"and/or"
+]
+],
+"aren't": [
+[
+"are",
+"are"
+],
+[
+"n't",
+"not"
+]
+],
+"arent": [
+[
+"are",
+"are"
+],
+[
+"nt",
+"not"
+]
+],
+"aren’t": [
+[
+"are",
+"are"
+],
+[
+"n’t",
+"not"
+]
+],
+"b.": [
+[
+"b.",
+null
+]
+],
+"c'mon": [
+[
+"c'm",
+"come"
+],
+[
+"on",
+null
+]
+],
+"c.": [
+[
+"c.",
+null
+]
+],
+"can't": [
+[
+"ca",
+"can"
+],
+[
+"n't",
+"not"
+]
+],
+"can't've": [
+[
+"ca",
+"can"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"cannot": [
+[
+"can",
+null
+],
+[
+"not",
+null
+]
+],
+"cant": [
+[
+"ca",
+"can"
+],
+[
+"nt",
+"not"
+]
+],
+"cantve": [
+[
+"ca",
+"can"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"can’t": [
+[
+"ca",
+"can"
+],
+[
+"n’t",
+"not"
+]
+],
+"can’t’ve": [
+[
+"ca",
+"can"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"co.": [
+[
+"co.",
+null
+]
+],
+"could've": [
+[
+"could",
+"could"
+],
+[
+"'ve",
+null
+]
+],
+"couldn't": [
+[
+"could",
+"could"
+],
+[
+"n't",
+"not"
+]
+],
+"couldn't've": [
+[
+"could",
+"could"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"couldnt": [
+[
+"could",
+"could"
+],
+[
+"nt",
+"not"
+]
+],
+"couldntve": [
+[
+"could",
+"could"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"couldn’t": [
+[
+"could",
+"could"
+],
+[
+"n’t",
+"not"
+]
+],
+"couldn’t’ve": [
+[
+"could",
+"could"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"couldve": [
+[
+"could",
+"could"
+],
+[
+"ve",
+null
+]
+],
+"could’ve": [
+[
+"could",
+"could"
+],
+[
+"’ve",
+null
+]
+],
+"c’mon": [
+[
+"c’m",
+"come"
+],
+[
+"on",
+null
+]
+],
+"d.": [
+[
+"d.",
+null
+]
+],
+"daren't": [
+[
+"dare",
+"dare"
+],
+[
+"n't",
+"not"
+]
+],
+"darent": [
+[
+"dare",
+"dare"
+],
+[
+"nt",
+"not"
+]
+],
+"daren’t": [
+[
+"dare",
+"dare"
+],
+[
+"n’t",
+"not"
+]
+],
+"didn't": [
+[
+"did",
+"do"
+],
+[
+"n't",
+"not"
+]
+],
+"didn't've": [
+[
+"did",
+"do"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"didnt": [
+[
+"did",
+"do"
+],
+[
+"nt",
+"not"
+]
+],
+"didntve": [
+[
+"did",
+"do"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"didn’t": [
+[
+"did",
+"do"
+],
+[
+"n’t",
+"not"
+]
+],
+"didn’t’ve": [
+[
+"did",
+"do"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"doesn't": [
+[
+"does",
+"does"
+],
+[
+"n't",
+"not"
+]
+],
+"doesn't've": [
+[
+"does",
+"does"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"doesnt": [
+[
+"does",
+"does"
+],
+[
+"nt",
+"not"
+]
+],
+"doesntve": [
+[
+"does",
+"does"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"doesn’t": [
+[
+"does",
+"does"
+],
+[
+"n’t",
+"not"
+]
+],
+"doesn’t’ve": [
+[
+"does",
+"does"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"doin": [
+[
+"doin",
+"doing"
+]
+],
+"doin'": [
+[
+"doin'",
+"doing"
+]
+],
+"doin’": [
+[
+"doin’",
+"doing"
+]
+],
+"don't": [
+[
+"do",
+"do"
+],
+[
+"n't",
+"not"
+]
+],
+"don't've": [
+[
+"do",
+"do"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"dont": [
+[
+"do",
+"do"
+],
+[
+"nt",
+"not"
+]
+],
+"dontve": [
+[
+"do",
+"do"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"don’t": [
+[
+"do",
+"do"
+],
+[
+"n’t",
+"not"
+]
+],
+"don’t’ve": [
+[
+"do",
+"do"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"e.": [
+[
+"e.",
+null
+]
+],
+"e.g.": [
+[
+"e.g.",
+null
+]
+],
+"em": [
+[
+"em",
+"them"
+]
+],
+"f.": [
+[
+"f.",
+null
+]
+],
+"g.": [
+[
+"g.",
+null
+]
+],
+"goin": [
+[
+"goin",
+"going"
+]
+],
+"goin'": [
+[
+"goin'",
+"going"
+]
+],
+"goin’": [
+[
+"goin’",
+"going"
+]
+],
+"gonna": [
+[
+"gon",
+"going"
+],
+[
+"na",
+"to"
+]
+],
+"gotta": [
+[
+"got",
+null
+],
+[
+"ta",
+"to"
+]
+],
+"h.": [
+[
+"h.",
+null
+]
+],
+"hadn't": [
+[
+"had",
+"have"
+],
+[
+"n't",
+"not"
+]
+],
+"hadn't've": [
+[
+"had",
+"have"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"hadnt": [
+[
+"had",
+"have"
+],
+[
+"nt",
+"not"
+]
+],
+"hadntve": [
+[
+"had",
+"have"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"hadn’t": [
+[
+"had",
+"have"
+],
+[
+"n’t",
+"not"
+]
+],
+"hadn’t’ve": [
+[
+"had",
+"have"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"hasn't": [
+[
+"has",
+"has"
+],
+[
+"n't",
+"not"
+]
+],
+"hasnt": [
+[
+"has",
+"has"
+],
+[
+"nt",
+"not"
+]
+],
+"hasn’t": [
+[
+"has",
+"has"
+],
+[
+"n’t",
+"not"
+]
+],
+"haven't": [
+[
+"have",
+"have"
+],
+[
+"n't",
+"not"
+]
+],
+"havent": [
+[
+"have",
+"have"
+],
+[
+"nt",
+"not"
+]
+],
+"haven’t": [
+[
+"have",
+"have"
+],
+[
+"n’t",
+"not"
+]
+],
+"havin": [
+[
+"havin",
+"having"
+]
+],
+"havin'": [
+[
+"havin'",
+"having"
+]
+],
+"havin’": [
+[
+"havin’",
+"having"
+]
+],
+"he'd": [
+[
+"he",
+"he"
+],
+[
+"'d",
+"'d"
+]
+],
+"he'd've": [
+[
+"he",
+"he"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"he'll": [
+[
+"he",
+"he"
+],
+[
+"'ll",
+"will"
+]
+],
+"he'll've": [
+[
+"he",
+"he"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"he's": [
+[
+"he",
+"he"
+],
+[
+"'s",
+"'s"
+]
+],
+"hed": [
+[
+"he",
+"he"
+],
+[
+"d",
+"'d"
+]
+],
+"hedve": [
+[
+"he",
+"he"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"hellve": [
+[
+"he",
+"he"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"hes": [
+[
+"he",
+"he"
+],
+[
+"s",
+null
+]
+],
+"he’d": [
+[
+"he",
+"he"
+],
+[
+"’d",
+"'d"
+]
+],
+"he’d’ve": [
+[
+"he",
+"he"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"he’ll": [
+[
+"he",
+"he"
+],
+[
+"’ll",
+"will"
+]
+],
+"he’ll’ve": [
+[
+"he",
+"he"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"he’s": [
+[
+"he",
+"he"
+],
+[
+"’s",
+"'s"
+]
+],
+"how'd": [
+[
+"how",
+"how"
+],
+[
+"'d",
+"'d"
+]
+],
+"how'd've": [
+[
+"how",
+"how"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"how'd'y": [
+[
+"how",
+null
+],
+[
+"'d",
+null
+],
+[
+"'y",
+"you"
+]
+],
+"how'll": [
+[
+"how",
+"how"
+],
+[
+"'ll",
+"will"
+]
+],
+"how'll've": [
+[
+"how",
+"how"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"how're": [
+[
+"how",
+"how"
+],
+[
+"'re",
+"are"
+]
+],
+"how's": [
+[
+"how",
+"how"
+],
+[
+"'s",
+"'s"
+]
+],
+"how've": [
+[
+"how",
+"how"
+],
+[
+"'ve",
+null
+]
+],
+"howd": [
+[
+"how",
+"how"
+],
+[
+"d",
+"'d"
+]
+],
+"howdve": [
+[
+"how",
+"how"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"howll": [
+[
+"how",
+"how"
+],
+[
+"ll",
+"will"
+]
+],
+"howllve": [
+[
+"how",
+"how"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"howre": [
+[
+"how",
+"how"
+],
+[
+"re",
+"are"
+]
+],
+"hows": [
+[
+"how",
+"how"
+],
+[
+"s",
+null
+]
+],
+"howve": [
+[
+"how",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"how’d": [
+[
+"how",
+"how"
+],
+[
+"’d",
+"'d"
+]
+],
+"how’d’ve": [
+[
+"how",
+"how"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"how’d’y": [
+[
+"how",
+null
+],
+[
+"’d",
+null
+],
+[
+"’y",
+"you"
+]
+],
+"how’ll": [
+[
+"how",
+"how"
+],
+[
+"’ll",
+"will"
+]
+],
+"how’ll’ve": [
+[
+"how",
+"how"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"how’re": [
+[
+"how",
+"how"
+],
+[
+"’re",
+"are"
+]
+],
+"how’s": [
+[
+"how",
+"how"
+],
+[
+"’s",
+"'s"
+]
+],
+"how’ve": [
+[
+"how",
+"how"
+],
+[
+"’ve",
+null
+]
+],
+"i'd": [
+[
+"i",
+"i"
+],
+[
+"'d",
+"'d"
+]
+],
+"i'd've": [
+[
+"i",
+"i"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"i'll": [
+[
+"i",
+"i"
+],
+[
+"'ll",
+"will"
+]
+],
+"i'll've": [
+[
+"i",
+"i"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"i'm": [
+[
+"i",
+"i"
+],
+[
+"'m",
+"am"
+]
+],
+"i'ma": [
+[
+"i",
+"i"
+],
+[
+"'m",
+"am"
+],
+[
+"a",
+"gonna"
+]
+],
+"i've": [
+[
+"i",
+"i"
+],
+[
+"'ve",
+"have"
+]
+],
+"i.": [
+[
+"i.",
+null
+]
+],
+"i.e.": [
+[
+"i.e.",
+null
+]
+],
+"id": [
+[
+"i",
+"i"
+],
+[
+"d",
+"'d"
+]
+],
+"idve": [
+[
+"i",
+"i"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"illve": [
+[
+"i",
+"i"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"im": [
+[
+"i",
+"i"
+],
+[
+"m",
+null
+]
+],
+"ima": [
+[
+"i",
+"i"
+],
+[
+"m",
+"am"
+],
+[
+"a",
+"gonna"
+]
+],
+"isn't": [
+[
+"is",
+"is"
+],
+[
+"n't",
+"not"
+]
+],
+"isnt": [
+[
+"is",
+"is"
+],
+[
+"nt",
+"not"
+]
+],
+"isn’t": [
+[
+"is",
+"is"
+],
+[
+"n’t",
+"not"
+]
+],
+"it'd": [
+[
+"it",
+"it"
+],
+[
+"'d",
+"'d"
+]
+],
+"it'd've": [
+[
+"it",
+"it"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"it'll": [
+[
+"it",
+"it"
+],
+[
+"'ll",
+"will"
+]
+],
+"it'll've": [
+[
+"it",
+"it"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"it's": [
+[
+"it",
+"it"
+],
+[
+"'s",
+"'s"
+]
+],
+"itd": [
+[
+"it",
+"it"
+],
+[
+"d",
+"'d"
+]
+],
+"itdve": [
+[
+"it",
+"it"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"itll": [
+[
+"it",
+"it"
+],
+[
+"ll",
+"will"
+]
+],
+"itllve": [
+[
+"it",
+"it"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"it’d": [
+[
+"it",
+"it"
+],
+[
+"’d",
+"'d"
+]
+],
+"it’d’ve": [
+[
+"it",
+"it"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"it’ll": [
+[
+"it",
+"it"
+],
+[
+"’ll",
+"will"
+]
+],
+"it’ll’ve": [
+[
+"it",
+"it"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"it’s": [
+[
+"it",
+"it"
+],
+[
+"’s",
+"'s"
+]
+],
+"ive": [
+[
+"i",
+"i"
+],
+[
+"ve",
+"have"
+]
+],
+"i’d": [
+[
+"i",
+"i"
+],
+[
+"’d",
+"'d"
+]
+],
+"i’d’ve": [
+[
+"i",
+"i"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"i’ll": [
+[
+"i",
+"i"
+],
+[
+"’ll",
+"will"
+]
+],
+"i’ll’ve": [
+[
+"i",
+"i"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"i’m": [
+[
+"i",
+"i"
+],
+[
+"’m",
+"am"
+]
+],
+"i’ma": [
+[
+"i",
+"i"
+],
+[
+"’m",
+"am"
+],
+[
+"a",
+"gonna"
+]
+],
+"i’ve": [
+[
+"i",
+"i"
+],
+[
+"’ve",
+"have"
+]
+],
+"j.": [
+[
+"j.",
+null
+]
+],
+"k.": [
+[
+"k.",
+null
+]
+],
+"l.": [
+[
+"l.",
+null
+]
+],
+"let's": [
+[
+"let",
+null
+],
+[
+"'s",
+"us"
+]
+],
+"let’s": [
+[
+"let",
+null
+],
+[
+"’s",
+"us"
+]
+],
+"ll": [
+[
+"ll",
+"will"
+]
+],
+"lovin": [
+[
+"lovin",
+"loving"
+]
+],
+"lovin'": [
+[
+"lovin'",
+"loving"
+]
+],
+"lovin’": [
+[
+"lovin’",
+"loving"
+]
+],
+"m.": [
+[
+"m.",
+null
+]
+],
+"ma'am": [
+[
+"ma'am",
+"madam"
+]
+],
+"mayn't": [
+[
+"may",
+"may"
+],
+[
+"n't",
+"not"
+]
+],
+"mayn't've": [
+[
+"may",
+"may"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"maynt": [
+[
+"may",
+"may"
+],
+[
+"nt",
+"not"
+]
+],
+"mayntve": [
+[
+"may",
+"may"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"mayn’t": [
+[
+"may",
+"may"
+],
+[
+"n’t",
+"not"
+]
+],
+"mayn’t’ve": [
+[
+"may",
+"may"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"ma’am": [
+[
+"ma’am",
+"madam"
+]
+],
+"might've": [
+[
+"might",
+"might"
+],
+[
+"'ve",
+null
+]
+],
+"mightn't": [
+[
+"might",
+"might"
+],
+[
+"n't",
+"not"
+]
+],
+"mightn't've": [
+[
+"might",
+"might"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"mightnt": [
+[
+"might",
+"might"
+],
+[
+"nt",
+"not"
+]
+],
+"mightntve": [
+[
+"might",
+"might"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"mightn’t": [
+[
+"might",
+"might"
+],
+[
+"n’t",
+"not"
+]
+],
+"mightn’t’ve": [
+[
+"might",
+"might"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"mightve": [
+[
+"might",
+"might"
+],
+[
+"ve",
+null
+]
+],
+"might’ve": [
+[
+"might",
+"might"
+],
+[
+"’ve",
+null
+]
+],
+"must've": [
+[
+"must",
+"must"
+],
+[
+"'ve",
+null
+]
+],
+"mustn't": [
+[
+"must",
+"must"
+],
+[
+"n't",
+"not"
+]
+],
+"mustn't've": [
+[
+"must",
+"must"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"mustnt": [
+[
+"must",
+"must"
+],
+[
+"nt",
+"not"
+]
+],
+"mustntve": [
+[
+"must",
+"must"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"mustn’t": [
+[
+"must",
+"must"
+],
+[
+"n’t",
+"not"
+]
+],
+"mustn’t’ve": [
+[
+"must",
+"must"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"mustve": [
+[
+"must",
+"must"
+],
+[
+"ve",
+null
+]
+],
+"must’ve": [
+[
+"must",
+"must"
+],
+[
+"’ve",
+null
+]
+],
+"n.": [
+[
+"n.",
+null
+]
+],
+"needn't": [
+[
+"need",
+"need"
+],
+[
+"n't",
+"not"
+]
+],
+"needn't've": [
+[
+"need",
+"need"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"neednt": [
+[
+"need",
+"need"
+],
+[
+"nt",
+"not"
+]
+],
+"needntve": [
+[
+"need",
+"need"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"needn’t": [
+[
+"need",
+"need"
+],
+[
+"n’t",
+"not"
+]
+],
+"needn’t’ve": [
+[
+"need",
+"need"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"not've": [
+[
+"not",
+null
+],
+[
+"'ve",
+"have"
+]
+],
+"nothin": [
+[
+"nothin",
+"nothing"
+]
+],
+"nothin'": [
+[
+"nothin'",
+"nothing"
+]
+],
+"nothin’": [
+[
+"nothin’",
+"nothing"
+]
+],
+"notve": [
+[
+"not",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"not’ve": [
+[
+"not",
+null
+],
+[
+"’ve",
+"have"
+]
+],
+"nuff": [
+[
+"nuff",
+"enough"
+]
+],
+"nuthin": [
+[
+"nuthin",
+"nothing"
+]
+],
+"nuthin'": [
+[
+"nuthin'",
+"nothing"
+]
+],
+"nuthin’": [
+[
+"nuthin’",
+"nothing"
+]
+],
+"o'clock": [
+[
+"o'clock",
+"o'clock"
+]
+],
+"o.": [
+[
+"o.",
+null
+]
+],
+"o.0": [
+[
+"o.0",
+null
+]
+],
+"o.O": [
+[
+"o.O",
+null
+]
+],
+"o.o": [
+[
+"o.o",
+null
+]
+],
+"o_0": [
+[
+"o_0",
+null
+]
+],
+"o_O": [
+[
+"o_O",
+null
+]
+],
+"o_o": [
+[
+"o_o",
+null
+]
+],
+"ol": [
+[
+"ol",
+"old"
+]
+],
+"ol'": [
+[
+"ol'",
+"old"
+]
+],
+"ol’": [
+[
+"ol’",
+"old"
+]
+],
+"oughtn't": [
+[
+"ought",
+"ought"
+],
+[
+"n't",
+"not"
+]
+],
+"oughtn't've": [
+[
+"ought",
+"ought"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"oughtnt": [
+[
+"ought",
+"ought"
+],
+[
+"nt",
+"not"
+]
+],
+"oughtntve": [
+[
+"ought",
+"ought"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"oughtn’t": [
+[
+"ought",
+"ought"
+],
+[
+"n’t",
+"not"
+]
+],
+"oughtn’t’ve": [
+[
+"ought",
+"ought"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"o’clock": [
+[
+"o’clock",
+"o'clock"
+]
+],
+"p.": [
+[
+"p.",
+null
+]
+],
+"p.m.": [
+[
+"p.m.",
+null
+]
+],
+"q.": [
+[
+"q.",
+null
+]
+],
+"r.": [
+[
+"r.",
+null
+]
+],
+"s.": [
+[
+"s.",
+null
+]
+],
+"shan't": [
+[
+"sha",
+"shall"
+],
+[
+"n't",
+"not"
+]
+],
+"shan't've": [
+[
+"sha",
+"shall"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"shant": [
+[
+"sha",
+"shall"
+],
+[
+"nt",
+"not"
+]
+],
+"shantve": [
+[
+"sha",
+"shall"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"shan’t": [
+[
+"sha",
+"shall"
+],
+[
+"n’t",
+"not"
+]
+],
+"shan’t’ve": [
+[
+"sha",
+"shall"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"she'd": [
+[
+"she",
+"she"
+],
+[
+"'d",
+"'d"
+]
+],
+"she'd've": [
+[
+"she",
+"she"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"she'll": [
+[
+"she",
+"she"
+],
+[
+"'ll",
+"will"
+]
+],
+"she'll've": [
+[
+"she",
+"she"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"she's": [
+[
+"she",
+"she"
+],
+[
+"'s",
+"'s"
+]
+],
+"shedve": [
+[
+"she",
+"she"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"shellve": [
+[
+"she",
+"she"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"shes": [
+[
+"she",
+"she"
+],
+[
+"s",
+null
+]
+],
+"she’d": [
+[
+"she",
+"she"
+],
+[
+"’d",
+"'d"
+]
+],
+"she’d’ve": [
+[
+"she",
+"she"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"she’ll": [
+[
+"she",
+"she"
+],
+[
+"’ll",
+"will"
+]
+],
+"she’ll’ve": [
+[
+"she",
+"she"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"she’s": [
+[
+"she",
+"she"
+],
+[
+"’s",
+"'s"
+]
+],
+"should've": [
+[
+"should",
+"should"
+],
+[
+"'ve",
+null
+]
+],
+"shouldn't": [
+[
+"should",
+"should"
+],
+[
+"n't",
+"not"
+]
+],
+"shouldn't've": [
+[
+"should",
+"should"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"shouldnt": [
+[
+"should",
+"should"
+],
+[
+"nt",
+"not"
+]
+],
+"shouldntve": [
+[
+"should",
+"should"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"shouldn’t": [
+[
+"should",
+"should"
+],
+[
+"n’t",
+"not"
+]
+],
+"shouldn’t’ve": [
+[
+"should",
+"should"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"shouldve": [
+[
+"should",
+"should"
+],
+[
+"ve",
+null
+]
+],
+"should’ve": [
+[
+"should",
+"should"
+],
+[
+"’ve",
+null
+]
+],
+"somethin": [
+[
+"somethin",
+"something"
+]
+],
+"somethin'": [
+[
+"somethin'",
+"something"
+]
+],
+"somethin’": [
+[
+"somethin’",
+"something"
+]
+],
+"t.": [
+[
+"t.",
+null
+]
+],
+"that'd": [
+[
+"that",
+"that"
+],
+[
+"'d",
+"'d"
+]
+],
+"that'd've": [
+[
+"that",
+"that"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"that'll": [
+[
+"that",
+"that"
+],
+[
+"'ll",
+"will"
+]
+],
+"that'll've": [
+[
+"that",
+"that"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"that's": [
+[
+"that",
+"that"
+],
+[
+"'s",
+"'s"
+]
+],
+"thatd": [
+[
+"that",
+"that"
+],
+[
+"d",
+"'d"
+]
+],
+"thatdve": [
+[
+"that",
+"that"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"thatll": [
+[
+"that",
+"that"
+],
+[
+"ll",
+"will"
+]
+],
+"thatllve": [
+[
+"that",
+"that"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"thats": [
+[
+"that",
+"that"
+],
+[
+"s",
+null
+]
+],
+"that’d": [
+[
+"that",
+"that"
+],
+[
+"’d",
+"'d"
+]
+],
+"that’d’ve": [
+[
+"that",
+"that"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"that’ll": [
+[
+"that",
+"that"
+],
+[
+"’ll",
+"will"
+]
+],
+"that’ll’ve": [
+[
+"that",
+"that"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"that’s": [
+[
+"that",
+"that"
+],
+[
+"’s",
+"'s"
+]
+],
+"there'd": [
+[
+"there",
+"there"
+],
+[
+"'d",
+"'d"
+]
+],
+"there'd've": [
+[
+"there",
+"there"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"there'll": [
+[
+"there",
+"there"
+],
+[
+"'ll",
+"will"
+]
+],
+"there'll've": [
+[
+"there",
+"there"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"there're": [
+[
+"there",
+"there"
+],
+[
+"'re",
+"are"
+]
+],
+"there's": [
+[
+"there",
+"there"
+],
+[
+"'s",
+"'s"
+]
+],
+"there've": [
+[
+"there",
+"there"
+],
+[
+"'ve",
+null
+]
+],
+"thered": [
+[
+"there",
+"there"
+],
+[
+"d",
+"'d"
+]
+],
+"theredve": [
+[
+"there",
+"there"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"therell": [
+[
+"there",
+"there"
+],
+[
+"ll",
+"will"
+]
+],
+"therellve": [
+[
+"there",
+"there"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"therere": [
+[
+"there",
+"there"
+],
+[
+"re",
+"are"
+]
+],
+"theres": [
+[
+"there",
+"there"
+],
+[
+"s",
+null
+]
+],
+"thereve": [
+[
+"there",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"there’d": [
+[
+"there",
+"there"
+],
+[
+"’d",
+"'d"
+]
+],
+"there’d’ve": [
+[
+"there",
+"there"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"there’ll": [
+[
+"there",
+"there"
+],
+[
+"’ll",
+"will"
+]
+],
+"there’ll’ve": [
+[
+"there",
+"there"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"there’re": [
+[
+"there",
+"there"
+],
+[
+"’re",
+"are"
+]
+],
+"there’s": [
+[
+"there",
+"there"
+],
+[
+"’s",
+"'s"
+]
+],
+"there’ve": [
+[
+"there",
+"there"
+],
+[
+"’ve",
+null
+]
+],
+"these'd": [
+[
+"these",
+"these"
+],
+[
+"'d",
+"'d"
+]
+],
+"these'd've": [
+[
+"these",
+"these"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"these'll": [
+[
+"these",
+"these"
+],
+[
+"'ll",
+"will"
+]
+],
+"these'll've": [
+[
+"these",
+"these"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"these're": [
+[
+"these",
+"these"
+],
+[
+"'re",
+"are"
+]
+],
+"these've": [
+[
+"these",
+"these"
+],
+[
+"'ve",
+null
+]
+],
+"thesed": [
+[
+"these",
+"these"
+],
+[
+"d",
+"'d"
+]
+],
+"thesedve": [
+[
+"these",
+"these"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"thesell": [
+[
+"these",
+"these"
+],
+[
+"ll",
+"will"
+]
+],
+"thesellve": [
+[
+"these",
+"these"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"thesere": [
+[
+"these",
+"these"
+],
+[
+"re",
+"are"
+]
+],
+"theseve": [
+[
+"these",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"these’d": [
+[
+"these",
+"these"
+],
+[
+"’d",
+"'d"
+]
+],
+"these’d’ve": [
+[
+"these",
+"these"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"these’ll": [
+[
+"these",
+"these"
+],
+[
+"’ll",
+"will"
+]
+],
+"these’ll’ve": [
+[
+"these",
+"these"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"these’re": [
+[
+"these",
+"these"
+],
+[
+"’re",
+"are"
+]
+],
+"these’ve": [
+[
+"these",
+"these"
+],
+[
+"’ve",
+null
+]
+],
+"they'd": [
+[
+"they",
+"they"
+],
+[
+"'d",
+"'d"
+]
+],
+"they'd've": [
+[
+"they",
+"they"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"they'll": [
+[
+"they",
+"they"
+],
+[
+"'ll",
+"will"
+]
+],
+"they'll've": [
+[
+"they",
+"they"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"they're": [
+[
+"they",
+"they"
+],
+[
+"'re",
+"are"
+]
+],
+"they've": [
+[
+"they",
+"they"
+],
+[
+"'ve",
+"have"
+]
+],
+"theyd": [
+[
+"they",
+"they"
+],
+[
+"d",
+"'d"
+]
+],
+"theydve": [
+[
+"they",
+"they"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"theyll": [
+[
+"they",
+"they"
+],
+[
+"ll",
+"will"
+]
+],
+"theyllve": [
+[
+"they",
+"they"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"theyre": [
+[
+"they",
+"they"
+],
+[
+"re",
+"are"
+]
+],
+"theyve": [
+[
+"they",
+"they"
+],
+[
+"ve",
+"have"
+]
+],
+"they’d": [
+[
+"they",
+"they"
+],
+[
+"’d",
+"'d"
+]
+],
+"they’d’ve": [
+[
+"they",
+"they"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"they’ll": [
+[
+"they",
+"they"
+],
+[
+"’ll",
+"will"
+]
+],
+"they’ll’ve": [
+[
+"they",
+"they"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"they’re": [
+[
+"they",
+"they"
+],
+[
+"’re",
+"are"
+]
+],
+"they’ve": [
+[
+"they",
+"they"
+],
+[
+"’ve",
+"have"
+]
+],
+"this'd": [
+[
+"this",
+"this"
+],
+[
+"'d",
+"'d"
+]
+],
+"this'd've": [
+[
+"this",
+"this"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"this'll": [
+[
+"this",
+"this"
+],
+[
+"'ll",
+"will"
+]
+],
+"this'll've": [
+[
+"this",
+"this"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"this's": [
+[
+"this",
+"this"
+],
+[
+"'s",
+"'s"
+]
+],
+"thisd": [
+[
+"this",
+"this"
+],
+[
+"d",
+"'d"
+]
+],
+"thisdve": [
+[
+"this",
+"this"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"thisll": [
+[
+"this",
+"this"
+],
+[
+"ll",
+"will"
+]
+],
+"thisllve": [
+[
+"this",
+"this"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"thiss": [
+[
+"this",
+"this"
+],
+[
+"s",
+null
+]
+],
+"this’d": [
+[
+"this",
+"this"
+],
+[
+"’d",
+"'d"
+]
+],
+"this’d’ve": [
+[
+"this",
+"this"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"this’ll": [
+[
+"this",
+"this"
+],
+[
+"’ll",
+"will"
+]
+],
+"this’ll’ve": [
+[
+"this",
+"this"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"this’s": [
+[
+"this",
+"this"
+],
+[
+"’s",
+"'s"
+]
+],
+"those'd": [
+[
+"those",
+"those"
+],
+[
+"'d",
+"'d"
+]
+],
+"those'd've": [
+[
+"those",
+"those"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"those'll": [
+[
+"those",
+"those"
+],
+[
+"'ll",
+"will"
+]
+],
+"those'll've": [
+[
+"those",
+"those"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"those're": [
+[
+"those",
+"those"
+],
+[
+"'re",
+"are"
+]
+],
+"those've": [
+[
+"those",
+"those"
+],
+[
+"'ve",
+null
+]
+],
+"thosed": [
+[
+"those",
+"those"
+],
+[
+"d",
+"'d"
+]
+],
+"thosedve": [
+[
+"those",
+"those"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"thosell": [
+[
+"those",
+"those"
+],
+[
+"ll",
+"will"
+]
+],
+"thosellve": [
+[
+"those",
+"those"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"thosere": [
+[
+"those",
+"those"
+],
+[
+"re",
+"are"
+]
+],
+"thoseve": [
+[
+"those",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"those’d": [
+[
+"those",
+"those"
+],
+[
+"’d",
+"'d"
+]
+],
+"those’d’ve": [
+[
+"those",
+"those"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"those’ll": [
+[
+"those",
+"those"
+],
+[
+"’ll",
+"will"
+]
+],
+"those’ll’ve": [
+[
+"those",
+"those"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"those’re": [
+[
+"those",
+"those"
+],
+[
+"’re",
+"are"
+]
+],
+"those’ve": [
+[
+"those",
+"those"
+],
+[
+"’ve",
+null
+]
+],
+"u.": [
+[
+"u.",
+null
+]
+],
+"v.": [
+[
+"v.",
+null
+]
+],
+"v.s.": [
+[
+"v.s.",
+null
+]
+],
+"v.v": [
+[
+"v.v",
+null
+]
+],
+"v_v": [
+[
+"v_v",
+null
+]
+],
+"vs.": [
+[
+"vs.",
+null
+]
+],
+"w.": [
+[
+"w.",
+null
+]
+],
+"w/o": [
+[
+"w/o",
+"without"
+]
+],
+"wasn't": [
+[
+"was",
+"was"
+],
+[
+"n't",
+"not"
+]
+],
+"wasnt": [
+[
+"was",
+"was"
+],
+[
+"nt",
+"not"
+]
+],
+"wasn’t": [
+[
+"was",
+"was"
+],
+[
+"n’t",
+"not"
+]
+],
+"we'd": [
+[
+"we",
+"we"
+],
+[
+"'d",
+"'d"
+]
+],
+"we'd've": [
+[
+"we",
+"we"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"we'll": [
+[
+"we",
+"we"
+],
+[
+"'ll",
+"will"
+]
+],
+"we'll've": [
+[
+"we",
+"we"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"we're": [
+[
+"we",
+"we"
+],
+[
+"'re",
+"are"
+]
+],
+"we've": [
+[
+"we",
+"we"
+],
+[
+"'ve",
+"have"
+]
+],
+"wed": [
+[
+"we",
+"we"
+],
+[
+"d",
+"'d"
+]
+],
+"wedve": [
+[
+"we",
+"we"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"wellve": [
+[
+"we",
+"we"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"weren't": [
+[
+"were",
+"were"
+],
+[
+"n't",
+"not"
+]
+],
+"werent": [
+[
+"were",
+"were"
+],
+[
+"nt",
+"not"
+]
+],
+"weren’t": [
+[
+"were",
+"were"
+],
+[
+"n’t",
+"not"
+]
+],
+"weve": [
+[
+"we",
+"we"
+],
+[
+"ve",
+"have"
+]
+],
+"we’d": [
+[
+"we",
+"we"
+],
+[
+"’d",
+"'d"
+]
+],
+"we’d’ve": [
+[
+"we",
+"we"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"we’ll": [
+[
+"we",
+"we"
+],
+[
+"’ll",
+"will"
+]
+],
+"we’ll’ve": [
+[
+"we",
+"we"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"we’re": [
+[
+"we",
+"we"
+],
+[
+"’re",
+"are"
+]
+],
+"we’ve": [
+[
+"we",
+"we"
+],
+[
+"’ve",
+"have"
+]
+],
+"what'd": [
+[
+"what",
+"what"
+],
+[
+"'d",
+"'d"
+]
+],
+"what'd've": [
+[
+"what",
+"what"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"what'll": [
+[
+"what",
+"what"
+],
+[
+"'ll",
+"will"
+]
+],
+"what'll've": [
+[
+"what",
+"what"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"what're": [
+[
+"what",
+"what"
+],
+[
+"'re",
+"are"
+]
+],
+"what's": [
+[
+"what",
+"what"
+],
+[
+"'s",
+"'s"
+]
+],
+"what've": [
+[
+"what",
+"what"
+],
+[
+"'ve",
+null
+]
+],
+"whatd": [
+[
+"what",
+"what"
+],
+[
+"d",
+"'d"
+]
+],
+"whatdve": [
+[
+"what",
+"what"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"whatll": [
+[
+"what",
+"what"
+],
+[
+"ll",
+"will"
+]
+],
+"whatllve": [
+[
+"what",
+"what"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"whatre": [
+[
+"what",
+"what"
+],
+[
+"re",
+"are"
+]
+],
+"whats": [
+[
+"what",
+"what"
+],
+[
+"s",
+null
+]
+],
+"whatve": [
+[
+"what",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"what’d": [
+[
+"what",
+"what"
+],
+[
+"’d",
+"'d"
+]
+],
+"what’d’ve": [
+[
+"what",
+"what"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"what’ll": [
+[
+"what",
+"what"
+],
+[
+"’ll",
+"will"
+]
+],
+"what’ll’ve": [
+[
+"what",
+"what"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"what’re": [
+[
+"what",
+"what"
+],
+[
+"’re",
+"are"
+]
+],
+"what’s": [
+[
+"what",
+"what"
+],
+[
+"’s",
+"'s"
+]
+],
+"what’ve": [
+[
+"what",
+"what"
+],
+[
+"’ve",
+null
+]
+],
+"when'd": [
+[
+"when",
+"when"
+],
+[
+"'d",
+"'d"
+]
+],
+"when'd've": [
+[
+"when",
+"when"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"when'll": [
+[
+"when",
+"when"
+],
+[
+"'ll",
+"will"
+]
+],
+"when'll've": [
+[
+"when",
+"when"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"when're": [
+[
+"when",
+"when"
+],
+[
+"'re",
+"are"
+]
+],
+"when's": [
+[
+"when",
+"when"
+],
+[
+"'s",
+"'s"
+]
+],
+"when've": [
+[
+"when",
+"when"
+],
+[
+"'ve",
+null
+]
+],
+"whend": [
+[
+"when",
+"when"
+],
+[
+"d",
+"'d"
+]
+],
+"whendve": [
+[
+"when",
+"when"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"whenll": [
+[
+"when",
+"when"
+],
+[
+"ll",
+"will"
+]
+],
+"whenllve": [
+[
+"when",
+"when"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"whenre": [
+[
+"when",
+"when"
+],
+[
+"re",
+"are"
+]
+],
+"whens": [
+[
+"when",
+"when"
+],
+[
+"s",
+null
+]
+],
+"whenve": [
+[
+"when",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"when’d": [
+[
+"when",
+"when"
+],
+[
+"’d",
+"'d"
+]
+],
+"when’d’ve": [
+[
+"when",
+"when"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"when’ll": [
+[
+"when",
+"when"
+],
+[
+"’ll",
+"will"
+]
+],
+"when’ll’ve": [
+[
+"when",
+"when"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"when’re": [
+[
+"when",
+"when"
+],
+[
+"’re",
+"are"
+]
+],
+"when’s": [
+[
+"when",
+"when"
+],
+[
+"’s",
+"'s"
+]
+],
+"when’ve": [
+[
+"when",
+"when"
+],
+[
+"’ve",
+null
+]
+],
+"where'd": [
+[
+"where",
+"where"
+],
+[
+"'d",
+"'d"
+]
+],
+"where'd've": [
+[
+"where",
+"where"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"where'll": [
+[
+"where",
+"where"
+],
+[
+"'ll",
+"will"
+]
+],
+"where'll've": [
+[
+"where",
+"where"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"where're": [
+[
+"where",
+"where"
+],
+[
+"'re",
+"are"
+]
+],
+"where's": [
+[
+"where",
+"where"
+],
+[
+"'s",
+"'s"
+]
+],
+"where've": [
+[
+"where",
+"where"
+],
+[
+"'ve",
+null
+]
+],
+"whered": [
+[
+"where",
+"where"
+],
+[
+"d",
+"'d"
+]
+],
+"wheredve": [
+[
+"where",
+"where"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"wherell": [
+[
+"where",
+"where"
+],
+[
+"ll",
+"will"
+]
+],
+"wherellve": [
+[
+"where",
+"where"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"wherere": [
+[
+"where",
+"where"
+],
+[
+"re",
+"are"
+]
+],
+"wheres": [
+[
+"where",
+"where"
+],
+[
+"s",
+null
+]
+],
+"whereve": [
+[
+"where",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"where’d": [
+[
+"where",
+"where"
+],
+[
+"’d",
+"'d"
+]
+],
+"where’d’ve": [
+[
+"where",
+"where"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"where’ll": [
+[
+"where",
+"where"
+],
+[
+"’ll",
+"will"
+]
+],
+"where’ll’ve": [
+[
+"where",
+"where"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"where’re": [
+[
+"where",
+"where"
+],
+[
+"’re",
+"are"
+]
+],
+"where’s": [
+[
+"where",
+"where"
+],
+[
+"’s",
+"'s"
+]
+],
+"where’ve": [
+[
+"where",
+"where"
+],
+[
+"’ve",
+null
+]
+],
+"who'd": [
+[
+"who",
+"who"
+],
+[
+"'d",
+"'d"
+]
+],
+"who'd've": [
+[
+"who",
+"who"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"who'll": [
+[
+"who",
+"who"
+],
+[
+"'ll",
+"will"
+]
+],
+"who'll've": [
+[
+"who",
+"who"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"who're": [
+[
+"who",
+"who"
+],
+[
+"'re",
+"are"
+]
+],
+"who's": [
+[
+"who",
+"who"
+],
+[
+"'s",
+"'s"
+]
+],
+"who've": [
+[
+"who",
+"who"
+],
+[
+"'ve",
+null
+]
+],
+"whod": [
+[
+"who",
+"who"
+],
+[
+"d",
+"'d"
+]
+],
+"whodve": [
+[
+"who",
+"who"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"wholl": [
+[
+"who",
+"who"
+],
+[
+"ll",
+"will"
+]
+],
+"whollve": [
+[
+"who",
+"who"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"whos": [
+[
+"who",
+"who"
+],
+[
+"s",
+null
+]
+],
+"whove": [
+[
+"who",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"who’d": [
+[
+"who",
+"who"
+],
+[
+"’d",
+"'d"
+]
+],
+"who’d’ve": [
+[
+"who",
+"who"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"who’ll": [
+[
+"who",
+"who"
+],
+[
+"’ll",
+"will"
+]
+],
+"who’ll’ve": [
+[
+"who",
+"who"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"who’re": [
+[
+"who",
+"who"
+],
+[
+"’re",
+"are"
+]
+],
+"who’s": [
+[
+"who",
+"who"
+],
+[
+"’s",
+"'s"
+]
+],
+"who’ve": [
+[
+"who",
+"who"
+],
+[
+"’ve",
+null
+]
+],
+"why'd": [
+[
+"why",
+"why"
+],
+[
+"'d",
+"'d"
+]
+],
+"why'd've": [
+[
+"why",
+"why"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"why'll": [
+[
+"why",
+"why"
+],
+[
+"'ll",
+"will"
+]
+],
+"why'll've": [
+[
+"why",
+"why"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"why're": [
+[
+"why",
+"why"
+],
+[
+"'re",
+"are"
+]
+],
+"why's": [
+[
+"why",
+"why"
+],
+[
+"'s",
+"'s"
+]
+],
+"why've": [
+[
+"why",
+"why"
+],
+[
+"'ve",
+null
+]
+],
+"whyd": [
+[
+"why",
+"why"
+],
+[
+"d",
+"'d"
+]
+],
+"whydve": [
+[
+"why",
+"why"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"whyll": [
+[
+"why",
+"why"
+],
+[
+"ll",
+"will"
+]
+],
+"whyllve": [
+[
+"why",
+"why"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"whyre": [
+[
+"why",
+"why"
+],
+[
+"re",
+"are"
+]
+],
+"whys": [
+[
+"why",
+"why"
+],
+[
+"s",
+null
+]
+],
+"whyve": [
+[
+"why",
+null
+],
+[
+"ve",
+"have"
+]
+],
+"why’d": [
+[
+"why",
+"why"
+],
+[
+"’d",
+"'d"
+]
+],
+"why’d’ve": [
+[
+"why",
+"why"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"why’ll": [
+[
+"why",
+"why"
+],
+[
+"’ll",
+"will"
+]
+],
+"why’ll’ve": [
+[
+"why",
+"why"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"why’re": [
+[
+"why",
+"why"
+],
+[
+"’re",
+"are"
+]
+],
+"why’s": [
+[
+"why",
+"why"
+],
+[
+"’s",
+"'s"
+]
+],
+"why’ve": [
+[
+"why",
+"why"
+],
+[
+"’ve",
+null
+]
+],
+"won't": [
+[
+"wo",
+"will"
+],
+[
+"n't",
+"not"
+]
+],
+"won't've": [
+[
+"wo",
+"will"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"wont": [
+[
+"wo",
+"will"
+],
+[
+"nt",
+"not"
+]
+],
+"wontve": [
+[
+"wo",
+"will"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"won’t": [
+[
+"wo",
+"will"
+],
+[
+"n’t",
+"not"
+]
+],
+"won’t’ve": [
+[
+"wo",
+"will"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"would've": [
+[
+"would",
+"would"
+],
+[
+"'ve",
+null
+]
+],
+"wouldn't": [
+[
+"would",
+"would"
+],
+[
+"n't",
+"not"
+]
+],
+"wouldn't've": [
+[
+"would",
+"would"
+],
+[
+"n't",
+"not"
+],
+[
+"'ve",
+"have"
+]
+],
+"wouldnt": [
+[
+"would",
+"would"
+],
+[
+"nt",
+"not"
+]
+],
+"wouldntve": [
+[
+"would",
+"would"
+],
+[
+"nt",
+"not"
+],
+[
+"ve",
+"have"
+]
+],
+"wouldn’t": [
+[
+"would",
+"would"
+],
+[
+"n’t",
+"not"
+]
+],
+"wouldn’t’ve": [
+[
+"would",
+"would"
+],
+[
+"n’t",
+"not"
+],
+[
+"’ve",
+"have"
+]
+],
+"wouldve": [
+[
+"would",
+"would"
+],
+[
+"ve",
+null
+]
+],
+"would’ve": [
+[
+"would",
+"would"
+],
+[
+"’ve",
+null
+]
+],
+"x.": [
+[
+"x.",
+null
+]
+],
+"xD": [
+[
+"xD",
+null
+]
+],
+"xDD": [
+[
+"xDD",
+null
+]
+],
+"y'all": [
+[
+"y'",
+"you"
+],
+[
+"all",
+null
+]
+],
+"y.": [
+[
+"y.",
+null
+]
+],
+"yall": [
+[
+"y",
+"you"
+],
+[
+"all",
+null
+]
+],
+"you'd": [
+[
+"you",
+"you"
+],
+[
+"'d",
+"'d"
+]
+],
+"you'd've": [
+[
+"you",
+"you"
+],
+[
+"'d",
+"would"
+],
+[
+"'ve",
+"have"
+]
+],
+"you'll": [
+[
+"you",
+"you"
+],
+[
+"'ll",
+"will"
+]
+],
+"you'll've": [
+[
+"you",
+"you"
+],
+[
+"'ll",
+"will"
+],
+[
+"'ve",
+"have"
+]
+],
+"you're": [
+[
+"you",
+"you"
+],
+[
+"'re",
+"are"
+]
+],
+"you've": [
+[
+"you",
+"you"
+],
+[
+"'ve",
+"have"
+]
+],
+"youd": [
+[
+"you",
+"you"
+],
+[
+"d",
+"'d"
+]
+],
+"youdve": [
+[
+"you",
+"you"
+],
+[
+"d",
+"would"
+],
+[
+"ve",
+"have"
+]
+],
+"youll": [
+[
+"you",
+"you"
+],
+[
+"ll",
+"will"
+]
+],
+"youllve": [
+[
+"you",
+"you"
+],
+[
+"ll",
+"will"
+],
+[
+"ve",
+"have"
+]
+],
+"youre": [
+[
+"you",
+"you"
+],
+[
+"re",
+"are"
+]
+],
+"youve": [
+[
+"you",
+"you"
+],
+[
+"ve",
+"have"
+]
+],
+"you’d": [
+[
+"you",
+"you"
+],
+[
+"’d",
+"'d"
+]
+],
+"you’d’ve": [
+[
+"you",
+"you"
+],
+[
+"’d",
+"would"
+],
+[
+"’ve",
+"have"
+]
+],
+"you’ll": [
+[
+"you",
+"you"
+],
+[
+"’ll",
+"will"
+]
+],
+"you’ll’ve": [
+[
+"you",
+"you"
+],
+[
+"’ll",
+"will"
+],
+[
+"’ve",
+"have"
+]
+],
+"you’re": [
+[
+"you",
+"you"
+],
+[
+"’re",
+"are"
+]
+],
+"you’ve": [
+[
+"you",
+"you"
+],
+[
+"’ve",
+"have"
+]
+],
+"y’all": [
+[
+"y’",
+"you"
+],
+[
+"all",
+null
+]
+],
+"z.": [
+[
+"z.",
+null
+]
+],
+" ": [
+[
+" ",
+"  "
+]
+],
+"¯\\(ツ)/¯": [
+[
+"¯\\(ツ)/¯",
+null
+]
+],
+"°C.": [
+[
+"°",
+null
+],
+[
+"C",
+null
+],
+[
+".",
+null
+]
+],
+"°F.": [
+[
+"°",
+null
+],
+[
+"F",
+null
+],
+[
+".",
+null
+]
+],
+"°K.": [
+[
+"°",
+null
+],
+[
+"K",
+null
+],
+[
+".",
+null
+]
+],
+"°c.": [
+[
+"°",
+null
+],
+[
+"c",
+null
+],
+[
+".",
+null
+]
+],
+"°f.": [
+[
+"°",
+null
+],
+[
+"f",
+null
+],
+[
+".",
+null
+]
+],
+"°k.": [
+[
+"°",
+null
+],
+[
+"k",
+null
+],
+[
+".",
+null
+]
+],
+"ä.": [
+[
+"ä.",
+null
+]
+],
+"ö.": [
+[
+"ö.",
+null
+]
+],
+"ü.": [
+[
+"ü.",
+null
+]
+],
+"ಠ_ಠ": [
+[
+"ಠ_ಠ",
+null
+]
+],
+"ಠ︵ಠ": [
+[
+"ಠ︵ಠ",
+null
+]
+],
+"—": [
+[
+"—",
+null
+]
+],
+"‘S": [
+[
+"‘S",
+"'s"
+]
+],
+"‘s": [
+[
+"‘s",
+"'s"
+]
+],
+"’": [
+[
+"’",
+null
+]
+],
+"’Cause": [
+[
+"’Cause",
+"because"
+]
+],
+"’Cos": [
+[
+"’Cos",
+"because"
+]
+],
+"’Coz": [
+[
+"’Coz",
+"because"
+]
+],
+"’Cuz": [
+[
+"’Cuz",
+"because"
+]
+],
+"’S": [
+[
+"’S",
+"'s"
+]
+],
+"’bout": [
+[
+"’bout",
+"about"
+]
+],
+"’cause": [
+[
+"’cause",
+"because"
+]
+],
+"’cos": [
+[
+"’cos",
+"because"
+]
+],
+"’coz": [
+[
+"’coz",
+"because"
+]
+],
+"’cuz": [
+[
+"’cuz",
+"because"
+]
+],
+"’d": [
+[
+"’d",
+null
+]
+],
+"’em": [
+[
+"’em",
+"them"
+]
+],
+"’ll": [
+[
+"’ll",
+"will"
+]
+],
+"’nuff": [
+[
+"’nuff",
+"enough"
+]
+],
+"’re": [
+[
+"’re",
+"are"
+]
+],
+"’s": [
+[
+"’s",
+"'s"
+]
+],
+"’’": [
+[
+"’’",
+null
+]
+]
+}

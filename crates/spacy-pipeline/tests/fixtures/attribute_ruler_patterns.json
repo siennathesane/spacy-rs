@@ -1,0 +1,2792 @@
+[
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "_SP"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "SPACE",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "."
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctType=Peri"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": ","
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctType=Comm"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "-LRB-"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctSide=Ini|PunctType=Brck"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "-RRB-"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctSide=Fin|PunctType=Brck"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "``"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctSide=Ini|PunctType=Quot"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "\"\""
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctSide=Fin|PunctType=Quot"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "''"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctSide=Fin|PunctType=Quot"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": ":"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "$"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "SYM",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "#"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "SYM",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "AFX"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADJ",
+   "MORPH": "Hyph=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "CC"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "CCONJ",
+   "MORPH": "ConjType=Cmp"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "CD"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "NUM",
+   "MORPH": "NumType=Card"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "DET",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "EX"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "FW"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "X",
+   "MORPH": "Foreign=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "HYPH"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "PunctType=Dash"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "IN"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADP",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "JJ"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADJ",
+   "MORPH": "Degree=Pos"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "JJR"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADJ",
+   "MORPH": "Degree=Cmp"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "JJS"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADJ",
+   "MORPH": "Degree=Sup"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "LS"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "X",
+   "MORPH": "NumType=Ord"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "MORPH": "VerbType=Mod"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NIL"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "X",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "NOUN",
+   "MORPH": "Number=Sing"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NNP"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PROPN",
+   "MORPH": "Number=Sing"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NNPS"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PROPN",
+   "MORPH": "Number=Plur"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NNS"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "NOUN",
+   "MORPH": "Number=Plur"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PDT"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "DET",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "POS"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PART",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RB"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RBR"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "Degree=Cmp"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RBS"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "Degree=Sup"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RP"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADP",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "SYM"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "SYM",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "TO"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PART",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "UH"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "INTJ",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VB"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "VerbForm=Inf"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBD"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "Tense=Past|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBG"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "Aspect=Prog|Tense=Pres|VerbForm=Part"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBN"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "Aspect=Perf|Tense=Past|VerbForm=Part"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBP"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBZ"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "WDT"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "DET",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "WP"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "WP$"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "DET",
+   "MORPH": "Poss=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "WRB"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "SCONJ",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "ADD"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "X",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NFP"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PUNCT",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "GW"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "X",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "XX"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "X",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "BES"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "HVS"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "CC",
+     "LOWER": "but",
+     "DEP": "advmod"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT",
+     "LOWER": "a"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Definite=Ind|PronType=Art"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT",
+     "LOWER": "an"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Definite=Ind|PronType=Art"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT",
+     "LOWER": "the"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Definite=Def|PronType=Art"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT",
+     "LOWER": "this"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Number=Sing|PronType=Dem"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT",
+     "LOWER": "that"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Number=Sing|PronType=Dem"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT",
+     "LOWER": "these"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Number=Plur|PronType=Dem"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "DT",
+     "LOWER": "those"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Number=Plur|PronType=Dem"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "WDT",
+     "LOWER": "that"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "PronType=Rel"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "IN",
+     "LOWER": {
+      "IN": [
+       "that",
+       "if",
+       "because",
+       "while",
+       "since",
+       "so",
+       "whether",
+       "although",
+       "though",
+       "unless",
+       "once",
+       "cause",
+       "upon",
+       "till",
+       "whereas",
+       "whilst",
+       "except",
+       "despite",
+       "wether",
+       "but",
+       "becuse",
+       "whie",
+       "it",
+       "w/out",
+       "albeit",
+       "save",
+       "besides",
+       "becouse",
+       "coz",
+       "til",
+       "ask",
+       "i'd",
+       "seince",
+       "tho",
+       "sice",
+       "will"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "SCONJ"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "something"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "anyone"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "anything"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "nothing"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "someone"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "everything"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "everyone"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "everybody"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "nobody"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "somebody"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "anybody"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "NN",
+     "LOWER": "any1"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON",
+   "MORPH": "Number=Sing|PronType=Ind"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "can"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "could"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "may"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "might"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "must"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "should"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "will"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "would"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "'d"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "would",
+   "MORPH": "VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "i"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "I",
+   "POS": "PRON",
+   "MORPH": "Case=Nom|Number=Sing|Person=1|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "me"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "I",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Number=Sing|Person=1|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "you"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "you",
+   "POS": "PRON",
+   "MORPH": "Person=2|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "he"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "he",
+   "POS": "PRON",
+   "MORPH": "Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "him"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "he",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "she"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "she",
+   "POS": "PRON",
+   "MORPH": "Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "her"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "she",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "it"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "it",
+   "POS": "PRON",
+   "MORPH": "Gender=Neut|Number=Sing|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "we"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "we",
+   "POS": "PRON",
+   "MORPH": "Case=Nom|Number=Plur|Person=1|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "us"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "we",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Number=Plur|Person=1|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "they"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "they",
+   "POS": "PRON",
+   "MORPH": "Case=Nom|Number=Plur|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "them"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "they",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Number=Plur|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "mine"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "mine",
+   "POS": "PRON",
+   "MORPH": "Number=Sing|Person=1|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "his"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "his",
+   "POS": "PRON",
+   "MORPH": "Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "hers"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "hers",
+   "POS": "PRON",
+   "MORPH": "Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "its"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "its",
+   "POS": "PRON",
+   "MORPH": "Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "ours"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "ours",
+   "POS": "PRON",
+   "MORPH": "Number=Plur|Person=1|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "yours"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "yours",
+   "POS": "PRON",
+   "MORPH": "Number=Plur|Person=2|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "theirs"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "theirs",
+   "POS": "PRON",
+   "MORPH": "Number=Plur|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "myself"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "myself",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Number=Sing|Person=1|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "yourself"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "yourself",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Person=2|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "himself"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "himself",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "herself"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "herself",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "itself"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "itself",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "themself"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "themself",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Number=Sing|Person=3|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "ourselves"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "ourselves",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Number=Plur|Person=1|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "yourselves"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "yourselves",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Person=2|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP",
+     "LOWER": "themselves"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "themselves",
+   "POS": "PRON",
+   "MORPH": "Case=Acc|Number=Plur|Person=3|PronType=Prs|Reflex=Yes"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$",
+     "LOWER": "my"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "my",
+   "MORPH": "Number=Sing|Person=1|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$",
+     "LOWER": "your"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "your",
+   "MORPH": "Person=2|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$",
+     "LOWER": "his"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "his",
+   "MORPH": "Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$",
+     "LOWER": "her"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "her",
+   "MORPH": "Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$",
+     "LOWER": "its"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "its",
+   "MORPH": "Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$",
+     "LOWER": "our"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "our",
+   "MORPH": "Number=Plur|Person=1|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "PRP$",
+     "LOWER": "their"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "their",
+   "MORPH": "Number=Plur|Person=3|Poss=Yes|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RB",
+     "LOWER": "here"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "PronType=Dem"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RB",
+     "LOWER": {
+      "IN": [
+       "not",
+       "n't",
+       "nt",
+       "n’t"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PART",
+   "MORPH": "Polarity=Neg",
+   "LEMMA": "not"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RB",
+     "LOWER": "once"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "NumType=Mult"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RB",
+     "LOWER": "then"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "PronType=Dem"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RB",
+     "LOWER": "there"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "PronType=Dem"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "RB",
+     "LOWER": "well"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "ADV",
+   "MORPH": "Degree=Pos"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VB",
+     "LOWER": {
+      "IN": [
+       "be",
+       "do",
+       "have",
+       "of",
+       "'ve"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "MORPH": "VerbForm=Inf"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBP",
+     "LOWER": "do"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBN",
+     "LOWER": "been"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be",
+   "POS": "AUX",
+   "MORPH": "Tense=Past|VerbForm=Part"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBG",
+     "LOWER": "being"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be",
+   "POS": "AUX",
+   "MORPH": "VerbForm=Ger"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBZ",
+     "LOWER": {
+      "IN": [
+       "is",
+       "'s"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBZ",
+     "LOWER": "has"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "have",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBZ",
+     "LOWER": "does"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "do",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBP",
+     "LOWER": {
+      "IN": [
+       "are",
+       "'re"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBP",
+     "LOWER": {
+      "IN": [
+       "am",
+       "'m"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBP",
+     "LOWER": "do"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBP",
+     "LOWER": {
+      "IN": [
+       "have",
+       "'ve"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "have",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBP",
+     "LOWER": "'s"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBD",
+     "LOWER": "was"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBD",
+     "LOWER": "were"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be",
+   "POS": "AUX",
+   "MORPH": "Mood=Ind|Tense=Past|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBD",
+     "LOWER": "did"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "LEMMA": "do"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBD",
+     "LOWER": "had"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "LEMMA": "have"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBN",
+     "LOWER": "had"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "LEMMA": "have"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBD",
+     "LOWER": "'d"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX",
+   "LEMMA": "have",
+   "MORPH": "Mood=Ind|Tense=Past|VerbForm=Fin"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "i",
+     "DEP": "nsubj"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Case=Nom|Number=Sing|Person=1|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": {
+      "IN": [
+       "VBP",
+       "VBZ"
+      ]
+     },
+     "LOWER": "ai"
+    },
+    {
+     "LOWER": {
+      "REGEX": "^n'?t$"
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "be"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "ca"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "can"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "sha"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "shall"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "MD",
+     "LOWER": "wo"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "will"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "doin'"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "do"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "goin'"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "go"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": {
+      "REGEX": "^n[ou]thin'$"
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "nothing"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "ol'"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "old"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "somethin'"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "something"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "'em"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "them"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "'ll"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "will"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "gon"
+    },
+    {
+     "LOWER": "na"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "go"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "gon"
+    },
+    {
+     "LOWER": "na"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "to"
+  },
+  "index": 1
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "got"
+    },
+    {
+     "LOWER": "ta"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "to"
+  },
+  "index": 1
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "let"
+    },
+    {
+     "LOWER": "'s"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "us"
+  },
+  "index": 1
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "c'm"
+    },
+    {
+     "LOWER": "on"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "come"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": {
+      "REGEX": "^y'?$"
+     }
+    },
+    {
+     "LOWER": "all"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "you"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "'nuff"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "enough"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "you",
+     "DEP": "nsubj"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Case=Nom|Person=2|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "it",
+     "DEP": "nsubj"
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "i",
+     "DEP": {
+      "IN": [
+       "dobj",
+       "pobj"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Case=Acc|Number=Sing|Person=1|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "you",
+     "DEP": {
+      "IN": [
+       "dobj",
+       "pobj"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Case=Acc|Person=2|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": "it",
+     "DEP": {
+      "IN": [
+       "dobj",
+       "pobj"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "MORPH": "Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": {
+      "NOT_IN": [
+       "TO",
+       ""
+      ]
+     },
+     "DEP": {
+      "IN": [
+       "aux",
+       "auxpass"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "AUX"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "LOWER": {
+      "IN": [
+       "do",
+       "does",
+       "did",
+       "'d",
+       "have",
+       "has",
+       "had"
+      ]
+     },
+     "DEP": {
+      "IN": [
+       "ROOT",
+       "advcl",
+       "ccomp",
+       "conj",
+       "relcl",
+       "xcomp"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "IN",
+     "DEP": "mark"
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "SCONJ"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "DEP": {
+      "NOT_IN": [
+       "det",
+       "quantmod",
+       ""
+      ]
+     },
+     "TAG": {
+      "IN": [
+       "DT",
+       "WDT"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "PRON"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "DEP": "expl"
+    },
+    {
+     "LOWER": {
+      "IN": [
+       "is",
+       "are",
+       "was",
+       "were",
+       "'s",
+       "'re"
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "VERB"
+  },
+  "index": 1
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "VBZ",
+     "LOWER": "gets"
+    }
+   ],
+   [
+    {
+     "TAG": "VBD",
+     "LOWER": "got"
+    }
+   ]
+  ],
+  "attrs": {
+   "LEMMA": "get"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "TAG": "_SP",
+     "IS_SPACE": false
+    }
+   ]
+  ],
+  "attrs": {
+   "POS": "X",
+   "MORPH": "_"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "IS_SPACE": true,
+     "DEP": {
+      "NOT_IN": [
+       ""
+      ]
+     }
+    }
+   ]
+  ],
+  "attrs": {
+   "DEP": "dep"
+  },
+  "index": 0
+ },
+ {
+  "patterns": [
+   [
+    {
+     "IS_SPACE": true
+    }
+   ]
+  ],
+  "attrs": {
+   "TAG": "_SP",
+   "POS": "SPACE",
+   "MORPH": "_"
+  },
+  "index": 0
+ }
+]

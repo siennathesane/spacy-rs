@@ -1,0 +1,10 @@
+[package]
+name = "spacy-tokenizer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+spacy-core = { workspace = true }
+fancy-regex = { workspace = true }
+serde_json = { workspace = true }

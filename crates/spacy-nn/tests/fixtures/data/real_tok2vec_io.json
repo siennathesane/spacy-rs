@@ -1,0 +1,18 @@
+{
+ "texts": [
+  "The quick brown fox jumps over the lazy dog.",
+  "I like turtles, and Server2008 usernames!"
+ ],
+ "columns": [
+  "NORM",
+  "PREFIX",
+  "SUFFIX",
+  "SHAPE",
+  "SPACY",
+  "IS_SPACE"
+ ],
+ "doc_lengths": [
+  10,
+  8
+ ]
+}

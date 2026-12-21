@@ -1,0 +1,355 @@
+[
+ {
+  "note": "regular+irregular",
+  "words": [
+   "foxes",
+   "running",
+   "geese",
+   "mice",
+   "better",
+   "was",
+   "cats"
+  ],
+  "pos": [
+   "NOUN",
+   "VERB",
+   "NOUN",
+   "NOUN",
+   "ADJ",
+   "AUX",
+   "NOUN"
+  ],
+  "morph": [
+   "Number=Plur",
+   "VerbForm=Ger",
+   "Number=Plur",
+   "Number=Plur",
+   "Degree=Cmp",
+   "Tense=Past",
+   "Number=Plur"
+  ],
+  "candidates": [
+   [
+    "fox"
+   ],
+   [
+    "run"
+   ],
+   [
+    "goose"
+   ],
+   [
+    "mouse"
+   ],
+   [
+    "well",
+    "good"
+   ],
+   [
+    "was"
+   ],
+   [
+    "cat"
+   ]
+  ],
+  "chosen": [
+   "fox",
+   "run",
+   "goose",
+   "mouse",
+   "well",
+   "was",
+   "cat"
+  ]
+ },
+ {
+  "note": "propn",
+  "words": [
+   "New",
+   "York"
+  ],
+  "pos": [
+   "PROPN",
+   "PROPN"
+  ],
+  "morph": [
+   "",
+   ""
+  ],
+  "candidates": [
+   [
+    "New"
+   ],
+   [
+    "York"
+   ]
+  ],
+  "chosen": [
+   "New",
+   "York"
+  ]
+ },
+ {
+  "note": "base forms",
+  "words": [
+   "The",
+   "cat"
+  ],
+  "pos": [
+   "DET",
+   "NOUN"
+  ],
+  "morph": [
+   "Definite=Def|PronType=Art",
+   "Number=Sing"
+  ],
+  "candidates": [
+   [
+    "the"
+   ],
+   [
+    "cat"
+   ]
+  ],
+  "chosen": [
+   "the",
+   "cat"
+  ]
+ },
+ {
+  "note": "suffix collisions",
+  "words": [
+   "studies",
+   "studying"
+  ],
+  "pos": [
+   "NOUN",
+   "VERB"
+  ],
+  "morph": [
+   "Number=Sing",
+   "VerbForm=Ger"
+  ],
+  "candidates": [
+   [
+    "studies"
+   ],
+   [
+    "study"
+   ]
+  ],
+  "chosen": [
+   "studies",
+   "study"
+  ]
+ },
+ {
+  "note": "verb/noun",
+  "words": [
+   "met",
+   "meeting"
+  ],
+  "pos": [
+   "VERB",
+   "NOUN"
+  ],
+  "morph": [
+   "Tense=Past",
+   "Number=Sing"
+  ],
+  "candidates": [
+   [
+    "meet"
+   ],
+   [
+    "meeting"
+   ]
+  ],
+  "chosen": [
+   "meet",
+   "meeting"
+  ]
+ },
+ {
+  "note": "space+num",
+  "words": [
+   "  ",
+   "3.5"
+  ],
+  "pos": [
+   "SPACE",
+   "NUM"
+  ],
+  "morph": [
+   "",
+   ""
+  ],
+  "candidates": [
+   [
+    "  "
+   ],
+   [
+    "3.5"
+   ]
+  ],
+  "chosen": [
+   "  ",
+   "3.5"
+  ]
+ },
+ {
+  "note": "adj Degree=Pos -> lowered",
+  "words": [
+   "Second",
+   "Russian"
+  ],
+  "pos": [
+   "ADJ",
+   "ADJ"
+  ],
+  "morph": [
+   "Degree=Pos",
+   "Degree=Pos"
+  ],
+  "candidates": [
+   [
+    "second"
+   ],
+   [
+    "russian"
+   ]
+  ],
+  "chosen": [
+   "second",
+   "russian"
+  ]
+ },
+ {
+  "note": "noun Number=Sing -> lowered",
+  "words": [
+   "U.S.A."
+  ],
+  "pos": [
+   "NOUN"
+  ],
+  "morph": [
+   "Number=Sing"
+  ],
+  "candidates": [
+   [
+    "u.s.a."
+   ]
+  ],
+  "chosen": [
+   "u.s.a."
+  ]
+ },
+ {
+  "note": "curly quotes via punct rules",
+  "words": [
+   "‘",
+   "”"
+  ],
+  "pos": [
+   "PUNCT",
+   "PUNCT"
+  ],
+  "morph": [
+   "PunctSide=Ini|PunctType=Quot",
+   "PunctSide=Fin|PunctType=Quot"
+  ],
+  "candidates": [
+   [
+    "'"
+   ],
+   [
+    "\""
+   ]
+  ],
+  "chosen": [
+   "'",
+   "\""
+  ]
+ },
+ {
+  "note": "lowercase control (no morph, rules path)",
+  "words": [
+   "butter"
+  ],
+  "pos": [
+   "NOUN"
+  ],
+  "morph": [
+   ""
+  ],
+  "candidates": [
+   [
+    "butter"
+   ]
+  ],
+  "chosen": [
+   "butter"
+  ]
+ },
+ {
+  "note": "VBP-style base form (no Number)",
+  "words": [
+   "look"
+  ],
+  "pos": [
+   "VERB"
+  ],
+  "morph": [
+   "VerbForm=Fin|Tense=Pres"
+  ],
+  "candidates": [
+   [
+    "look"
+   ]
+  ],
+  "chosen": [
+   "look"
+  ]
+ },
+ {
+  "note": "inflected -> rules path",
+  "words": [
+   "looking"
+  ],
+  "pos": [
+   "VERB"
+  ],
+  "morph": [
+   "VerbForm=Fin|Tense=Pres|Number=Sing"
+  ],
+  "candidates": [
+   [
+    "look"
+   ]
+  ],
+  "chosen": [
+   "look"
+  ]
+ },
+ {
+  "note": "comparative -> rules path",
+  "words": [
+   "better"
+  ],
+  "pos": [
+   "ADJ"
+  ],
+  "morph": [
+   "Degree=Cmp"
+  ],
+  "candidates": [
+   [
+    "well",
+    "good"
+   ]
+  ],
+  "chosen": [
+   "well"
+  ]
+ }
+]
