@@ -71,7 +71,9 @@ Khmer, and similar. Use Python spaCy for these.
 
 ## Development
 
-Reference checkout: `../spaCy` at tag `release-v3.8.21`.
+Reference source: vendored as a git submodule at `vendor/spaCy`, pinned to
+tag `release-v3.8.21` (commit `cb8edd439`) — after cloning run
+`git submodule update --init`.
 
 ```sh
 cargo test --workspace          # after spacy-nn lands; otherwise per-crate:
