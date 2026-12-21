@@ -1,3 +1,6 @@
 [submodule "vendor/spaCy"]
 	path = vendor/spaCy
 	url = https://github.com/explosion/spaCy
+[submodule "vendor/spacy-transformers"]
+	path = vendor/spacy-transformers
+	url = https://github.com/explosion/spacy-transformers
