@@ -1,0 +1,3 @@
+[submodule "vendor/spaCy"]
+	path = vendor/spaCy
+	url = https://github.com/explosion/spaCy
