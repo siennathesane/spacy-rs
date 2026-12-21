@@ -16,7 +16,7 @@ spacy-syntax = { path = "crates/spacy-syntax" }
 spacy-pipeline = { path = "crates/spacy-pipeline" }
 ndarray = "0.16"
 ndarray-npy = "0.9"
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
 regex = "1"
 fancy-regex = "0.14"
 serde = { version = "1", features = ["derive"] }
