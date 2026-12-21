@@ -9,6 +9,9 @@ import json
 import os
 
 import spacy
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 import spacy.util
 from spacy.lang.en import English
 from spacy.lang.en.stop_words import STOP_WORDS

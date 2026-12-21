@@ -8,6 +8,9 @@ import random
 
 import en_core_web_sm
 import spacy
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 
 SCRATCH = os.path.dirname(os.path.abspath(__file__))
 FIX = os.path.abspath(

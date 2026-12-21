@@ -55,6 +55,9 @@ print("attribute ruler rules:", len(pats))
 # ---------------------------------------- replay fixture: attribute ruler
 # Build docs with given words+tags(+deps) and run the real attribute ruler.
 import spacy  # noqa: E402
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 
 nlp = spacy.load("en_core_web_sm")
 ar = nlp.get_pipe("attribute_ruler")

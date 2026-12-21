@@ -7,7 +7,7 @@ import json
 import sys
 
 from spacy.symbols import IDS
-
+import spacy  # noqa: E402assert spacy.__version__ == "3.8.21", (    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}")
 items = sorted(IDS.items(), key=lambda kv: kv[1])
 assert [i for _, i in items] == list(range(len(items))), "IDs must be 0..N contiguous"
 names = [n for n, _ in items]

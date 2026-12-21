@@ -179,6 +179,10 @@ def main():
     print("wrote py_unicode.rs")
 
     # ---- lex_attrs_data.rs ----
+    import spacy  # noqa: E402
+    assert spacy.__version__ == "3.8.21", (
+        f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+    )
     from spacy.lang.norm_exceptions import BASE_NORMS
     from spacy.lang.en.stop_words import STOP_WORDS
     from spacy.lang.lex_attrs import _tlds

@@ -18,7 +18,7 @@ DATA = os.path.join(FIX, "data")
 os.makedirs(DATA, exist_ok=True)
 
 from thinc.api import (  # noqa: E402
-    HashEmbed,
+import importlib.metadata as _im  # noqa: E402assert _im.version("thinc") == "10.0.0", (    f"ground-truth thinc must be the pinned 10.0.0, got {_im.version('thinc')}")    HashEmbed,
     LayerNorm,
     Linear,
     Maxout,

@@ -22,6 +22,9 @@ MODEL_DIR = (
 os.makedirs(DATA, exist_ok=True)
 
 import spacy  # noqa: E402
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 
 TEXTS = [
     "The quick brown fox jumps over the lazy dog.",

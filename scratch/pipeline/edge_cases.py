@@ -1,6 +1,6 @@
 import json
 from confection import Config
-
+import importlib.metadata as _im  # noqa: E402assert _im.version("confection") == "1.3.4", (    f"ground-truth confection must be the pinned 1.3.4, got {_im.version('confection')}")
 cases = {
   # multiline continuation
   "multiline": 'a = [\n  "x",\n  "y"\n]',

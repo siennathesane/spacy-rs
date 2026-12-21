@@ -79,9 +79,9 @@ tag `release-v3.8.21` (commit `cb8edd439`) — after cloning run
 cargo test --workspace          # after spacy-nn lands; otherwise per-crate:
 cargo test -p spacy-tokenizer   # etc.
 
-# Python ground truth (spaCy 3.8.21 + en_core_web_sm 3.8.0):
+# Python ground truth (built FROM the vendored submodule, not PyPI):
 uv venv --python 3.12 .venv
-uv pip install --python .venv/bin/python spacy==3.8.21
+uv pip install --python .venv/bin/python vendor/spaCy
 uv pip install --python .venv/bin/python \
   "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
 

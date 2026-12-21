@@ -12,6 +12,9 @@ import json
 import sys
 
 import spacy
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 
 MODEL = sys.argv[1] if len(sys.argv) > 1 else ""
 TEXT = sys.argv[2] if len(sys.argv) > 2 else sys.stdin.read()

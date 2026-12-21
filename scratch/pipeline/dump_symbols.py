@@ -5,6 +5,9 @@ FIXTURES = Path("/Users/sienna/Development/spacy-rs/crates/spacy-pipeline/tests/
 MODEL = Path("/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/en_core_web_sm/en_core_web_sm-3.8.0")
 
 import spacy
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 nlp = spacy.load("en_core_web_sm")
 vocab = nlp.vocab
 

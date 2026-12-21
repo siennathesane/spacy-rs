@@ -3,6 +3,9 @@ os.environ["OMP_NUM_THREADS"] = "1"
 os.environ["MKL_NUM_THREADS"] = "1"
 os.environ["OPENBLAS_NUM_THREADS"] = "1"
 import spacy
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 from spacy.pipeline._parser_internals.nonproj import deprojectivize
 nlp = spacy.load("en_core_web_sm")
 parser = nlp.get_pipe("parser")

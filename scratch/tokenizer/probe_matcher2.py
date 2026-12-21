@@ -1,4 +1,7 @@
 import spacy
+assert spacy.__version__ == "3.8.21", (
+    f"ground-truth spaCy must be the vendored 3.8.21 build, got {spacy.__version__}"
+)
 from spacy.matcher import PhraseMatcher
 from spacy.tokens import Doc
 from spacy.lang.en import English
