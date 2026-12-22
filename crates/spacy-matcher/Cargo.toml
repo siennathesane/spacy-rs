@@ -1,0 +1,16 @@
+[package]
+name = "spacy-matcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "spaCy rule-based pattern matching: Matcher, PhraseMatcher (v3.8.21 port)"
+
+[dependencies]
+spacy-strings = { path = "../spacy-strings" }
+spacy-core = { path = "../spacy-core" }
+serde_json = "1"
+fancy-regex.workspace = true
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+rmp-serde.workspace = true
