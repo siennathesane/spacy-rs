@@ -1,0 +1,12 @@
+{
+  "labels":[
+    "DISEASE",
+    "SYMPTOM",
+    "TREATMENT"
+  ],
+  "spans_key":"sc",
+  "threshold":null,
+  "max_positive":1,
+  "negative_weight":1.0,
+  "allow_overlap":false
+}

@@ -1,0 +1,161 @@
+{
+ "spacy_version": "3.8.21",
+ "docs": [
+  {
+   "text": "Apple Watch is great. I love my Apple watch.",
+   "n_tokens": 11,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 2,
+      "label": "GADGET",
+      "id": "",
+      "start_char": 0,
+      "end_char": 11
+     },
+     {
+      "start": 8,
+      "end": 9,
+      "label": "ORG",
+      "id": "",
+      "start_char": 32,
+      "end_char": 37
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "Dr. Smith went to New York City.",
+   "n_tokens": 8,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 2,
+      "label": "PERSON",
+      "id": "smith-full",
+      "start_char": 0,
+      "end_char": 9
+     },
+     {
+      "start": 4,
+      "end": 7,
+      "label": "CITY3",
+      "id": "",
+      "start_char": 18,
+      "end_char": 31
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "hello world hello world",
+   "n_tokens": 4,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 2,
+      "label": "GREET",
+      "id": "",
+      "start_char": 0,
+      "end_char": 11
+     },
+     {
+      "start": 2,
+      "end": 4,
+      "label": "GREET",
+      "id": "",
+      "start_char": 12,
+      "end_char": 23
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "",
+   "n_tokens": 0,
+   "spans": {
+    "sc": []
+   },
+   "ents": []
+  },
+  {
+   "text": "The iPhone 15 ships today; Acer too.",
+   "n_tokens": 9,
+   "spans": {
+    "sc": [
+     {
+      "start": 1,
+      "end": 3,
+      "label": "PH",
+      "id": "",
+      "start_char": 4,
+      "end_char": 13
+     },
+     {
+      "start": 6,
+      "end": 7,
+      "label": "ORG",
+      "id": "",
+      "start_char": 27,
+      "end_char": 31
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "York City and New York",
+   "n_tokens": 5,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 2,
+      "label": "CITY2",
+      "id": "",
+      "start_char": 0,
+      "end_char": 9
+     },
+     {
+      "start": 3,
+      "end": 5,
+      "label": "CITY1",
+      "id": "",
+      "start_char": 14,
+      "end_char": 22
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "Smith",
+   "n_tokens": 1,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 1,
+      "label": "PERSON",
+      "id": "smith-last",
+      "start_char": 0,
+      "end_char": 5
+     }
+    ]
+   },
+   "ents": []
+  }
+ ],
+ "span_keys": [
+  "sc"
+ ],
+ "pipeline": [
+  "span_ruler"
+ ]
+}

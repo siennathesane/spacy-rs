@@ -10,7 +10,14 @@ from pathlib import Path
 
 MODEL = sys.argv[1]
 ROOT = Path(__file__).resolve().parents[2]
-RS_BIN = ROOT / "target" / "debug" / "spacy-rs"
+# Rust binary: release build preferred when present (trf/burn models are
+# far too slow in a debug build); SPACY_RS_BIN overrides for one-off runs.
+import os
+RS_BIN = Path(
+    os.environ.get("SPACY_RS_BIN")
+    or (ROOT / "target" / "release" / "spacy-rs" if (ROOT / "target" / "release" / "spacy-rs").exists()
+        else ROOT / "target" / "debug" / "spacy-rs")
+)
 PY = ROOT / ".venv" / "bin" / "python"
 PARITY = Path(__file__).parent / "parity.py"
 
@@ -61,8 +68,8 @@ for i, text in enumerate(TEXTS):
                 break
         if a["ents"] != b["ents"]:
             print(f"     ents: py={a['ents']} rs={b['ents']}")
-        if a["sents"] != b["sents"]:
-            print(f"     sents: py={a['sents']} rs={b['sents']}")
+        if a.get("sents") != b.get("sents"):
+            print(f"     sents: py={a.get('sents')} rs={b.get('sents')}")
         if a["text"] != b["text"]:
             print(f"     text: py={a['text']!r} rs={b['text']!r}")
         failures += 1

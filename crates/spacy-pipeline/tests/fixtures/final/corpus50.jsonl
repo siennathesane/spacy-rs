@@ -1,0 +1,50 @@
+{"text": "Hello world. This is a test of the spacy-rs port."}
+{"text": "Apple is looking at buying U.K. startup for $1 billion. Tim Cook said so."}
+{"text": "Dr. Smith went to Washington on Tuesday, Jan. 3rd, 2023 at 5 p.m."}
+{"text": "The quick brown fox jumps over the lazy dog. It was recorded in Berlin."}
+{"text": "She sells seashells by the seashore; the shells she sells are surely seashells."}
+{"text": "I can't believe it's not butter! Y'all won't regret it."}
+{"text": "U.S.A. e.g. Dr. Smith Jr. said 3.14 is approx. 3; isn't it?"}
+{"text": "Apple is looking at buying U.K. startup for $1 billion. Steve Jobs said: \"I'm very excited about this deal!\" The deal, which was signed on Jan. 27, 2024, will close by March in San Francisco. Dr. Smith and Ms. Johnson don't believe it'll cost $3.50 more; they're wrong, aren't they?"}
+{"text": ""}
+{"text": "   "}
+{"text": "The U.S. presidential election of 1860 was held on November 6, 1860. Abraham Lincoln defeated John C. Breckinridge, Stephen A. Douglas, and John Bell with 59.4% of the electoral vote."}
+{"text": "Email test@example.com and URL https://example.com/path?q=1&lang=en in text."}
+{"text": "  NBSP and tight spaces ,,, \n broken"}
+{"text": "emoji 😀 test and CJK 中文测试 and Russian тест"}
+{"text": "(parenthetical) [bracketed] {braced} 'quoted' \"dq\" ‘sq’"}
+{"text": "one"}
+{"text": "Google, headquartered in Mountain View, unveiled the new Android phone at the Consumer Electronic Show. Sundar Pichai said in his keynote that users love their new Android phones."}
+{"text": "The Gorilla Foundation said Koko the gorilla, who mastered sign language, has died at 44. Koko was born at the San Francisco Zoo in 1971."}
+{"text": "Facebook Inc. is now called Meta Platforms Inc., or Meta for short. Mark Zuckerberg announced the change at the company's Connect conference on Oct. 28, 2021."}
+{"text": "The Amazon rainforest produces about 6% of the world's oxygen. It spans 5.5 million square kilometers across nine countries in South America."}
+{"text": "Researchers at MIT and Stanford University published a paper in Nature on March 15, 2022 about quantum computing breakthroughs."}
+{"text": "Tesla stock rose 12.5% to $1,024.50 on Nasdaq after Elon Musk tweeted about the Cybertruck production timeline."}
+{"text": "The 2020 Summer Olympics, held in Tokyo, Japan in 2021, cost approximately $15.4 billion, making them the most expensive Olympics on record."}
+{"text": "Dr. Angela Merkel, Chancellor of Germany from 2005 to 2021, was born in Hamburg, West Germany, on July 17, 1954."}
+{"text": "The Louvre Museum in Paris, France houses the Mona Lisa, painted by Leonardo da Vinci in the early 16th century."}
+{"text": "Microsoft Corporation acquired GitHub for $7.5 billion in stock in June 2018; Satya Nadella called it a natural next step."}
+{"text": "The Great Barrier Reef, off the coast of Queensland, Australia, stretches over 2,300 kilometers and is visible from outer space."}
+{"text": "On December 26, 2004, an earthquake in the Indian Ocean triggered a tsunami that affected fourteen countries, including Indonesia, Sri Lanka, and Thailand."}
+{"text": "J.K. Rowling's Harry Potter and the Philosopher's Stone was published on June 26, 1997 by Bloomsbury in London."}
+{"text": "The Trans-Siberian Railway runs from Moscow to Vladivostok, covering 9,289 kilometers and crossing eight time zones."}
+{"text": "Netflix announced in January 2023 that it would end DVD rentals; the final DVDs shipped on September 29, 2023 from their Fremont, California hub."}
+{"text": "Pride and Prejudice, written by Jane Austen, was first published in 1813 and sold over 20 million copies worldwide."}
+{"text": "The Hubble Space Telescope, launched on April 24, 1990 aboard Space Shuttle Discovery, orbits Earth at about 547 kilometers altitude."}
+{"text": "Zoom Video Communications grew from 10 million to 300 million daily meeting participants between December 2019 and April 2020."}
+{"text": "Barack Obama was born on August 4, 1961, in Honolulu, Hawaii, and served as the 44th President of the United States from 2009 to 2017."}
+{"text": "The Chanel No. 5 perfume was created by Ernest Beaux in 1921 for Coco Chanel in Paris."}
+{"text": "Norway, Sweden, and Finland all rank in the top ten of the World Happiness Report 2023; Finland has held first place for six consecutive years."}
+{"text": "The Doomsday Clock, maintained by the Bulletin of the Atomic Scientists since 1947, was set to 90 seconds to midnight in January 2023."}
+{"text": "Toyota Motor Corporation recalled 2.3 million vehicles in January 2010 due to sticking accelerator pedals."}
+{"text": "The Suez Canal, opened in November 1869, connects the Mediterranean Sea to the Red Sea through Egypt and handles about 12% of global trade."}
+{"text": "Vincent van Gogh painted The Starry Night in June 1889 while staying at the Saint-Paul-de-Mausole asylum in Saint-Remy-de-Provence, France."}
+{"text": "The Barbie movie, directed by Greta Gerwig, grossed over $1.4 billion worldwide after its July 21, 2023 release by Warner Bros."}
+{"text": "In 1969, Neil Armstrong and Buzz Aldrin walked on the Moon during the Apollo 11 mission while Michael Collins orbited above."}
+{"text": "The World Health Organization declared COVID-19 a pandemic on March 11, 2020; the first vaccines were authorized in December 2020."}
+{"text": "Angela Rayner, Keir Starmer, and Rachel Reeves lead the UK Labour Party after the July 2024 general election in London."}
+{"text": "The Ethereum blockchain switched from proof-of-work to proof-of-stake on September 15, 2022, reducing its energy consumption by 99.95%."}
+{"text": "Mount Everest, first summited by Edmund Hillary and Tenzing Norgay on May 29, 1953, stands 8,848.86 meters tall on the China-Nepal border."}
+{"text": "The iPhone was announced by Steve Jobs on January 9, 2007, at the Macworld Conference & Expo in San Francisco, and released June 29, 2007."}
+{"text": "OPEC members, led by Saudi Arabia, agreed in October 2022 to cut oil production by 2 million barrels per day starting in November."}
+{"text": "a\n\nb\n\t c"}

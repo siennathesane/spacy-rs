@@ -1,0 +1,47 @@
+{
+  "lang":"en",
+  "name":"pipeline",
+  "version":"0.0.0",
+  "spacy_version":">=3.8.21,<3.9.0",
+  "description":"",
+  "author":"",
+  "email":"",
+  "url":"",
+  "license":"",
+  "spacy_git_version":"cb8edd4",
+  "vectors":{
+    "width":0,
+    "vectors":0,
+    "keys":0,
+    "name":null,
+    "mode":"default"
+  },
+  "labels":{
+    "entity_ruler":[
+      "ENT_GADGET",
+      "ENT_ORG"
+    ],
+    "span_ruler":[
+      "CITY1",
+      "CITY2",
+      "CITY3",
+      "GADGET",
+      "GREET",
+      "GREET2",
+      "ORG",
+      "PERSON",
+      "PH"
+    ]
+  },
+  "pipeline":[
+    "entity_ruler",
+    "span_ruler"
+  ],
+  "components":[
+    "entity_ruler",
+    "span_ruler"
+  ],
+  "disabled":[
+
+  ]
+}

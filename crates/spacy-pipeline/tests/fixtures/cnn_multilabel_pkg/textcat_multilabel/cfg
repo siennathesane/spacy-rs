@@ -1,0 +1,7 @@
+{
+  "labels":[
+    "NEGATIVE",
+    "POSITIVE"
+  ],
+  "threshold":0.5
+}

@@ -594,6 +594,23 @@ impl Config {
         }
     }
 
+    /// Integer value at `[section].key` (Python int config values).
+    pub fn get_int_or(&self, section: &str, key: &str, default: i64) -> i64 {
+        match self.get(section, key) {
+            Some(ConfigValue::Int(n)) => *n,
+            _ => default,
+        }
+    }
+
+    /// Float value at `[section].key` (Python float config values).
+    pub fn get_float_or(&self, section: &str, key: &str, default: f64) -> f64 {
+        match self.get(section, key) {
+            Some(ConfigValue::Float(f)) => *f,
+            Some(ConfigValue::Int(n)) => *n as f64,
+            _ => default,
+        }
+    }
+
     /// List-of-strings value at `[section].key`.
     pub fn get_strings(&self, section: &str, key: &str) -> Option<Vec<String>> {
         match self.get(section, key) {

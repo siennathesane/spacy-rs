@@ -1,0 +1,6 @@
+{
+  "min_length":null,
+  "max_length":25,
+  "threshold":0.5,
+  "spans_key":"sc"
+}

@@ -6,11 +6,17 @@ license.workspace = true
 
 [dependencies]
 spacy-core = { workspace = true }
+spacy-el = { workspace = true }
+spacy-pymorphy = { workspace = true }
 spacy-strings = { workspace = true }
 spacy-tokenizer = { workspace = true }
 spacy-syntax = { workspace = true }
 spacy-nn = { workspace = true }
+spacy-vectors = { workspace = true }
+spacy-matcher = { workspace = true }
+spacy-trf = { workspace = true }
 serde = { workspace = true }
-serde_json = { workspace = true }
+serde_json = { workspace = true, features = ["preserve_order"] }
 fancy-regex = { workspace = true }
 ndarray = { workspace = true }
+rayon = { workspace = true }

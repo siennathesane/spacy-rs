@@ -1,0 +1,72 @@
+{
+ "keys": [
+  "?",
+  "?",
+  "?",
+  "?"
+ ],
+ "?": [
+  {
+   "index": 0,
+   "name": "with_cpu(extract_ngrams>>resizable(sparse_linear))>>with_cpu(logistic)",
+   "dims": {
+    "nO": 2
+   },
+   "refs": {
+    "output_layer": 7
+   }
+  },
+  {
+   "index": 1,
+   "name": "with_cpu(extract_ngrams>>resizable(sparse_linear))",
+   "dims": {
+    "nO": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 2,
+   "name": "with_cpu(logistic)",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 3,
+   "name": "extract_ngrams>>resizable(sparse_linear)",
+   "dims": {
+    "nO": 2
+   },
+   "refs": {}
+  },
+  {
+   "index": 4,
+   "name": "logistic",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 5,
+   "name": "extract_ngrams",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 6,
+   "name": "resizable(sparse_linear)",
+   "dims": {
+    "nO": null,
+    "length": 262144
+   },
+   "refs": {}
+  },
+  {
+   "index": 7,
+   "name": "sparse_linear",
+   "dims": {
+    "nO": 2,
+    "length": 262144
+   },
+   "refs": {}
+  }
+ ]
+}

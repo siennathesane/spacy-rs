@@ -22,15 +22,24 @@ TEXT = sys.argv[2] if len(sys.argv) > 2 else sys.stdin.read()
 nlp = spacy.load(MODEL) if MODEL else spacy.load("en_core_web_sm")
 doc = nlp(TEXT)
 
+# Docs without sentence boundaries raise E030 in doc.sents (NER-only
+# packages like xx_ent_wiki_sm); Doc.to_json omits the key in that case and
+# so does the Rust CLI — mirror it here.
+try:
+    sents = [{"start": s.start_char, "end": s.end_char} for s in doc.sents]
+except (NotImplementedError, ValueError):
+    sents = None
+
 out = {
     "text": doc.text,
     "tokens": [],
     "ents": [
         {"start": e.start_char, "end": e.end_char, "label": e.label_} for e in doc.ents
     ],
-    "sents": [{"start": s.start_char, "end": s.end_char} for s in doc.sents],
     "cats": dict(doc.cats),
 }
+if sents is not None:
+    out["sents"] = sents
 for i, t in enumerate(doc):
     out["tokens"].append({
         "i": i,

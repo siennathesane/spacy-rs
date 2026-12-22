@@ -1,0 +1,143 @@
+{
+ "spacy_version": "3.8.21",
+ "docs": [
+  {
+   "text": "Apple Watch is great. I love my Apple watch.",
+   "n_tokens": 11,
+   "spans": {
+    "sc": []
+   },
+   "ents": []
+  },
+  {
+   "text": "Dr. Smith went to New York City.",
+   "n_tokens": 8,
+   "spans": {
+    "sc": [
+     {
+      "start": 4,
+      "end": 6,
+      "label": "CITY1",
+      "id": "",
+      "start_char": 18,
+      "end_char": 26
+     },
+     {
+      "start": 4,
+      "end": 7,
+      "label": "CITY3",
+      "id": "",
+      "start_char": 18,
+      "end_char": 31
+     },
+     {
+      "start": 5,
+      "end": 7,
+      "label": "CITY2",
+      "id": "",
+      "start_char": 22,
+      "end_char": 31
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "hello world hello world",
+   "n_tokens": 4,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 2,
+      "label": "GREET",
+      "id": "",
+      "start_char": 0,
+      "end_char": 11
+     },
+     {
+      "start": 2,
+      "end": 4,
+      "label": "GREET",
+      "id": "",
+      "start_char": 12,
+      "end_char": 23
+     },
+     {
+      "start": 0,
+      "end": 2,
+      "label": "GREET",
+      "id": "",
+      "start_char": 0,
+      "end_char": 11
+     },
+     {
+      "start": 2,
+      "end": 4,
+      "label": "GREET",
+      "id": "",
+      "start_char": 12,
+      "end_char": 23
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "",
+   "n_tokens": 0,
+   "spans": {
+    "sc": []
+   },
+   "ents": []
+  },
+  {
+   "text": "The iPhone 15 ships today; Acer too.",
+   "n_tokens": 9,
+   "spans": {
+    "sc": []
+   },
+   "ents": []
+  },
+  {
+   "text": "York City and New York",
+   "n_tokens": 5,
+   "spans": {
+    "sc": [
+     {
+      "start": 3,
+      "end": 5,
+      "label": "CITY1",
+      "id": "",
+      "start_char": 14,
+      "end_char": 22
+     },
+     {
+      "start": 0,
+      "end": 2,
+      "label": "CITY2",
+      "id": "",
+      "start_char": 0,
+      "end_char": 9
+     }
+    ]
+   },
+   "ents": []
+  },
+  {
+   "text": "Smith",
+   "n_tokens": 1,
+   "spans": {
+    "sc": []
+   },
+   "ents": []
+  }
+ ],
+ "span_keys": [
+  "sc"
+ ],
+ "pipeline": [
+  "ruler_a",
+  "ruler_b"
+ ]
+}

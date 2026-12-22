@@ -1,0 +1,12 @@
+{"label":"GADGET","pattern":"Apple Watch"}
+{"label":"ORG","pattern":[{"lower":"apple"}]}
+{"label":"ORG","pattern":[{"lower":"acer"}]}
+{"label":"PERSON","pattern":"Dr. Smith","id":"smith-full"}
+{"label":"PERSON","pattern":"Smith","id":"smith-last"}
+{"label":"CITY1","pattern":"New York"}
+{"label":"CITY2","pattern":"York City"}
+{"label":"CITY3","pattern":"New York City"}
+{"label":"GREET","pattern":"hello world"}
+{"label":"GREET","pattern":"hello world"}
+{"label":"GREET2","pattern":"hello world"}
+{"label":"PH","pattern":"iPhone 15"}

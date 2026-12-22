@@ -22,9 +22,42 @@ pub fn feature_columns(layer: &Layer) -> Option<Vec<String>> {
         Layer::Concat(xs) => xs.iter().find_map(feature_columns),
         Layer::WithArray { inner, .. } => feature_columns(inner),
         Layer::Residual(inner) => feature_columns(inner),
+        Layer::WithGetItem { inner, .. } => feature_columns(inner),
         Layer::ParserModel { tok2vec, .. } => feature_columns(tok2vec),
         _ => None,
     }
+}
+
+/// Input width (nI) of the TERMINAL dense layer of a listener graph — the
+/// upstream tok2vec width the listener consumes. Used for the zero-tensor
+/// fallback when the upstream component did not run (runtime-disabled
+/// tok2vec): Tok2VecListener.forward zero-fills empty doc.tensor at the
+/// width stored as the listener's nO dim; the port derives the same width
+/// from the graph's last Linear/Softmax weight matrix (its nI column count).
+pub fn listener_width(layer: &Layer) -> Option<usize> {
+    match layer {
+        Layer::Linear { w, .. } | Layer::Softmax { w, .. } => Some(w.ncols()),
+        Layer::Chain(xs) => xs.iter().rev().find_map(listener_width),
+        Layer::WithArray { inner, .. } => listener_width(inner),
+        Layer::Residual(inner) => listener_width(inner),
+        Layer::Concat(xs) => xs.iter().rev().find_map(listener_width),
+        _ => None,
+    }
+}
+
+/// The feature columns to build for one graph: the FeatureExtractor attrs,
+/// with ORTH appended as an extra LAST column when the graph carries a
+/// `StaticVectors` node (spaCy reads `doc.to_array(key_attr)` inside
+/// StaticVectors.forward; the seam packs the key ids as the final column so
+/// the sibling HashEmbed column indices are unaffected — see
+/// `Layer::set_static_vectors`, whose orth_column is exactly this index).
+pub fn columns_for(layer: &Layer) -> Result<Vec<String>> {
+    let mut columns = feature_columns(layer)
+        .ok_or_else(|| Error::Unsupported("model graph has no FeatureExtractor".into()))?;
+    if layer.has_static_vectors() {
+        columns.push("ORTH".to_string());
+    }
+    Ok(columns)
 }
 
 /// (n_tokens, n_cols) feature ids for one doc, mirroring Doc.to_array.
@@ -90,29 +123,44 @@ pub fn feature_ids(doc: &Doc, columns: &[String]) -> Result<Ints2> {
 /// predict seam for Senter and Morphologizer (and any single-doc tagging
 /// model owned here).
 pub fn argmax_scores(model: &Layer, doc: &Doc) -> Result<Vec<usize>> {
-    let columns = feature_columns(model)
-        .ok_or_else(|| Error::Unsupported("model graph has no FeatureExtractor".into()))?;
-    let input = Input::ListInts2(vec![feature_ids(doc, &columns)?]);
-    match model.forward(&input)? {
-        Input::Array2(scores) => {
-            let n_labels = scores.ncols();
-            let mut out = Vec::with_capacity(scores.nrows());
-            for row in scores.rows() {
-                let mut best = 0usize;
-                let mut best_v = f32::NEG_INFINITY;
-                for (j, &v) in row.iter().enumerate() {
-                    if v > best_v {
-                        best_v = v;
-                        best = j;
-                    }
-                }
-                let _ = n_labels;
-                out.push(best);
+    let scores = tag_scores(model, doc)?;
+    let mut out = Vec::with_capacity(scores.nrows());
+    for row in scores.rows() {
+        let mut best = 0usize;
+        let mut best_v = f32::NEG_INFINITY;
+        for (j, &v) in row.iter().enumerate() {
+            if v > best_v {
+                best_v = v;
+                best = j;
             }
-            Ok(out)
         }
+        out.push(best);
+    }
+    Ok(out)
+}
+
+/// Full score matrix for a Tagger.v2-style graph over one doc — the predict
+/// seam for Senter/Morphologizer/EditTreeLemmatizer (argmax callers use
+/// [`argmax_scores`]). `chain(tok2vec, with_array(softmax))` yields one
+/// per-doc score matrix (thinc's List[Floats2d]); the batch-of-one list is
+/// unwrapped.
+pub fn tag_scores(model: &Layer, doc: &Doc) -> Result<ndarray::Array2<f32>> {
+    let columns = columns_for(model)?;
+    let input = Input::ListInts2(vec![feature_ids(doc, &columns)?]);
+    single_doc_scores(model.forward(&input)?)
+}
+
+/// Unwrap a Tagger.v2 forward output over a batch-of-one input: thinc chains
+/// ending in `with_array(softmax)` yield `List[Floats2d]` (one per doc — the
+/// pl taggers), while a softmax over the flattened listener tensor yields a
+/// flat `Array2` (en/de style). Both represent the same (n_tokens, n_labels)
+/// score matrix.
+pub fn single_doc_scores(out: Input) -> Result<ndarray::Array2<f32>> {
+    match out {
+        Input::Array2(scores) => Ok(scores),
+        Input::List2(mut xs) if xs.len() == 1 => Ok(xs.remove(0)),
         other => Err(Error::Unsupported(format!(
-            "tagging model forward returned {other:?}; expected Array2"
+            "tagging model forward returned {other:?}; expected per-doc Array2"
         ))),
     }
 }
@@ -120,8 +168,7 @@ pub fn argmax_scores(model: &Layer, doc: &Doc) -> Result<Vec<usize>> {
 /// Run a Tok2Vec.v2 graph over one doc, returning the encoded tensor
 /// (n_tokens, width) — the doc.tensor equivalent handed to listener models.
 pub fn encode_docs(model: &Layer, doc: &Doc) -> Result<ndarray::Array2<f32>> {
-    let columns = feature_columns(model)
-        .ok_or_else(|| Error::Unsupported("tok2vec graph has no FeatureExtractor".into()))?;
+    let columns = columns_for(model)?;
     let input = Input::ListInts2(vec![feature_ids(doc, &columns)?]);
     match model.forward(&input)? {
         Input::Array2(out) => Ok(out),
@@ -129,6 +176,65 @@ pub fn encode_docs(model: &Layer, doc: &Doc) -> Result<ndarray::Array2<f32>> {
         Input::Ragged { data, lengths } if lengths == [doc.len()] => Ok(data),
         other => Err(Error::Unsupported(format!(
             "tok2vec forward returned {other:?}; expected per-doc Array2"
+        ))),
+    }
+}
+
+/// Batched tok2vec forward (Language.pipe over a batch): the same seam as
+/// [`encode_docs`] with one feature matrix per doc in a single
+/// `List[Ints2d]` input — thinc's with_array flattens with inter-doc pad
+/// rows (preserving window boundaries), embed/window layers are row-wise,
+/// so batched == per-doc to the float. Columns are computed once for the
+/// batch. Returns one (n_tokens, width) tensor per doc, in input order.
+pub fn encode_docs_batch(model: &Layer, docs: &[&Doc]) -> Result<Vec<ndarray::Array2<f32>>> {
+    let columns = columns_for(model)?;
+    let mut ids = Vec::with_capacity(docs.len());
+    let mut lengths = Vec::with_capacity(docs.len());
+    for doc in docs {
+        let f = feature_ids(doc, &columns)?;
+        lengths.push(f.n_rows());
+        ids.push(f);
+    }
+    match model.forward(&Input::ListInts2(ids))? {
+        Input::List2(xs) if xs.len() == docs.len() => Ok(xs),
+        Input::Ragged { data, lengths: out_lengths } if out_lengths == lengths => {
+            Ok(unflatten_rows(&data, &lengths))
+        }
+        Input::Array2(data) if lengths == vec![data.nrows()] => Ok(vec![data]),
+        other => Err(Error::Unsupported(format!(
+            "tok2vec forward returned {other:?}; expected one tensor per doc"
+        ))),
+    }
+}
+
+/// Split a concatenated (sum n_i, C) array into per-doc (n_i, C) views
+/// (row slicing; each view copies nothing — ndarray views own a shared
+/// buffer, callers needing owned arrays call .to_owned()).
+fn unflatten_rows(data: &ndarray::Array2<f32>, lengths: &[usize]) -> Vec<ndarray::Array2<f32>> {
+    let mut out = Vec::with_capacity(lengths.len());
+    let mut offset = 0usize;
+    for &len in lengths {
+        out.push(data.slice(ndarray::s![offset..offset + len, ..]).to_owned());
+        offset += len;
+    }
+    out
+}
+
+/// Unpack a tagger-style forward output over a BATCH of docs into per-doc
+/// (n_tokens, n_labels) score matrices. `chain(..., with_array(softmax))`
+/// yields `List[Floats2d]` (one per doc); a softmax over the flattened
+/// (list2array'd) listener tensor yields one flat `Array2` — split it by
+/// the per-doc token counts. Row-softmax is row-independent, so both
+/// shapes encode the same per-doc scores.
+pub fn batch_scores(out: Input, lengths: &[usize]) -> Result<Vec<ndarray::Array2<f32>>> {
+    match out {
+        Input::List2(xs) if xs.len() == lengths.len() => Ok(xs),
+        Input::Array2(data) if data.nrows() == lengths.iter().sum::<usize>() => {
+            Ok(unflatten_rows(&data, lengths))
+        }
+        Input::List2(mut xs) if xs.len() == 1 && lengths.len() == 1 => Ok(vec![xs.remove(0)]),
+        other => Err(Error::Unsupported(format!(
+            "tagging model forward returned {other:?}; expected one score matrix per doc"
         ))),
     }
 }

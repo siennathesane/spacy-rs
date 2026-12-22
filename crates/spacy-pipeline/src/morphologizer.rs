@@ -52,8 +52,21 @@ impl Morphologizer {
         for (label, morph) in lm {
             labels.push(label.clone());
             labels_morph.push(morph.as_str().unwrap_or("").to_string());
-            let pos = lp.get(label).and_then(|p| p.as_str()).unwrap_or("");
-            labels_pos.push(spacy_strings::hash_string(pos.as_bytes()));
+            // labels_pos values are `POS_IDS[pos]` string-store ids (ints in
+            // the serialized cfg; e.g. PUNCT -> 97). Older handsaved files
+            // could carry the POS string — hash those.
+            let pos = lp
+                .get(label)
+                .map(|p| match p {
+                    serde_json::Value::Number(_) => p
+                        .as_u64()
+                        .ok_or_else(|| Error::BadModel("morphologizer labels_pos id negative".into())),
+                    serde_json::Value::String(s) => Ok(spacy_strings::hash_string(s.as_bytes())),
+                    _ => Err(Error::BadModel("morphologizer labels_pos value must be an id or string".into())),
+                })
+                .transpose()?
+                .unwrap_or_else(|| spacy_strings::hash_string(b""));
+            labels_pos.push(pos);
         }
         let overwrite = cfg_json.get("overwrite").and_then(|v| v.as_bool()).unwrap_or(true);
         let extend = cfg_json.get("extend").and_then(|v| v.as_bool()).unwrap_or(false);
@@ -76,8 +89,62 @@ impl Pipe for Morphologizer {
 
     fn process(&self, doc: &mut Doc) -> Result<()> {
         // predict: forward + argmax per token. The Layer forward pass is
-        // owned by spacy-nn (still todo there); this call is the seam.
+        // owned by spacy-nn; this call is the embedded-tok2vec seam.
         let scores = self.predict(doc)?;
+        self.process_with_scores(doc, &scores)
+    }
+}
+
+impl Morphologizer {
+    /// True when the serialized model is a Tok2VecListener graph (no
+    /// FeatureExtractor): it needs the shared upstream tensor fed through
+    /// [`Morphologizer::scores_from_tensor`] by `Language::pipe` instead of
+    /// doc feature ids.
+    pub fn is_listener(&self) -> bool {
+        crate::nn_seam::feature_columns(&self.model).is_none()
+    }
+
+    /// Seam: per-token argmax over the model scores (spacy-nn forward), for
+    /// models whose graph embeds a FeatureExtractor (runs its own tok2vec
+    /// over doc feature ids).
+    fn predict(&self, doc: &Doc) -> Result<Vec<usize>> {
+        crate::nn_seam::argmax_scores(&self.model, doc)
+    }
+
+    /// Listener seam: score the doc through the Tok2VecListener graph with
+    /// the shared upstream tensor (`Tagger.predict` on a batch-of-one list
+    /// of tokvecs), then argmax per token.
+    pub fn scores_from_tensor(&self, tokvecs: &ndarray::Array2<f32>) -> Result<Vec<usize>> {
+        let scores = self.model.forward(&spacy_nn::Input::Array2(tokvecs.clone()))?;
+        let scores = match scores {
+            spacy_nn::Input::Array2(a) => a,
+            spacy_nn::Input::List2(mut xs) if xs.len() == 1 => xs.remove(0),
+            other => {
+                return Err(Error::Unsupported(format!(
+                    "morphologizer forward returned {other:?}; expected per-doc Array2"
+                )))
+            }
+        };
+        Ok(scores
+            .rows()
+            .into_iter()
+            .map(|row| {
+                let mut best = 0usize;
+                let mut best_v = f32::NEG_INFINITY;
+                for (j, &v) in row.iter().enumerate() {
+                    if v > best_v {
+                        best_v = v;
+                        best = j;
+                    }
+                }
+                best
+            })
+            .collect())
+    }
+
+    /// `predict` (argmax ids) + `set_annotations` — morph features (via the
+    /// Morphology canonicalization) and POS per token.
+    pub fn process_with_scores(&self, doc: &mut Doc, scores: &[usize]) -> Result<()> {
         for (j, tag_id) in scores.iter().enumerate() {
             if *tag_id >= self.labels.len() {
                 return Err(Error::Component(format!(
@@ -109,13 +176,6 @@ impl Pipe for Morphologizer {
             }
         }
         Ok(())
-    }
-}
-
-impl Morphologizer {
-    /// Seam: per-token argmax over the model scores (spacy-nn forward).
-    fn predict(&self, doc: &Doc) -> Result<Vec<usize>> {
-        crate::nn_seam::argmax_scores(&self.model, doc)
     }
 }
 

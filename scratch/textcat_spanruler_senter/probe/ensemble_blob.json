@@ -1,0 +1,478 @@
+{
+ "keys": [
+  "?",
+  "?",
+  "?",
+  "?"
+ ],
+ "?": [
+  {
+   "index": 0,
+   "name": "with_cpu(extract_ngrams>>resizable(sparse_linear))|extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list>>with_array(residual(expand_window>>maxout>>layernorm>>dropout))>>list2ragged>>para-attn>>reduce_sum>>residual(maxout>>layernorm>>dropout)>>linear>>logistic",
+   "dims": {
+    "nO": 2
+   },
+   "refs": {
+    "tok2vec": 20,
+    "output_layer": 15,
+    "attention_layer": 17,
+    "maxout_layer": 22,
+    "norm_layer": 23
+   }
+  },
+  {
+   "index": 1,
+   "name": "with_cpu(extract_ngrams>>resizable(sparse_linear))|extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list>>with_array(residual(expand_window>>maxout>>layernorm>>dropout))>>list2ragged>>para-attn>>reduce_sum>>residual(maxout>>layernorm>>dropout)",
+   "dims": {
+    "nO": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 2,
+   "name": "linear>>logistic",
+   "dims": {
+    "nO": 2,
+    "nI": 18
+   },
+   "refs": {}
+  },
+  {
+   "index": 3,
+   "name": "with_cpu(extract_ngrams>>resizable(sparse_linear))",
+   "dims": {
+    "nO": null
+   },
+   "refs": {
+    "output_layer": 15
+   }
+  },
+  {
+   "index": 4,
+   "name": "extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list>>with_array(residual(expand_window>>maxout>>layernorm>>dropout))>>list2ragged>>para-attn>>reduce_sum>>residual(maxout>>layernorm>>dropout)",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 5,
+   "name": "linear",
+   "dims": {
+    "nO": 2,
+    "nI": 18
+   },
+   "refs": {}
+  },
+  {
+   "index": 6,
+   "name": "logistic",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 7,
+   "name": "extract_ngrams>>resizable(sparse_linear)",
+   "dims": {
+    "nO": 2
+   },
+   "refs": {}
+  },
+  {
+   "index": 8,
+   "name": "extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list>>with_array(residual(expand_window>>maxout>>layernorm>>dropout))>>list2ragged>>para-attn>>reduce_sum",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 9,
+   "name": "residual(maxout>>layernorm>>dropout)",
+   "dims": {
+    "nO": 16,
+    "nI": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 10,
+   "name": "extract_ngrams",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 11,
+   "name": "resizable(sparse_linear)",
+   "dims": {
+    "nO": null,
+    "length": 262144
+   },
+   "refs": {}
+  },
+  {
+   "index": 12,
+   "name": "extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list>>with_array(residual(expand_window>>maxout>>layernorm>>dropout))>>list2ragged>>para-attn",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 13,
+   "name": "reduce_sum",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 14,
+   "name": "maxout>>layernorm>>dropout",
+   "dims": {
+    "nO": 16,
+    "nI": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 15,
+   "name": "sparse_linear",
+   "dims": {
+    "nO": 2,
+    "length": 262144
+   },
+   "refs": {}
+  },
+  {
+   "index": 16,
+   "name": "extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list>>with_array(residual(expand_window>>maxout>>layernorm>>dropout))>>list2ragged",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 17,
+   "name": "para-attn",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 18,
+   "name": "maxout>>layernorm",
+   "dims": {
+    "nO": 16,
+    "nI": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 19,
+   "name": "dropout",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 20,
+   "name": "extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list>>with_array(residual(expand_window>>maxout>>layernorm>>dropout))",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {
+    "embed": 24,
+    "encode": 25
+   }
+  },
+  {
+   "index": 21,
+   "name": "list2ragged",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 22,
+   "name": "maxout",
+   "dims": {
+    "nO": 16,
+    "nI": 16,
+    "nP": 3
+   },
+   "refs": {}
+  },
+  {
+   "index": 23,
+   "name": "layernorm",
+   "dims": {
+    "nI": 16,
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 24,
+   "name": "extract_features>>list2ragged>>with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)>>with_array(maxout>>layernorm>>dropout)>>ragged2list",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 25,
+   "name": "with_array(residual(expand_window>>maxout>>layernorm>>dropout))",
+   "dims": {
+    "nO": 16,
+    "nI": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 26,
+   "name": "extract_features",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 27,
+   "name": "list2ragged",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 28,
+   "name": "with_array(ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed)",
+   "dims": {
+    "nO": 64
+   },
+   "refs": {}
+  },
+  {
+   "index": 29,
+   "name": "with_array(maxout>>layernorm>>dropout)",
+   "dims": {
+    "nO": 16,
+    "nI": 64
+   },
+   "refs": {}
+  },
+  {
+   "index": 30,
+   "name": "ragged2list",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 31,
+   "name": "residual(expand_window>>maxout>>layernorm>>dropout)",
+   "dims": {
+    "nO": 16,
+    "nI": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 32,
+   "name": "ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed|ints-getitem>>hashembed",
+   "dims": {
+    "nO": 64
+   },
+   "refs": {}
+  },
+  {
+   "index": 33,
+   "name": "maxout>>layernorm>>dropout",
+   "dims": {
+    "nO": 16,
+    "nI": 64
+   },
+   "refs": {}
+  },
+  {
+   "index": 34,
+   "name": "expand_window>>maxout>>layernorm>>dropout",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 35,
+   "name": "ints-getitem>>hashembed",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 36,
+   "name": "ints-getitem>>hashembed",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 37,
+   "name": "ints-getitem>>hashembed",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 38,
+   "name": "ints-getitem>>hashembed",
+   "dims": {
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 39,
+   "name": "maxout>>layernorm",
+   "dims": {
+    "nO": 16,
+    "nI": 64
+   },
+   "refs": {}
+  },
+  {
+   "index": 40,
+   "name": "dropout",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 41,
+   "name": "expand_window",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 42,
+   "name": "maxout>>layernorm>>dropout",
+   "dims": {
+    "nO": 16,
+    "nI": 48
+   },
+   "refs": {}
+  },
+  {
+   "index": 43,
+   "name": "ints-getitem",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 44,
+   "name": "hashembed",
+   "dims": {
+    "nO": 16,
+    "nV": 500,
+    "nI": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 45,
+   "name": "ints-getitem",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 46,
+   "name": "hashembed",
+   "dims": {
+    "nO": 16,
+    "nV": 100,
+    "nI": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 47,
+   "name": "ints-getitem",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 48,
+   "name": "hashembed",
+   "dims": {
+    "nO": 16,
+    "nV": 250,
+    "nI": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 49,
+   "name": "ints-getitem",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 50,
+   "name": "hashembed",
+   "dims": {
+    "nO": 16,
+    "nV": 100,
+    "nI": null
+   },
+   "refs": {}
+  },
+  {
+   "index": 51,
+   "name": "maxout",
+   "dims": {
+    "nO": 16,
+    "nI": 64,
+    "nP": 3
+   },
+   "refs": {}
+  },
+  {
+   "index": 52,
+   "name": "layernorm",
+   "dims": {
+    "nI": 16,
+    "nO": 16
+   },
+   "refs": {}
+  },
+  {
+   "index": 53,
+   "name": "maxout>>layernorm",
+   "dims": {
+    "nO": 16,
+    "nI": 48
+   },
+   "refs": {}
+  },
+  {
+   "index": 54,
+   "name": "dropout",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 55,
+   "name": "maxout",
+   "dims": {
+    "nO": 16,
+    "nI": 48,
+    "nP": 3
+   },
+   "refs": {}
+  },
+  {
+   "index": 56,
+   "name": "layernorm",
+   "dims": {
+    "nI": 16,
+    "nO": 16
+   },
+   "refs": {}
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "keys": [
+  "?",
+  "?",
+  "?",
+  "?"
+ ],
+ "?": [
+  {
+   "index": 0,
+   "name": "with_cpu(extract_ngrams>>resizable(sparse_linear))",
+   "dims": {
+    "nO": 2
+   },
+   "refs": {
+    "output_layer": 4
+   }
+  },
+  {
+   "index": 1,
+   "name": "extract_ngrams>>resizable(sparse_linear)",
+   "dims": {
+    "nO": 2
+   },
+   "refs": {}
+  },
+  {
+   "index": 2,
+   "name": "extract_ngrams",
+   "dims": {},
+   "refs": {}
+  },
+  {
+   "index": 3,
+   "name": "resizable(sparse_linear)",
+   "dims": {
+    "nO": null,
+    "length": 1024
+   },
+   "refs": {}
+  },
+  {
+   "index": 4,
+   "name": "sparse_linear",
+   "dims": {
+    "nO": 2,
+    "length": 1024
+   },
+   "refs": {}
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "spacy_version": "3.8.21",
+ "docs": [
+  {
+   "text": "Apple \u00f6verv\u00e4ger att k\u00f6pa en startup fr\u00e5n Storbritannien f\u00f6r en miljard dollar.",
+   "n_tokens": 13,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 78
+    }
+   ]
+  },
+  {
+   "text": "Dr. Smith m\u00f6tte Anna i Stockholm. De talade om projektet. Det gick bra!",
+   "n_tokens": 16,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 33
+    },
+    {
+     "start": 34,
+     "end": 57
+    },
+    {
+     "start": 58,
+     "end": 71
+    }
+   ]
+  },
+  {
+   "text": "Solen skiner. Vi g\u00e5r till stranden? Ja, l\u00e5t oss g\u00f6ra det.",
+   "n_tokens": 15,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 13
+    },
+    {
+     "start": 14,
+     "end": 35
+    },
+    {
+     "start": 36,
+     "end": 57
+    }
+   ]
+  },
+  {
+   "text": "Detta \u00e4r en mycket l\u00e5ng mening som inte inneh\u00e5ller n\u00e5gra skiljetecken allts\u00e5 f\u00f6rv\u00e4ntas den inte delas upp i flera meningar av modellen",
+   "n_tokens": 22,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 134
+    }
+   ]
+  },
+  {
+   "text": "",
+   "n_tokens": 0,
+   "is_sent_start": [],
+   "sents": []
+  },
+  {
+   "text": "Hej.",
+   "n_tokens": 2,
+   "is_sent_start": [
+    true,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 4
+    }
+   ]
+  }
+ ]
+}

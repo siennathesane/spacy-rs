@@ -1,0 +1,56 @@
+{
+ "spacy_version": "3.8.21",
+ "labels": [
+  "NEGATIVE",
+  "POSITIVE"
+ ],
+ "cfg": {
+  "labels": [
+   "NEGATIVE",
+   "POSITIVE"
+  ],
+  "threshold": 0.5
+ },
+ "docs": [
+  {
+   "text": "I love this wonderful product.",
+   "n_tokens": 6,
+   "cats": {
+    "NEGATIVE": 0.5859220623970032,
+    "POSITIVE": 0.6262913346290588
+   }
+  },
+  {
+   "text": "Terrible and slow service.",
+   "n_tokens": 5,
+   "cats": {
+    "NEGATIVE": 0.6262965798377991,
+    "POSITIVE": 0.5493901371955872
+   }
+  },
+  {
+   "text": "",
+   "n_tokens": 1,
+   "cats": {
+    "NEGATIVE": 0.5091536641120911,
+    "POSITIVE": 0.509182870388031
+   }
+  },
+  {
+   "text": "a",
+   "n_tokens": 8,
+   "cats": {
+    "NEGATIVE": 0.5685179829597473,
+    "POSITIVE": 0.6454847455024719
+   }
+  },
+  {
+   "text": "The quality is amazing, staff friendly.",
+   "n_tokens": 2,
+   "cats": {
+    "NEGATIVE": 0.529698371887207,
+    "POSITIVE": 0.5294202566146851
+   }
+  }
+ ]
+}

@@ -14,16 +14,57 @@ use std::collections::{HashMap, HashSet};
 /// (`Lemmatizer.get_lookups_config("rule")`).
 #[derive(Debug, Clone, Default)]
 pub struct LemmaTables {
-    /// lemma_rules: POS hash -> list of (old, new) suffix rules, saved order.
+    /// lemma_rules: POS hash (or named rule-group hash for es) -> list of
+    /// (old, new) suffix rules, saved order.
     pub rules: HashMap<u64, Vec<(String, String)>>,
     /// lemma_exc: POS hash -> word -> candidate lemma list.
     pub exc: HashMap<u64, HashMap<String, Vec<String>>>,
     /// lemma_index: POS hash -> set of known base forms.
     pub index: HashMap<u64, HashSet<String>>,
-    /// lemma_lookup: surface text -> lemmas (mode="lookup").
-    pub lookup: HashMap<String, Vec<String>>,
+    /// lemma_rules_groups (es): POS hash -> [(rule-group name, [features])],
+    /// first group whose features are a subset of the token's morph wins
+    /// (`SpanishLemmatizer.select_rule`).
+    pub rules_groups: HashMap<u64, Vec<(String, Vec<String>)>>,
+    /// lemma_lookup: surface id -> lemmas (mode="lookup"). Keys are
+    /// `spacy.strings.get_string_id` ids: `Table.__setitem__` hashes string
+    /// keys (e.g. en/fr lemma_lookup saved from string-keyed dicts arrive as
+    /// u64 hashes — ca/fr packages — while other packages may carry string
+    /// keys), so lookups resolve the token text through `get_string_id`.
+    pub lookup: HashMap<spacy_strings::HashT, Vec<String>>,
     /// Table names seen in the file (for validation).
     pub table_names: Vec<String>,
+}
+
+impl LemmaTables {
+    /// `"<name>" in lookups` (table presence by name).
+    pub fn has_table(&self, name: &str) -> bool {
+        self.table_names.iter().any(|n| n == name)
+    }
+
+    /// The (old, new) rule list for one key — POS name (en/fr/mk) or named
+    /// rule group (es); `Table.get(key)` hashes via `get_string_id`.
+    pub fn rules_for(&self, key: &str) -> Vec<(String, String)> {
+        self.rules
+            .get(&spacy_strings::get_string_id(key))
+            .cloned()
+            .unwrap_or_default()
+    }
+
+    /// `lemma_exc.get(pos).get(word)`.
+    pub fn exc_for(&self, pos: &str, word: &str) -> Option<Vec<String>> {
+        self.exc
+            .get(&spacy_strings::get_string_id(pos))
+            .and_then(|m| m.get(word))
+            .cloned()
+    }
+
+    /// `lemma_index.get(pos)` as a set.
+    pub fn index_for(&self, pos: &str) -> HashSet<String> {
+        self.index
+            .get(&spacy_strings::get_string_id(pos))
+            .cloned()
+            .unwrap_or_default()
+    }
 }
 
 impl LemmaTables {
@@ -42,6 +83,7 @@ impl LemmaTables {
                 "lemma_rules" => tables.rules = parse_rules(contents)?,
                 "lemma_exc" => tables.exc = parse_exc(contents)?,
                 "lemma_index" => tables.index = parse_index(contents)?,
+                "lemma_rules_groups" => tables.rules_groups = parse_rules_groups(contents)?,
                 "lemma_lookup" => tables.lookup = parse_lookup(contents)?,
                 _ => {} // other tables ignored by this component
             }
@@ -85,8 +127,7 @@ fn parse_rules(v: &MsgValue) -> Result<HashMap<u64, Vec<(String, String)>>> {
     Ok(out)
 }
 
-fn parse_exc(v: &MsgValue) -> Result<HashMap<u64, HashMap<String, Vec<String>>>> {
-    let map = v
+fn parse_exc(v: &MsgValue) -> Result<HashMap<u64, HashMap<String, Vec<String>>>> {    let map = v
         .as_map()
         .ok_or_else(|| Error::BadModel("lemma_exc: must be a map".into()))?;
     let mut out: HashMap<u64, HashMap<String, Vec<String>>> = HashMap::new();
@@ -140,16 +181,71 @@ fn parse_index(v: &MsgValue) -> Result<HashMap<u64, HashSet<String>>> {
     Ok(out)
 }
 
-fn parse_lookup(v: &MsgValue) -> Result<HashMap<String, Vec<String>>> {
+/// lemma_rules_groups (es): POS key -> [[rule-name, [features]], ...] in
+/// saved order (`SpanishLemmatizer.select_rule` consumes the first group
+/// whose feature set is a subset of the token's morph).
+fn parse_rules_groups(v: &MsgValue) -> Result<HashMap<u64, Vec<(String, Vec<String>)>>> {
+    let map = v
+        .as_map()
+        .ok_or_else(|| Error::BadModel("lemma_rules_groups: must be a map".into()))?;
+    let mut out = HashMap::new();
+    for (k, val) in map {
+        let pos = pos_hash(k)?;
+        let mut groups = Vec::new();
+        for group in val
+            .as_array()
+            .ok_or_else(|| Error::BadModel("lemma_rules_groups: groups must be lists".into()))?
+        {
+            let pair = group
+                .as_array()
+                .ok_or_else(|| Error::BadModel("lemma_rules_groups: group must be [name, feats]".into()))?;
+            if pair.len() != 2 {
+                return Err(Error::BadModel(
+                    "lemma_rules_groups: group must have 2 elements".into(),
+                ));
+            }
+            let name = pair[0]
+                .as_str()
+                .ok_or_else(|| {
+                    Error::BadModel("lemma_rules_groups: rule name must be a string".into())
+                })?
+                .to_string();
+            let feats = pair[1]
+                .as_array()
+                .ok_or_else(|| {
+                    Error::BadModel("lemma_rules_groups: features must be a list".into())
+                })?
+                .iter()
+                .map(|f| {
+                    f.as_str()
+                        .map(|s| s.to_string())
+                        .ok_or_else(|| {
+                            Error::BadModel("lemma_rules_groups: features must be strings".into())
+                        })
+                })
+                .collect::<Result<Vec<String>>>()?;
+            groups.push((name, feats));
+        }
+        out.insert(pos, groups);
+    }
+    Ok(out)
+}
+
+fn parse_lookup(v: &MsgValue) -> Result<HashMap<spacy_strings::HashT, Vec<String>>> {
     let map = v
         .as_map()
         .ok_or_else(|| Error::BadModel("lemma_lookup: must be a map".into()))?;
     let mut out = HashMap::new();
     for (k, val) in map {
-        let key = k
-            .as_str()
-            .ok_or_else(|| Error::BadModel("lemma_lookup: keys must be strings".into()))?
-            .to_string();
+        // Table.__setitem__ stores get_string_id(key): int keys (hashed
+        // string ids, ca/fr) pass through; string keys hash. Both resolve
+        // through get_string_id at lookup time.
+        let key = match k {
+            MsgValue::Int(n) => u64::try_from(*n)
+                .map_err(|_| Error::BadModel("lemma_lookup: negative key".into()))?,
+            MsgValue::Str(s) => spacy_strings::get_string_id(s),
+            _ => return Err(Error::BadModel("lemma_lookup: unsupported key type".into())),
+        };
         let lemmas = match val {
             MsgValue::Str(s) => vec![s.clone()],
             MsgValue::Array(xs) => xs

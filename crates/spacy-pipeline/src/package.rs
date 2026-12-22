@@ -26,9 +26,29 @@
 //! attribute_ruler/patterns      -> msgpack list (NO cfg file)
 //! lemmatizer/lookups/lookups.bin-> msgpack lemma tables (mode=rule,
 //!                                  model=null: no NN)
+//! entity_ruler/cfg              -> JSON {overwrite, phrase_matcher_attr,
+//!                                  ent_id_sep} (EntityRuler.to_disk)
+//! entity_ruler/patterns.jsonl   -> JSONL patterns (EntityRuler.to_disk)
+//! entity_linker/model           -> thinc blob (spacy.EntityLinker.v2:
+//!                                  tuple(tok2vec, span_maker) chain)
+//! entity_linker/kb/             -> bundled KB dir (InMemoryLookupKB
+//!                                  to_disk: binary `contents` +
+//!                                  `strings.json`) via spacy-el
+//! entity_linker/cfg             -> JSON {"overwrite": bool} (the
+//!                                  from_disk cfg file REPLACES the
+//!                                  constructor value)
+//! lemmatizer/cfg+model+trees    -> trainable_lemmatizer (EditTreeLemmatizer):
+//!                                  labels JSON, thinc blob, msgpack tree dicts
+//! vocab/vectors                 -> .npy <f4 table -> spacy_vectors::Vectors
+//!                                  via Vectors::from_disk (sm ships an EMPTY
+//!                                  (0,0) table — loaded exactly like Python)
+//! vocab/key2row                 -> msgpack int map (Vectors::from_disk)
+//! vocab/vectors.cfg             -> JSON {"mode": "default"} (from_disk;
+//!                                  non-default modes error)
 //! ```
 
 use crate::attributeruler::AttributeRuler;
+use crate::entityruler::EntityRuler;
 use crate::lemmatizer::{Lemmatizer, LemmaMode};
 use crate::lookups::LemmaTables;
 use crate::msgpack::{self, MsgValue};
@@ -49,6 +69,9 @@ pub struct PackageLayout {
     pub config_cfg: Option<PathBuf>,
     pub tokenizer_file: Option<PathBuf>,
     pub strings_json: Option<PathBuf>,
+    /// The vocab/ directory itself (Vectors::from_disk reads vectors,
+    /// keys, key2row and vectors.cfg from the directory).
+    pub vocab_dir: Option<PathBuf>,
     pub vocab_lookups_bin: Option<PathBuf>,
     pub vocab_vectors: Option<PathBuf>,
     pub vocab_vectors_cfg: Option<PathBuf>,
@@ -64,7 +87,17 @@ pub struct ComponentFiles {
     pub cfg: Option<PathBuf>,
     pub model: Option<PathBuf>,
     pub moves: Option<PathBuf>,
+    /// Edit-tree file of a trainable_lemmatizer (msgpack node dicts).
+    pub trees: Option<PathBuf>,
+    /// msgpack patterns file (attribute_ruler).
     pub patterns: Option<PathBuf>,
+    /// JSONL patterns file (entity_ruler writes `patterns.jsonl` via
+    /// EntityRuler.to_disk; the `patterns` serializer is
+    /// `p.with_suffix(".jsonl")`).
+    pub patterns_jsonl: Option<PathBuf>,
+    /// Deprecated legacy patterns file `<component>.jsonl` (sibling of the
+    /// component directory; EntityRuler.from_disk branch 2).
+    pub legacy_jsonl: Option<PathBuf>,
     pub lookups_bin: Option<PathBuf>,
 }
 
@@ -141,6 +174,7 @@ pub fn scan_layout(dir: &Path) -> Result<PackageLayout> {
     }
     let vocab = dir.join("vocab");
     if vocab.is_dir() {
+        layout.vocab_dir = Some(vocab.clone());
         let strings = vocab.join("strings.json");
         if strings.exists() {
             layout.strings_json = Some(strings);
@@ -194,9 +228,21 @@ pub fn scan_layout(dir: &Path) -> Result<PackageLayout> {
         if moves.exists() {
             files.moves = Some(moves);
         }
+        let trees = cdir.join("trees");
+        if trees.exists() {
+            files.trees = Some(trees);
+        }
         let patterns = cdir.join("patterns");
         if patterns.exists() {
             files.patterns = Some(patterns);
+        }
+        let patterns_jsonl = cdir.join("patterns.jsonl");
+        if patterns_jsonl.exists() {
+            files.patterns_jsonl = Some(patterns_jsonl);
+        }
+        let legacy_jsonl = dir.join(format!("{name}.jsonl"));
+        if legacy_jsonl.is_file() {
+            files.legacy_jsonl = Some(legacy_jsonl);
         }
         let lookups = cdir.join("lookups").join("lookups.bin");
         if lookups.exists() {
@@ -207,19 +253,57 @@ pub fn scan_layout(dir: &Path) -> Result<PackageLayout> {
     Ok(layout)
 }
 
+/// `Parser`/`EntityRecognizer` beam settings (`Parser.__init__` cfg keys;
+/// `beam_width == 1` routes to the greedy path in `Parser.predict`).
+#[derive(Debug, Clone, Copy, PartialEq)]
+pub struct BeamCfg {
+    pub width: usize,
+    pub density: f64,
+    pub update_prob: f64,
+}
+
+impl Default for BeamCfg {
+    fn default() -> Self {
+        // the transition_parser.pyx constructor defaults; released packages
+        // do not override them (en_core_web_{sm,md} cfgs carry no beam keys)
+        BeamCfg {
+            width: 1,
+            density: 0.0,
+            update_prob: 0.0,
+        }
+    }
+}
+
+impl BeamCfg {
+    fn from_config(config: &Config, section: &str) -> BeamCfg {
+        BeamCfg {
+            width: config.get_int_or(section, "beam_width", 1).max(0) as usize,
+            density: config.get_float_or(section, "beam_density", 0.0),
+            update_prob: config.get_float_or(section, "beam_update_prob", 0.0),
+        }
+    }
+}
+
 /// Construct the pipeline components in config order. Returns the built
-/// components and the map of upstream tok2vec layers by component name
+/// components, the map of upstream tok2vec layers by component name
 /// (tok2vec sharing: en_core_web_sm's tagger/parser models carry a
 /// Tok2VecListener node — deserialized as a passthrough by spacy-nn — so
-/// callers feed the upstream tensor through [`Language::upstreams`]).
+/// callers feed the upstream tensor through [`Language::upstreams`]) and
+/// the per-component beam settings of the parser/ner pipes.
 pub fn build_components(
     layout: &PackageLayout,
     config: &Config,
     active: &[String],
     vocab: &Arc<Vocab>,
-) -> Result<(Vec<Component>, HashMap<String, Arc<Layer>>)> {
+    tokenizer: &spacy_tokenizer::Tokenizer,
+) -> Result<(
+    Vec<Component>,
+    HashMap<String, Arc<Layer>>,
+    HashMap<String, BeamCfg>,
+)> {
     let mut built = Vec::with_capacity(active.len());
     let mut upstreams: HashMap<String, Arc<Layer>> = HashMap::new();
+    let mut beam_cfgs: HashMap<String, BeamCfg> = HashMap::new();
     for name in active {
         let files = layout.components.get(name).ok_or_else(|| {
             Error::BadModel(format!(
@@ -241,13 +325,27 @@ pub fn build_components(
                     .model
                     .as_ref()
                     .ok_or_else(|| Error::BadModel("tok2vec dir has no model file".into()))?;
-                let bytes = std::fs::read(path)?;
-                let layer = Arc::new(Layer::from_thinc_bytes(&bytes)?);
+                let layer = load_layer_at(path, vocab)?;
                 upstreams.insert(name.clone(), layer.clone());
                 Component::Tok2Vec(Tok2Vec::new(name, layer))
             }
+            "curated_transformer" => {
+                // trf packages: transformer/model is the spacy-trf blob
+                // (thinc msgpack + torch.save state dict); the encoder
+                // geometry comes from [components.<name>.model] (defaults =
+                // roberta-base, which en_core_web_trf 3.8.0 matches exactly).
+                let path = files.model.as_ref().ok_or_else(|| {
+                    Error::BadModel("transformer dir has no model file".into())
+                })?;
+                let bytes = std::fs::read(path)?;
+                let blob = spacy_trf::blob::parse_trf_blob(&bytes)?;
+                let model_section = format!("components.{name}.model");
+                let cfg = roberta_config_from_section(config, &model_section)?;
+                let pipe = spacy_trf::pipeline::TransformerPipe::from_blob(blob, cfg)?;
+                Component::Transformer(crate::transformer::Transformer::new(name, pipe))
+            }
             "tagger" => {
-                let layer = load_layer(files)?;
+                let layer = load_layer(files, vocab)?;
                 let labels = dir_cfg
                     .as_ref()
                     .and_then(|c| c.get("labels"))
@@ -267,36 +365,131 @@ pub fn build_components(
                 ))
             }
             "parser" => {
-                let blob = load_layer(files)?;
+                let blob = load_transition_blob(files, vocab)?;
                 let moves = read_moves(files)?;
                 let mut system = spacy_syntax::ArcEager::with_root_label(vocab.strings.add("ROOT"));
                 let labels_by_action = labels_by_action(&moves)?;
                 system.initialize_actions(&|s: &str| vocab.strings.add(s), &labels_by_action);
                 let model = parser_model_from_blob(&blob)?;
                 check_class_counts(name, system.table.len(), model.n_classes)?;
+                beam_cfgs.insert(
+                    name.clone(),
+                    BeamCfg::from_config(config, &format!("components.{name}")),
+                );
                 Component::Parser(spacy_syntax::TransitionParser {
                     system,
                     model: Some(model),
                 })
             }
             "ner" => {
-                let blob = load_layer(files)?;
+                let blob = load_transition_blob(files, vocab)?;
                 let moves = read_moves(files)?;
                 let mut system = spacy_syntax::BiluMooreNer::new();
                 let labels_by_action = labels_by_action(&moves)?;
                 system.initialize_actions(&|s: &str| vocab.strings.add(s), &labels_by_action);
                 let model = parser_model_from_blob(&blob)?;
                 check_class_counts(name, system.table.len(), model.n_classes)?;
+                beam_cfgs.insert(
+                    name.clone(),
+                    BeamCfg::from_config(config, &format!("components.{name}")),
+                );
                 Component::Ner(spacy_syntax::EntityRecognizer {
                     system,
                     model: Some(model),
                 })
             }
             "senter" => {
-                let layer = load_layer(files)?;
+                let layer = load_layer(files, vocab)?;
                 let overwrite =
                     config.get_bool_or(&format!("components.{name}"), "overwrite", false);
                 Component::Senter(Senter::new(name, layer, overwrite))
+            }
+            "spancat" | "spancat_singlelabel" => {
+                let layer = load_layer(files, vocab)?;
+                let cfg_json = read_dir_cfg(files)?.ok_or_else(|| {
+                    Error::BadModel(format!(
+                        "spancat dir {} has no cfg file",
+                        files.dir.display()
+                    ))
+                })?;
+                Component::SpanCat(crate::spancat::SpanCategorizer::new(
+                    name,
+                    factory.as_str(),
+                    config,
+                    &cfg_json,
+                    layer,
+                )?)
+            }
+            "span_finder" => {
+                let layer = load_layer(files, vocab)?;
+                let cfg_json = read_dir_cfg(files)?.ok_or_else(|| {
+                    Error::BadModel(format!(
+                        "span_finder dir {} has no cfg file",
+                        files.dir.display()
+                    ))
+                })?;
+                Component::SpanFinder(crate::spancat::SpanFinder::new(
+                    name,
+                    config,
+                    &cfg_json,
+                    layer,
+                )?)
+            }
+            "span_ruler" => {
+                // SpanRuler: cfg (spans_key, annotate_ents, overwrite,
+                // phrase_matcher_attr, validate) + patterns.jsonl (or a
+                // legacy sibling `<name>.jsonl`). Matcher/PhraseMatcher
+                // construction mirrors add_patterns (add_patterns runs on
+                // from_disk). Owns a tokenizer over the same vocab + rules
+                // for phrase patterns (the nlp.pipe analog).
+                let ruler_tok =
+                    spacy_tokenizer::Tokenizer::new(vocab.clone(), tokenizer.rules.clone());
+                let mut ruler = crate::spanruler::SpanRuler::from_config(
+                    name,
+                    &format!("components.{name}"),
+                    config,
+                    vocab.clone(),
+                    ruler_tok,
+                )?;
+                ruler.from_disk(&files.dir)?;
+                Component::SpanRuler(ruler)
+            }
+            "textcat" | "textcat_multilabel" => {
+                // The serialized graph carries leaf kinds spacy-nn cannot
+                // load (sparse_linear, para-attn, reduce_sum,
+                // softmax_activation, gelu) plus with_cpu/resizable
+                // wrappers — parsed by the textcat-local blob walker.
+                let path = files.model.as_ref().ok_or_else(|| {
+                    Error::BadModel(format!(
+                        "textcat dir {} has no model file",
+                        files.dir.display()
+                    ))
+                })?;
+                let bytes = std::fs::read(path)?;
+                let mut layer = crate::textcat::textcat_layer_from_thinc_bytes(&bytes)?;
+                let n_cols = crate::textcat::feature_column_count(&layer);
+                if n_cols > 0 {
+                    if let Some(vectors) = &vocab.vectors {
+                        crate::textcat::hydrate_static_vectors(
+                            &mut layer,
+                            vectors.clone(),
+                            n_cols,
+                        );
+                    }
+                }
+                let cfg_json = read_dir_cfg(files)?.ok_or_else(|| {
+                    Error::BadModel(format!(
+                        "textcat dir {} has no cfg file",
+                        files.dir.display()
+                    ))
+                })?;
+                Component::TextCat(crate::textcat::TextCategorizer::new(
+                    name,
+                    factory.as_str(),
+                    config,
+                    &cfg_json,
+                    layer,
+                )?)
             }
             "attribute_ruler" => {
                 let patterns_path = files.patterns.as_ref().ok_or_else(|| {
@@ -305,42 +498,83 @@ pub fn build_components(
                 let data = std::fs::read(patterns_path)?;
                 Component::AttributeRuler(AttributeRuler::from_bytes(name, &data)?)
             }
+            "entity_ruler" => {
+                // factory construction from [components.<name>], then the
+                // EntityRuler.from_disk semantics on the component directory
+                // (cfg overrides overwrite/attr/sep; patterns.jsonl; the
+                // deprecated legacy `<name>.jsonl` bypasses the cfg). The
+                // ruler owns its own tokenizer over the same vocab + rules
+                // (the `nlp.pipe` analog for phrase pattern docs).
+                let ruler_tok = spacy_tokenizer::Tokenizer::new(vocab.clone(), tokenizer.rules.clone());
+                let mut ruler =
+                    EntityRuler::from_config(name, &format!("components.{name}"), config, vocab.clone(), ruler_tok)?;
+                ruler.from_disk(&files.dir)?;
+                Component::EntityRuler(ruler)
+            }
+            "entity_linker" => {
+                // EntityLinker (spacy.EntityLinker.v2): model blob (the
+                // tuple(tok2vec, span_maker) graph), the bundled KB dir
+                // (`kb/{contents, strings.json}` — exact InMemoryLookupKB
+                // binary format) and the pipe-level cfg keys from
+                // [components.<name>]. Candidates resolve through the
+                // spacy-el CandidateSource trait (KbCandidateSource here; an
+                // external store slots in behind the same trait). The blob
+                // loads as an OWNED layer (the graph is transformed, not
+                // shared).
+                let layer = load_transition_blob(files, vocab)?;
+                let source = crate::entity_linker::load_candidate_source(vocab.clone(), &files.dir)?;
+                let comp = crate::entity_linker::EntityLinker::from_config(
+                    name,
+                    &format!("components.{name}"),
+                    config,
+                    read_dir_cfg(files)?.as_ref(),
+                    layer,
+                    Arc::new(source),
+                )?;
+                Component::EntityLinker(comp)
+            }
             "lemmatizer" => {
-                let mode = match config
-                    .get_str_or(&format!("components.{name}"), "mode", "rule")
-                    .as_str()
-                {
-                    "rule" => LemmaMode::Rule,
-                    "lookup" => LemmaMode::Lookup,
+                let mode = config.get_str_or(&format!("components.{name}"), "mode", "rule");
+                match mode.as_str() {
+                    // mode="edit_tree" under factory "lemmatizer" is not a v3
+                    // combination (Python's Lemmatizer.get_lookups_config
+                    // rejects it); accepted here per the port milestone so
+                    // either designation loads the EditTreeLemmatizer.
+                    "edit_tree" => {
+                        build_edit_tree_lemmatizer(name, files, config, vocab)?
+                    }
+                    "rule" | "lookup" => {
+                        build_rule_lemmatizer(name, files, config, vocab, mode.as_str())?
+                    }
+                    "pymorphy3" => {
+                        // Python: MorphAnalyzer(lang=vocab.lang) with default
+                        // units; the dictionary dir resolves via
+                        // SPACY_PYMORPHY_DICTS_<LANG> /
+                        // SPACY_PYTHON_SITE_PACKAGES / workspace .venv (see
+                        // PymorphyAnalyzer::for_lang). Lookups are unused in
+                        // this mode (the model's lookups.bin is inert here).
+                        let analyzer =
+                            spacy_pymorphy::PymorphyAnalyzer::for_lang(&vocab.lang)?;
+                        let overwrite = config
+                            .get_bool_or(&format!("components.{name}"), "overwrite", false);
+                        let mut lem = Lemmatizer::with_flavor(
+                            name,
+                            LemmaMode::Pymorphy3,
+                            overwrite,
+                            LemmaTables::default(),
+                            crate::lemmatizer::RuleFlavor::default(),
+                        );
+                        lem.pymorphy = Some(Arc::new(analyzer));
+                        Component::Lemmatizer(lem)
+                    }
                     other => {
                         return Err(Error::Unsupported(format!("lemmatizer mode '{other}'")));
                     }
-                };
-                // [components.lemmatizer] model = null for sm
-                let model = match config.get(&format!("components.{name}"), "model") {
-                    None | Some(crate::ConfigValue::Null) => None,
-                    _ => return Err(Error::Unsupported("trainable lemmatizer model".into())),
-                };
-                let lookups_path = files.lookups_bin.as_ref().ok_or_else(|| {
-                    Error::BadModel(format!("lemmatizer mode '{mode:?}' requires lookups.bin"))
-                })?;
-                let data = std::fs::read(lookups_path)?;
-                let tables = LemmaTables::from_bytes(&data)?;
-                // Lemmatizer._validate_tables analog: rule mode requires
-                // lemma_rules (E1004/E912).
-                if mode == LemmaMode::Rule && tables.rules.is_empty() {
-                    return Err(Error::BadModel(
-                        "lemmatizer mode 'rule' requires the lemma_rules table".into(),
-                    ));
                 }
-                let overwrite =
-                    config.get_bool_or(&format!("components.{name}"), "overwrite", false);
-                let mut lem = Lemmatizer::new(name, mode, overwrite, tables);
-                lem.model = model;
-                Component::Lemmatizer(lem)
             }
+            "trainable_lemmatizer" => build_edit_tree_lemmatizer(name, files, config, vocab)?,
             "morphologizer" => {
-                let layer = load_layer(files)?;
+                let layer = load_layer(files, vocab)?;
                 let cfg_json = dir_cfg
                     .ok_or_else(|| Error::BadModel("morphologizer dir has no cfg file".into()))?;
                 Component::Morphologizer(
@@ -353,7 +587,238 @@ pub fn build_components(
         };
         built.push(component);
     }
-    Ok((built, upstreams))
+    Ok((built, upstreams, beam_cfgs))
+}
+
+/// Encoder geometry for a trf package from `[components.<name>.model]`
+/// (spacy-curated-transformers `RobertaTransformer.v1` /
+/// `BertTransformer.v1` cfg keys over the base defaults;
+/// `embedding_width` is not serialized — these wheels have equal widths).
+fn roberta_config_from_section(
+    config: &Config,
+    section: &str,
+) -> Result<spacy_trf::model::RobertaConfig> {
+    use spacy_trf::model::{Activation, PositionStyle, RobertaConfig};
+    let hidden = config.get_int_or(section, "hidden_width", 768).max(0) as usize;
+    let hidden_act = match config.get_str_or(section, "hidden_act", "gelu").as_str() {
+        "gelu" => Activation::Gelu,
+        "gelu_new" => Activation::GeluNew,
+        "relu" => Activation::Relu,
+        other => {
+            return Err(Error::Unsupported(format!(
+                "trf hidden activation '{other}'"
+            )))
+        }
+    };
+    Ok(RobertaConfig {
+        vocab_size: config.get_int_or(section, "vocab_size", 50265).max(0) as usize,
+        embedding_width: hidden,
+        hidden_width: hidden,
+        intermediate_width: config.get_int_or(section, "intermediate_width", 3072).max(0)
+            as usize,
+        num_attention_heads: config
+            .get_int_or(section, "num_attention_heads", 12)
+            .max(0) as usize,
+        num_hidden_layers: config.get_int_or(section, "num_hidden_layers", 12).max(0)
+            as usize,
+        max_position_embeddings: config
+            .get_int_or(section, "max_position_embeddings", 514)
+            .max(0) as usize,
+        model_max_length: config.get_int_or(section, "model_max_length", 512).max(0)
+            as usize,
+        padding_idx: config.get_int_or(section, "padding_idx", 1),
+        type_vocab_size: config.get_int_or(section, "type_vocab_size", 1).max(0) as usize,
+        layer_norm_eps: config.get_float_or(section, "layer_norm_eps", 1e-5),
+        hidden_act,
+        // Position-id style follows the serialized architecture: BERT
+        // embeddings take plain arange rows (`BertEmbeddings._get_position_ids`,
+        // the zh/de/ca/it/pt/es wordpiece wheels); RoBERTa embeddings compute
+        // cumsum(non_pad) + padding_idx (`RobertaEmbeddings._get_position_ids`,
+        // en/ca trf and the SentencePiece XLM-R/CamemBERT wheels).
+        position_style: if config
+            .get_str_or(section, "@architectures", "")
+            .contains("BertTransformer")
+        {
+            PositionStyle::Arange
+        } else {
+            PositionStyle::CumsumPadOffset
+        },
+    })
+}
+
+/// The rule/lookup `Lemmatizer` (factory "lemmatizer"). The rule algorithm
+/// flavor follows the language's lemmatizer subclass (lang/<lang>/lemmatizer.py).
+fn build_rule_lemmatizer(
+    name: &str,
+    files: &ComponentFiles,
+    config: &Config,
+    vocab: &Arc<Vocab>,
+    mode: &str,
+) -> Result<Component> {
+    let mode = match mode {
+        "rule" => LemmaMode::Rule,
+        "lookup" => LemmaMode::Lookup,
+        other => {
+            return Err(Error::Unsupported(format!("lemmatizer mode '{other}'")));
+        }
+    };
+    // [components.lemmatizer] model = null for sm/md (a set model is the
+    // legacy v2 trainable shape, unused in the v3 rule/lookup paths)
+    let model = match config.get(&format!("components.{name}"), "model") {
+        None | Some(crate::ConfigValue::Null) => None,
+        _ => None,
+    };
+    let lookups_path = files.lookups_bin.as_ref().ok_or_else(|| {
+        Error::BadModel(format!("lemmatizer mode '{mode:?}' requires lookups.bin"))
+    })?;
+    let data = std::fs::read(lookups_path)?;
+    let tables = LemmaTables::from_bytes(&data)?;
+    // Lemmatizer._validate_tables analog: rule mode requires
+    // lemma_rules (E1004/E912).
+    if mode == LemmaMode::Rule && tables.rules.is_empty() {
+        return Err(Error::BadModel(
+            "lemmatizer mode 'rule' requires the lemma_rules table".into(),
+        ));
+    }
+    let overwrite = config.get_bool_or(&format!("components.{name}"), "overwrite", false);
+    let mut lem = Lemmatizer::with_flavor(
+        name,
+        mode,
+        overwrite,
+        tables,
+        crate::lemmatizer::RuleFlavor::for_lang(&vocab.lang),
+    );
+    lem.model = model;
+    Ok(Component::Lemmatizer(lem))
+}
+
+/// The EditTreeLemmatizer (factory "trainable_lemmatizer", and
+/// factory "lemmatizer" with mode="edit_tree"). Files: `cfg`
+/// ({"labels": [tree ids]}), `model` (thinc blob), `trees` (msgpack node
+/// dicts). The pipe-level settings come from [components.<name>]:
+/// backoff (default "orth"), min_tree_freq (3), overwrite (false),
+/// top_k (1).
+fn build_edit_tree_lemmatizer(
+    name: &str,
+    files: &ComponentFiles,
+    config: &Config,
+    vocab: &Arc<Vocab>,
+) -> Result<Component> {
+    let layer = load_layer(files, vocab)?;
+    let trees_path = files.trees.as_ref().ok_or_else(|| {
+        Error::BadModel(format!(
+            "trainable lemmatizer dir {} has no trees file",
+            files.dir.display()
+        ))
+    })?;
+    let data = std::fs::read(trees_path)?;
+    let mut trees = crate::edit_tree::EditTrees::default();
+    trees.from_bytes(&data, &vocab.strings)?;
+    let cfg_json = read_dir_cfg(files)?.ok_or_else(|| {
+        Error::BadModel(format!(
+            "trainable lemmatizer dir {} has no cfg file",
+            files.dir.display()
+        ))
+    })?;
+    let labels: Vec<u32> = cfg_json
+        .get("labels")
+        .and_then(|l| l.as_array())
+        .ok_or_else(|| Error::BadModel("trainable lemmatizer cfg has no labels list".into()))?
+        .iter()
+        .map(|v| {
+            v.as_u64()
+                .and_then(|n| u32::try_from(n).ok())
+                .ok_or_else(|| Error::BadModel("trainable lemmatizer labels must be tree ids (ints)".into()))
+        })
+        .collect::<Result<Vec<u32>>>()?;
+    // Load-time validation of what Python hits as an uncaught IndexError
+    // (Errors.E1030) on the first predict: labels index the trees table.
+    for &id in &labels {
+        if trees.node(id).is_none() {
+            return Err(Error::BadModel(format!(
+                "trainable lemmatizer label tree id {id} out of range ({} trees)",
+                trees.len()
+            )));
+        }
+    }
+    let section = format!("components.{name}");
+    let backoff = match config.get(&section, "backoff") {
+        Some(crate::ConfigValue::Null) => None,
+        _ => {
+            let s = config.get_str_or(&section, "backoff", "orth");
+            if s.is_empty() {
+                None
+            } else {
+                Some(s)
+            }
+        }
+    };
+    let lem = crate::edit_tree::EditTreeLemmatizer {
+        name: name.to_string(),
+        model: layer,
+        trees: Arc::new(trees),
+        labels,
+        backoff,
+        min_tree_freq: config.get_int_or(&section, "min_tree_freq", 3),
+        overwrite: config.get_bool_or(&section, "overwrite", false),
+        top_k: config.get_int_or(&section, "top_k", 1).max(0) as usize,
+    };
+    Ok(Component::EditTreeLemmatizer(lem))
+}
+
+/// Inject the runtime vectors table into every StaticVectors node of a
+/// freshly loaded graph (`spacy/ml/staticvectors.py` reads
+/// `docs[0].vocab.vectors` at forward time; the Rust seam carries the table
+/// inside the layer). The ORTH key ids travel as the extra LAST feature
+/// column (`nn_seam::columns_for`), so the orth_column here is the
+/// pre-append column count.
+fn hydrate_static_vectors(layer: &mut Layer, vocab: &Vocab) -> Result<()> {
+    if layer.has_static_vectors() {
+        let vectors = vocab.vectors.as_ref().ok_or_else(|| {
+            Error::BadModel(
+                "model graph embeds static vectors but the package loaded no vectors table"
+                    .into(),
+            )
+        })?;
+        let n_cols = crate::nn_seam::feature_columns(layer).map_or(0, |c| c.len());
+        layer.set_static_vectors(vectors.clone(), n_cols);
+    }
+    Ok(())
+}
+
+/// Load a component `model` file as an owned layer, hydrating static
+/// vectors, then share it.
+fn load_layer(files: &ComponentFiles, vocab: &Vocab) -> Result<Arc<Layer>> {
+    let path = files.model.as_ref().ok_or_else(|| {
+        Error::BadModel(format!(
+            "component dir {} has no model file",
+            files.dir.display()
+        ))
+    })?;
+    load_layer_at(path, vocab)
+}
+
+fn load_layer_at(path: &Path, vocab: &Vocab) -> Result<Arc<Layer>> {
+    let bytes = std::fs::read(path)?;
+    let mut layer = Layer::from_thinc_bytes(&bytes)?;
+    hydrate_static_vectors(&mut layer, vocab)?;
+    Ok(Arc::new(layer))
+}
+
+/// Parser/ner model blobs: hydrate the owned layer BEFORE the parts are
+/// cloned into `spacy_syntax::ParserModel` (the embedded tok2vec graph is
+/// shared by reference afterwards).
+fn load_transition_blob(files: &ComponentFiles, vocab: &Vocab) -> Result<Layer> {
+    let path = files.model.as_ref().ok_or_else(|| {
+        Error::BadModel(format!(
+            "component dir {} has no model file",
+            files.dir.display()
+        ))
+    })?;
+    let bytes = std::fs::read(path)?;
+    let mut blob = Layer::from_thinc_bytes(&bytes)?;
+    hydrate_static_vectors(&mut blob, vocab)?;
+    Ok(blob)
 }
 
 /// Moves-file counts as `labels_by_action`: one {label: freq} map per move
@@ -417,12 +882,15 @@ fn parser_model_from_blob(blob: &Layer) -> Result<spacy_syntax::ParserModel> {
         .map_err(|e| Error::BadModel(format!("transition model bias shape: {e}")))?;
     let (upper_w, upper_b, n_classes) = match upper {
         Some(Layer::Linear { w, b }) => (Some(w.clone()), Some(b.clone()), w.nrows()),
+        // trf packages serialize "no upper layer" as a noop upper node
+        // (TransitionBasedParser.v2 use_upper=false): the maxout/relu
+        // lower output IS the score vector, so classes = lower.nO.
+        Some(Layer::Nop) | None => (None, None, lower.n_o),
         Some(other) => {
             return Err(Error::BadModel(format!(
                 "transition model upper layer unsupported: {other:?}"
             )))
         }
-        None => (None, None, lower.n_o * lower.n_p),
     };
     Ok(spacy_syntax::ParserModel::from_parts(
         Some(Arc::new(tok2vec.clone())),
@@ -440,7 +908,8 @@ fn parser_model_from_blob(blob: &Layer) -> Result<spacy_syntax::ParserModel> {
 }
 
 /// Read a component's `cfg` JSON file (tagger/ner/parser/senter/tok2vec/
-/// morphologizer). attribute_ruler and lemmatizer have none.
+/// morphologizer/spancat/textcat/entity_linker — every trainable pipe
+/// writes one). attribute_ruler and the rule lemmatizer have none.
 fn read_dir_cfg(files: &ComponentFiles) -> Result<Option<serde_json::Value>> {
     match &files.cfg {
         Some(path) => {
@@ -449,17 +918,6 @@ fn read_dir_cfg(files: &ComponentFiles) -> Result<Option<serde_json::Value>> {
         }
         None => Ok(None),
     }
-}
-
-fn load_layer(files: &ComponentFiles) -> Result<Arc<Layer>> {
-    let path = files.model.as_ref().ok_or_else(|| {
-        Error::BadModel(format!(
-            "component dir {} has no model file",
-            files.dir.display()
-        ))
-    })?;
-    let bytes = std::fs::read(path)?;
-    Ok(Arc::new(Layer::from_thinc_bytes(&bytes)?))
 }
 
 fn read_moves(files: &ComponentFiles) -> Result<MovesFile> {

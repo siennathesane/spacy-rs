@@ -1,0 +1,82 @@
+{
+ "spacy_version": "3.8.21",
+ "labels": [
+  "NEGATIVE",
+  "POSITIVE"
+ ],
+ "threshold": 0.5,
+ "docs": [
+  {
+   "text": "I love this wonderful product.",
+   "n_tokens": 6,
+   "cats": {
+    "NEGATIVE": 0.5974569916725159,
+    "POSITIVE": 0.6079405546188354
+   },
+   "pipe_cats": {
+    "NEGATIVE": 0.5974569916725159,
+    "POSITIVE": 0.6079405546188354
+   }
+  },
+  {
+   "text": "Terrible and slow service.",
+   "n_tokens": 5,
+   "cats": {
+    "NEGATIVE": 0.6079451441764832,
+    "POSITIVE": 0.5693437457084656
+   },
+   "pipe_cats": {
+    "NEGATIVE": 0.6079451441764832,
+    "POSITIVE": 0.5693437457084656
+   }
+  },
+  {
+   "text": "",
+   "n_tokens": 0,
+   "cats": {
+    "NEGATIVE": 0.5096447467803955,
+    "POSITIVE": 0.5096563100814819
+   },
+   "pipe_cats": {
+    "NEGATIVE": 0.0,
+    "POSITIVE": 0.0
+   }
+  },
+  {
+   "text": "a",
+   "n_tokens": 1,
+   "cats": {
+    "NEGATIVE": 0.5096447467803955,
+    "POSITIVE": 0.5096563100814819
+   },
+   "pipe_cats": {
+    "NEGATIVE": 0.5096447467803955,
+    "POSITIVE": 0.5096563100814819
+   }
+  },
+  {
+   "text": "The quality is amazing, staff friendly.",
+   "n_tokens": 8,
+   "cats": {
+    "NEGATIVE": 0.5691256523132324,
+    "POSITIVE": 0.6455897092819214
+   },
+   "pipe_cats": {
+    "NEGATIVE": 0.5691256523132324,
+    "POSITIVE": 0.6455897092819214
+   }
+  },
+  {
+   "text": "disappointing quality",
+   "n_tokens": 2,
+   "cats": {
+    "NEGATIVE": 0.529853343963623,
+    "POSITIVE": 0.5297383069992065
+   },
+   "pipe_cats": {
+    "NEGATIVE": 0.529853343963623,
+    "POSITIVE": 0.5297383069992065
+   }
+  }
+ ]
+}

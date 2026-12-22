@@ -1,0 +1,154 @@
+{
+ "spacy_version": "3.8.21",
+ "docs": [
+  {
+   "text": "Dr. Smith met Acer at the Apple Watch launch.",
+   "n_tokens": 10,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 2,
+      "label": "PERSON",
+      "id": "smith-full",
+      "start_char": 0,
+      "end_char": 9
+     },
+     {
+      "start": 1,
+      "end": 2,
+      "label": "PERSON",
+      "id": "smith-last",
+      "start_char": 4,
+      "end_char": 9
+     },
+     {
+      "start": 3,
+      "end": 4,
+      "label": "ORG",
+      "id": "",
+      "start_char": 14,
+      "end_char": 18
+     },
+     {
+      "start": 6,
+      "end": 7,
+      "label": "ORG",
+      "id": "",
+      "start_char": 26,
+      "end_char": 31
+     },
+     {
+      "start": 6,
+      "end": 8,
+      "label": "GADGET",
+      "id": "",
+      "start_char": 26,
+      "end_char": 37
+     }
+    ]
+   },
+   "ents": [
+    {
+     "start": 0,
+     "end": 2,
+     "start_char": 0,
+     "end_char": 9,
+     "label": "PERSON"
+    },
+    {
+     "start": 3,
+     "end": 4,
+     "start_char": 14,
+     "end_char": 18,
+     "label": "ORG"
+    },
+    {
+     "start": 6,
+     "end": 8,
+     "start_char": 26,
+     "end_char": 37,
+     "label": "GADGET"
+    }
+   ]
+  },
+  {
+   "text": "Acer and Apple Watch and Smith.",
+   "n_tokens": 7,
+   "spans": {
+    "sc": [
+     {
+      "start": 0,
+      "end": 1,
+      "label": "ORG",
+      "id": "",
+      "start_char": 0,
+      "end_char": 4
+     },
+     {
+      "start": 2,
+      "end": 3,
+      "label": "ORG",
+      "id": "",
+      "start_char": 9,
+      "end_char": 14
+     },
+     {
+      "start": 2,
+      "end": 4,
+      "label": "GADGET",
+      "id": "",
+      "start_char": 9,
+      "end_char": 20
+     },
+     {
+      "start": 5,
+      "end": 6,
+      "label": "PERSON",
+      "id": "smith-last",
+      "start_char": 25,
+      "end_char": 30
+     }
+    ]
+   },
+   "ents": [
+    {
+     "start": 0,
+     "end": 1,
+     "start_char": 0,
+     "end_char": 4,
+     "label": "ORG"
+    },
+    {
+     "start": 2,
+     "end": 4,
+     "start_char": 9,
+     "end_char": 20,
+     "label": "GADGET"
+    },
+    {
+     "start": 5,
+     "end": 6,
+     "start_char": 25,
+     "end_char": 30,
+     "label": "PERSON"
+    }
+   ]
+  },
+  {
+   "text": "",
+   "n_tokens": 0,
+   "spans": {
+    "sc": []
+   },
+   "ents": []
+  }
+ ],
+ "span_keys": [
+  "sc"
+ ],
+ "pipeline": [
+  "entity_ruler",
+  "span_ruler"
+ ]
+}

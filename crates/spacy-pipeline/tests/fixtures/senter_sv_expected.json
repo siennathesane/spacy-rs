@@ -1,0 +1,140 @@
+{
+ "spacy_version": "3.8.21",
+ "pipeline": [
+  "senter"
+ ],
+ "labels": [
+  "I",
+  "S"
+ ],
+ "cfg_overwrite": false,
+ "docs": [
+  {
+   "text": "Hon heter Anna. Han heter Bj\u00f6rn.",
+   "n_tokens": 8,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 15
+    },
+    {
+     "start": 16,
+     "end": 32
+    }
+   ]
+  },
+  {
+   "text": "Det \u00e4r en test! Vad heter du? Jag vet inte.",
+   "n_tokens": 13,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 15
+    },
+    {
+     "start": 16,
+     "end": 29
+    },
+    {
+     "start": 30,
+     "end": 43
+    }
+   ]
+  },
+  {
+   "text": "Solen skiner idag.",
+   "n_tokens": 4,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 18
+    }
+   ]
+  },
+  {
+   "text": "Hej.",
+   "n_tokens": 2,
+   "is_sent_start": [
+    true,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 4
+    }
+   ]
+  },
+  {
+   "text": "",
+   "n_tokens": 0,
+   "is_sent_start": [],
+   "sents": []
+  },
+  {
+   "text": "\u00c4r du hungrig? Nej, tack. Vad blir det f\u00f6r middag?",
+   "n_tokens": 14,
+   "is_sent_start": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "sents": [
+    {
+     "start": 0,
+     "end": 14
+    },
+    {
+     "start": 15,
+     "end": 25
+    },
+    {
+     "start": 26,
+     "end": 50
+    }
+   ]
+  }
+ ]
+}

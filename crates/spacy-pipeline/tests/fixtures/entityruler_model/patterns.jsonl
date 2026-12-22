@@ -1,0 +1,4 @@
+{"label":"GPE","pattern":[{"LOWER":"san"},{"LOWER":"francisco"}],"id":"sf-ca"}
+{"label":"FOOD","pattern":[{"ORTH":"pie"}]}
+{"label":"ORG","pattern":"Apple"}
+{"label":"LANG","pattern":"Rust"}
