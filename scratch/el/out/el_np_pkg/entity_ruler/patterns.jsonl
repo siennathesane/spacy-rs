@@ -1,0 +1,11 @@
+{"label":"ORG","pattern":"Boeing"}
+{"label":"ORG","pattern":"Airbus"}
+{"label":"ORG","pattern":"Apple"}
+{"label":"ORG","pattern":"Google"}
+{"label":"ORG","pattern":"Amazon"}
+{"label":"GPE","pattern":"Paris"}
+{"label":"GPE","pattern":"Berlin"}
+{"label":"LOC","pattern":"The Nile"}
+{"label":"LOC","pattern":"Nile"}
+{"label":"DISCARD","pattern":"Orange"}
+{"label":"PRODUCT","pattern":"Zzzzz"}
