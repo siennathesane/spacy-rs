@@ -1,0 +1,930 @@
+{
+ "lang": "uk",
+ "model": "uk_core_news_sm-3.8.0",
+ "tokens": [
+  {
+   "text": "Київський",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "київський",
+   "was_set": true
+  },
+  {
+   "text": "міський",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "міський",
+   "was_set": true
+  },
+  {
+   "text": "суд",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "суд",
+   "was_set": true
+  },
+  {
+   "text": "у",
+   "pos": "ADP",
+   "morph": "Case=Acc",
+   "lemma": "у",
+   "was_set": true
+  },
+  {
+   "text": "четвер",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing",
+   "lemma": "четвер",
+   "was_set": true
+  },
+  {
+   "text": "відклав",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "відкласти",
+   "was_set": true
+  },
+  {
+   "text": "засідання",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "засідання",
+   "was_set": true
+  },
+  {
+   "text": "у",
+   "pos": "ADP",
+   "morph": "Case=Loc",
+   "lemma": "у",
+   "was_set": true
+  },
+  {
+   "text": "справі",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing",
+   "lemma": "справа",
+   "was_set": true
+  },
+  {
+   "text": "колишнього",
+   "pos": "ADJ",
+   "morph": "Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "колишній",
+   "was_set": true
+  },
+  {
+   "text": "очільника",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "очільник",
+   "was_set": true
+  },
+  {
+   "text": "регіону",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "регіон",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "Case=Acc",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "15",
+   "pos": "ADJ",
+   "morph": "Case=Acc|Gender=Neut|NumType=Ord|Number=Sing|Uninflect=Yes",
+   "lemma": "15",
+   "was_set": true
+  },
+  {
+   "text": "січня",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "січень",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "За",
+   "pos": "ADP",
+   "morph": "Case=Ins",
+   "lemma": "за",
+   "was_set": true
+  },
+  {
+   "text": "даними",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Ins|Number=Ptan",
+   "lemma": "дані",
+   "was_set": true
+  },
+  {
+   "text": "видання",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing",
+   "lemma": "видання",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "компанія",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing",
+   "lemma": "компанія",
+   "was_set": true
+  },
+  {
+   "text": "планувала",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "планувати",
+   "was_set": true
+  },
+  {
+   "text": "збільшити",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|VerbForm=Inf",
+   "lemma": "збільшити",
+   "was_set": true
+  },
+  {
+   "text": "виробництво",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "виробництво",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "Case=Acc",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "12,5",
+   "pos": "NUM",
+   "morph": "Case=Acc|NumType=Card|Uninflect=Yes",
+   "lemma": "12,5",
+   "was_set": true
+  },
+  {
+   "text": "%",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur|Uninflect=Yes",
+   "lemma": "%",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "але",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "але",
+   "was_set": true
+  },
+  {
+   "text": "проект",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "проект",
+   "was_set": true
+  },
+  {
+   "text": "не",
+   "pos": "PART",
+   "morph": "Polarity=Neg",
+   "lemma": "не",
+   "was_set": true
+  },
+  {
+   "text": "був",
+   "pos": "AUX",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "бути",
+   "was_set": true
+  },
+  {
+   "text": "завершений",
+   "pos": "ADJ",
+   "morph": "Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass",
+   "lemma": "завершений",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "«",
+   "pos": "PUNCT",
+   "morph": "PunctType=Quot",
+   "lemma": "\"",
+   "was_set": true
+  },
+  {
+   "text": "Ми",
+   "pos": "PRON",
+   "morph": "Animacy=Anim|Case=Nom|Number=Plur|Person=1|PronType=Prs",
+   "lemma": "ми",
+   "was_set": true
+  },
+  {
+   "text": "бачимо",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin",
+   "lemma": "бачити",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "що",
+   "pos": "SCONJ",
+   "morph": "",
+   "lemma": "що",
+   "was_set": true
+  },
+  {
+   "text": "це",
+   "pos": "PRON",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing|PronType=Dem",
+   "lemma": "це",
+   "was_set": true
+  },
+  {
+   "text": "дуже",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "дуже",
+   "was_set": true
+  },
+  {
+   "text": "важливе",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Gender=Neut|Number=Sing",
+   "lemma": "важливий",
+   "was_set": true
+  },
+  {
+   "text": "питання",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing",
+   "lemma": "питання",
+   "was_set": true
+  },
+  {
+   "text": "»",
+   "pos": "PUNCT",
+   "morph": "PunctType=Quot",
+   "lemma": "\"",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "—",
+   "pos": "PUNCT",
+   "morph": "PunctType=Dash",
+   "lemma": "—",
+   "was_set": true
+  },
+  {
+   "text": "сказав",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "сказати",
+   "was_set": true
+  },
+  {
+   "text": "він",
+   "pos": "PRON",
+   "morph": "Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs",
+   "lemma": "він",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "Case=Loc",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "прес",
+   "pos": "ADJ",
+   "morph": "",
+   "lemma": "прес",
+   "was_set": true
+  },
+  {
+   "text": "-",
+   "pos": "PUNCT",
+   "morph": "PunctType=Dash",
+   "lemma": "-",
+   "was_set": true
+  },
+  {
+   "text": "конференції",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing",
+   "lemma": "конференція",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Президент",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "президент",
+   "was_set": true
+  },
+  {
+   "text": "підписав",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "підписав",
+   "was_set": true
+  },
+  {
+   "text": "указ",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing",
+   "lemma": "указ",
+   "was_set": true
+  },
+  {
+   "text": "про",
+   "pos": "ADP",
+   "morph": "Case=Acc",
+   "lemma": "про",
+   "was_set": true
+  },
+  {
+   "text": "нагородження",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "нагородження",
+   "was_set": true
+  },
+  {
+   "text": "працівників",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur",
+   "lemma": "працівник",
+   "was_set": true
+  },
+  {
+   "text": "культури",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing",
+   "lemma": "культура",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Кіт",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "кіт",
+   "was_set": true
+  },
+  {
+   "text": "сидів",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "сидіти",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "Case=Loc",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "вікні",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing",
+   "lemma": "вікно",
+   "was_set": true
+  },
+  {
+   "text": "і",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "і",
+   "was_set": true
+  },
+  {
+   "text": "дивився",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "дивитися",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "як",
+   "pos": "ADV",
+   "morph": "PronType=Rel",
+   "lemma": "як",
+   "was_set": true
+  },
+  {
+   "text": "іде",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
+   "lemma": "іти",
+   "was_set": true
+  },
+  {
+   "text": "дощ",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "дощ",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Вона",
+   "pos": "PRON",
+   "morph": "Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
+   "lemma": "вона",
+   "was_set": true
+  },
+  {
+   "text": "сказала",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "сказати",
+   "was_set": true
+  },
+  {
+   "text": "мені",
+   "pos": "PRON",
+   "morph": "Animacy=Anim|Case=Dat|Number=Sing|Person=1|PronType=Prs",
+   "lemma": "я",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "що",
+   "pos": "SCONJ",
+   "morph": "",
+   "lemma": "що",
+   "was_set": true
+  },
+  {
+   "text": "була",
+   "pos": "AUX",
+   "morph": "Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "була",
+   "was_set": true
+  },
+  {
+   "text": "у",
+   "pos": "ADP",
+   "morph": "Case=Loc",
+   "lemma": "у",
+   "was_set": true
+  },
+  {
+   "text": "Львові",
+   "pos": "PROPN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing",
+   "lemma": "львов",
+   "was_set": true
+  },
+  {
+   "text": "і",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "і",
+   "was_set": true
+  },
+  {
+   "text": "бачила",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "бачити",
+   "was_set": true
+  },
+  {
+   "text": "старе",
+   "pos": "ADJ",
+   "morph": "Case=Acc|Degree=Pos|Gender=Neut|Number=Sing",
+   "lemma": "старий",
+   "was_set": true
+  },
+  {
+   "text": "місто",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "місто",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Міжнародні",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Number=Plur",
+   "lemma": "міжнародній",
+   "was_set": true
+  },
+  {
+   "text": "санкції",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur",
+   "lemma": "санкція",
+   "was_set": true
+  },
+  {
+   "text": "справили",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin",
+   "lemma": "справити",
+   "was_set": true
+  },
+  {
+   "text": "сильний",
+   "pos": "ADJ",
+   "morph": "Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing",
+   "lemma": "сильний",
+   "was_set": true
+  },
+  {
+   "text": "вплив",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing",
+   "lemma": "вплив",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "Case=Acc",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "економіку",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing",
+   "lemma": "економіка",
+   "was_set": true
+  },
+  {
+   "text": "країни",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing",
+   "lemma": "країна",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Щось",
+   "pos": "PRON",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing|PronType=Ind",
+   "lemma": "щось",
+   "was_set": true
+  },
+  {
+   "text": "сталося",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "статися",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "але",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "але",
+   "was_set": true
+  },
+  {
+   "text": "ніхто",
+   "pos": "PRON",
+   "morph": "Animacy=Anim|Case=Nom|PronType=Neg",
+   "lemma": "ніхто",
+   "was_set": true
+  },
+  {
+   "text": "не",
+   "pos": "PART",
+   "morph": "Polarity=Neg",
+   "lemma": "не",
+   "was_set": true
+  },
+  {
+   "text": "знав",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "знати",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "що",
+   "pos": "SCONJ",
+   "morph": "",
+   "lemma": "що",
+   "was_set": true
+  },
+  {
+   "text": "саме",
+   "pos": "DET",
+   "morph": "Case=Nom|Gender=Neut|Number=Sing|PronType=Prs|Reflex=Yes",
+   "lemma": "самий",
+   "was_set": true
+  },
+  {
+   "text": "сталося",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "статися",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Справжні",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Number=Plur",
+   "lemma": "справжній",
+   "was_set": true
+  },
+  {
+   "text": "красиві",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Number=Plur",
+   "lemma": "красивий",
+   "was_set": true
+  },
+  {
+   "text": "місця",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur",
+   "lemma": "місце",
+   "was_set": true
+  },
+  {
+   "text": "знаходяться",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin",
+   "lemma": "знаходитися",
+   "was_set": true
+  },
+  {
+   "text": "далеко",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "далеко",
+   "was_set": true
+  },
+  {
+   "text": "від",
+   "pos": "ADP",
+   "morph": "Case=Gen",
+   "lemma": "від",
+   "was_set": true
+  },
+  {
+   "text": "міста",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing",
+   "lemma": "місто",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Два",
+   "pos": "NUM",
+   "morph": "Case=Nom|Gender=Masc|NumType=Card",
+   "lemma": "два",
+   "was_set": true
+  },
+  {
+   "text": "друзі",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur",
+   "lemma": "друг",
+   "was_set": true
+  },
+  {
+   "text": "йшли",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin",
+   "lemma": "йти",
+   "was_set": true
+  },
+  {
+   "text": "вулицею",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing",
+   "lemma": "вулиця",
+   "was_set": true
+  },
+  {
+   "text": "і",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "і",
+   "was_set": true
+  },
+  {
+   "text": "розмовляли",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin",
+   "lemma": "розмовляти",
+   "was_set": true
+  },
+  {
+   "text": "про",
+   "pos": "ADP",
+   "morph": "Case=Acc",
+   "lemma": "про",
+   "was_set": true
+  },
+  {
+   "text": "життя",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "життя",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Уряд",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "уряд",
+   "was_set": true
+  },
+  {
+   "text": "ухвалив",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin",
+   "lemma": "ухвалити",
+   "was_set": true
+  },
+  {
+   "text": "рішення",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "рішення",
+   "was_set": true
+  },
+  {
+   "text": "щодо",
+   "pos": "ADP",
+   "morph": "Case=Gen",
+   "lemma": "щодо",
+   "was_set": true
+  },
+  {
+   "text": "нових",
+   "pos": "ADJ",
+   "morph": "Case=Gen|Degree=Pos|Number=Plur",
+   "lemma": "новий",
+   "was_set": true
+  },
+  {
+   "text": "призначень",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur",
+   "lemma": "призначення",
+   "was_set": true
+  },
+  {
+   "text": "у",
+   "pos": "ADP",
+   "morph": "Case=Loc",
+   "lemma": "у",
+   "was_set": true
+  },
+  {
+   "text": "міністерстві",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing",
+   "lemma": "міністерство",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  }
+ ]
+}

@@ -1,0 +1,1217 @@
+{
+ "lang": "ru",
+ "model": "ru_core_news_sm-3.8.0",
+ "tokens": [
+  {
+   "text": "Московский",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Gender=Masc|Number=Sing",
+   "lemma": "московский",
+   "was_set": true
+  },
+  {
+   "text": "городской",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Gender=Masc|Number=Sing",
+   "lemma": "городской",
+   "was_set": true
+  },
+  {
+   "text": "суд",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "суд",
+   "was_set": true
+  },
+  {
+   "text": "в",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "в",
+   "was_set": true
+  },
+  {
+   "text": "четверг",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing",
+   "lemma": "четверг",
+   "was_set": true
+  },
+  {
+   "text": "отложил",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "отложить",
+   "was_set": true
+  },
+  {
+   "text": "заседание",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "заседание",
+   "was_set": true
+  },
+  {
+   "text": "по",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "по",
+   "was_set": true
+  },
+  {
+   "text": "делу",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing",
+   "lemma": "дело",
+   "was_set": true
+  },
+  {
+   "text": "бывшего",
+   "pos": "ADJ",
+   "morph": "Case=Gen|Degree=Pos|Gender=Masc|Number=Sing",
+   "lemma": "бывший",
+   "was_set": true
+  },
+  {
+   "text": "главы",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "глава",
+   "was_set": true
+  },
+  {
+   "text": "региона",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "регион",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "15",
+   "pos": "ADJ",
+   "morph": "",
+   "lemma": "15",
+   "was_set": true
+  },
+  {
+   "text": "января",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "январь",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "По",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "по",
+   "was_set": true
+  },
+  {
+   "text": "данным",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Dat|Gender=Neut|Number=Plur",
+   "lemma": "данным",
+   "was_set": true
+  },
+  {
+   "text": "издания",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing",
+   "lemma": "издание",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "компания",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing",
+   "lemma": "компания",
+   "was_set": true
+  },
+  {
+   "text": "планировала",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "планировать",
+   "was_set": true
+  },
+  {
+   "text": "увеличить",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|VerbForm=Inf|Voice=Act",
+   "lemma": "увеличить",
+   "was_set": true
+  },
+  {
+   "text": "производство",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "производство",
+   "was_set": true
+  },
+  {
+   "text": "интернет",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "интернет",
+   "was_set": true
+  },
+  {
+   "text": "-",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "-",
+   "was_set": true
+  },
+  {
+   "text": "магазинов",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "магазинов",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "12,5",
+   "pos": "NUM",
+   "morph": "",
+   "lemma": "12,5",
+   "was_set": true
+  },
+  {
+   "text": "%",
+   "pos": "SYM",
+   "morph": "",
+   "lemma": "%",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "но",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "но",
+   "was_set": true
+  },
+  {
+   "text": "проект",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "проект",
+   "was_set": true
+  },
+  {
+   "text": "не",
+   "pos": "PART",
+   "morph": "Polarity=Neg",
+   "lemma": "не",
+   "was_set": true
+  },
+  {
+   "text": "был",
+   "pos": "AUX",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "быть",
+   "was_set": true
+  },
+  {
+   "text": "завершён",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Number=Sing|StyleVariant=Short|Tense=Past|VerbForm=Part|Voice=Pass",
+   "lemma": "завершить",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "«",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": "\"",
+   "was_set": true
+  },
+  {
+   "text": "Мы",
+   "pos": "PRON",
+   "morph": "Case=Nom|Number=Plur|Person=First",
+   "lemma": "мы",
+   "was_set": true
+  },
+  {
+   "text": "видим",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Person=First|Tense=Pres|VerbForm=Fin|Voice=Act",
+   "lemma": "видеть",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "что",
+   "pos": "SCONJ",
+   "morph": "",
+   "lemma": "что",
+   "was_set": true
+  },
+  {
+   "text": "это",
+   "pos": "PRON",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing",
+   "lemma": "это",
+   "was_set": true
+  },
+  {
+   "text": "очень",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "очень",
+   "was_set": true
+  },
+  {
+   "text": "важный",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Gender=Masc|Number=Sing",
+   "lemma": "важный",
+   "was_set": true
+  },
+  {
+   "text": "вопрос",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "вопрос",
+   "was_set": true
+  },
+  {
+   "text": "»",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": "\"",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "—",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": "—",
+   "was_set": true
+  },
+  {
+   "text": "сказал",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "сказать",
+   "was_set": true
+  },
+  {
+   "text": "он",
+   "pos": "PRON",
+   "morph": "Case=Nom|Gender=Masc|Number=Sing|Person=Third",
+   "lemma": "он",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "пресс",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing",
+   "lemma": "пресс",
+   "was_set": true
+  },
+  {
+   "text": "-",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing",
+   "lemma": "-",
+   "was_set": true
+  },
+  {
+   "text": "конференции",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing",
+   "lemma": "конференция",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Президент",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "президент",
+   "was_set": true
+  },
+  {
+   "text": "подписал",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "подписать",
+   "was_set": true
+  },
+  {
+   "text": "указ",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing",
+   "lemma": "указ",
+   "was_set": true
+  },
+  {
+   "text": "о",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "о",
+   "was_set": true
+  },
+  {
+   "text": "награждении",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing",
+   "lemma": "награждение",
+   "was_set": true
+  },
+  {
+   "text": "работников",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur",
+   "lemma": "работник",
+   "was_set": true
+  },
+  {
+   "text": "культуры",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing",
+   "lemma": "культура",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Кот",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "кот",
+   "was_set": true
+  },
+  {
+   "text": "сидел",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "сидеть",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "окне",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing",
+   "lemma": "окно",
+   "was_set": true
+  },
+  {
+   "text": "и",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "и",
+   "was_set": true
+  },
+  {
+   "text": "смотрел",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "смотреть",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "как",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "как",
+   "was_set": true
+  },
+  {
+   "text": "идёт",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act",
+   "lemma": "идти",
+   "was_set": true
+  },
+  {
+   "text": "дождь",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "дождь",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Она",
+   "pos": "PRON",
+   "morph": "Case=Nom|Gender=Fem|Number=Sing|Person=Third",
+   "lemma": "она",
+   "was_set": true
+  },
+  {
+   "text": "сказала",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "сказать",
+   "was_set": true
+  },
+  {
+   "text": "мне",
+   "pos": "PRON",
+   "morph": "Case=Dat|Number=Sing|Person=First",
+   "lemma": "мне",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "что",
+   "pos": "SCONJ",
+   "morph": "",
+   "lemma": "что",
+   "was_set": true
+  },
+  {
+   "text": "была",
+   "pos": "AUX",
+   "morph": "Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "быть",
+   "was_set": true
+  },
+  {
+   "text": "в",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "в",
+   "was_set": true
+  },
+  {
+   "text": "Москве",
+   "pos": "PROPN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing",
+   "lemma": "москва",
+   "was_set": true
+  },
+  {
+   "text": "и",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "и",
+   "was_set": true
+  },
+  {
+   "text": "видела",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "видеть",
+   "was_set": true
+  },
+  {
+   "text": "Красную",
+   "pos": "ADJ",
+   "morph": "Case=Acc|Degree=Pos|Gender=Fem|Number=Sing",
+   "lemma": "красный",
+   "was_set": true
+  },
+  {
+   "text": "площадь",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing",
+   "lemma": "площадь",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Международные",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Number=Plur",
+   "lemma": "международный",
+   "was_set": true
+  },
+  {
+   "text": "санкции",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur",
+   "lemma": "санкция",
+   "was_set": true
+  },
+  {
+   "text": "оказали",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "оказать",
+   "was_set": true
+  },
+  {
+   "text": "сильное",
+   "pos": "ADJ",
+   "morph": "Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing",
+   "lemma": "сильный",
+   "was_set": true
+  },
+  {
+   "text": "влияние",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing",
+   "lemma": "влияние",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "экономику",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing",
+   "lemma": "экономика",
+   "was_set": true
+  },
+  {
+   "text": "страны",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing",
+   "lemma": "страна",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "III",
+   "pos": "ADJ",
+   "morph": "",
+   "lemma": "iii",
+   "was_set": true
+  },
+  {
+   "text": "съезд",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "съезд",
+   "was_set": true
+  },
+  {
+   "text": "народных",
+   "pos": "ADJ",
+   "morph": "Case=Gen|Degree=Pos|Number=Plur",
+   "lemma": "народный",
+   "was_set": true
+  },
+  {
+   "text": "депутатов",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur",
+   "lemma": "депутат",
+   "was_set": true
+  },
+  {
+   "text": "принял",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "принять",
+   "was_set": true
+  },
+  {
+   "text": "конституцию",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing",
+   "lemma": "конституция",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Псевдонаучные",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Number=Plur",
+   "lemma": "псевдонаучный",
+   "was_set": true
+  },
+  {
+   "text": "теории",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur",
+   "lemma": "теория",
+   "was_set": true
+  },
+  {
+   "text": "не",
+   "pos": "PART",
+   "morph": "Polarity=Neg",
+   "lemma": "не",
+   "was_set": true
+  },
+  {
+   "text": "выдерживают",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act",
+   "lemma": "выдерживать",
+   "was_set": true
+  },
+  {
+   "text": "критики",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing",
+   "lemma": "критика",
+   "was_set": true
+  },
+  {
+   "text": "учёных",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Case=Gen|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass",
+   "lemma": "учёных",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Что",
+   "pos": "PRON",
+   "morph": "Case=Nom",
+   "lemma": "что",
+   "was_set": true
+  },
+  {
+   "text": "-",
+   "pos": "PRON",
+   "morph": "Case=Nom",
+   "lemma": "-",
+   "was_set": true
+  },
+  {
+   "text": "то",
+   "pos": "PRON",
+   "morph": "Case=Nom",
+   "lemma": "то",
+   "was_set": true
+  },
+  {
+   "text": "случилось",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid",
+   "lemma": "случиться",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "но",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "но",
+   "was_set": true
+  },
+  {
+   "text": "никто",
+   "pos": "PRON",
+   "morph": "Case=Nom",
+   "lemma": "никто",
+   "was_set": true
+  },
+  {
+   "text": "не",
+   "pos": "PART",
+   "morph": "Polarity=Neg",
+   "lemma": "не",
+   "was_set": true
+  },
+  {
+   "text": "знал",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "знать",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "что",
+   "pos": "PRON",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing",
+   "lemma": "что",
+   "was_set": true
+  },
+  {
+   "text": "именно",
+   "pos": "PART",
+   "morph": "",
+   "lemma": "именно",
+   "was_set": true
+  },
+  {
+   "text": "произошло",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "произойти",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "3,5",
+   "pos": "NUM",
+   "morph": "",
+   "lemma": "3,5",
+   "was_set": true
+  },
+  {
+   "text": "миллиона",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "миллион",
+   "was_set": true
+  },
+  {
+   "text": "рублей",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur",
+   "lemma": "рубль",
+   "was_set": true
+  },
+  {
+   "text": "были",
+   "pos": "AUX",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "были",
+   "was_set": true
+  },
+  {
+   "text": "перечислены",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Number=Plur|StyleVariant=Short|Tense=Past|VerbForm=Part|Voice=Pass",
+   "lemma": "перечислить",
+   "was_set": true
+  },
+  {
+   "text": "на",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "на",
+   "was_set": true
+  },
+  {
+   "text": "счёт",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing",
+   "lemma": "счёт",
+   "was_set": true
+  },
+  {
+   "text": "фонда",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "фонд",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "По",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "по",
+   "was_set": true
+  },
+  {
+   "text": "-",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "-",
+   "was_set": true
+  },
+  {
+   "text": "настоящему",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "настоящему",
+   "was_set": true
+  },
+  {
+   "text": "красивые",
+   "pos": "ADJ",
+   "morph": "Case=Nom|Degree=Pos|Number=Plur",
+   "lemma": "красивый",
+   "was_set": true
+  },
+  {
+   "text": "места",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur",
+   "lemma": "место",
+   "was_set": true
+  },
+  {
+   "text": "находятся",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Mid",
+   "lemma": "находиться",
+   "was_set": true
+  },
+  {
+   "text": "далеко",
+   "pos": "ADV",
+   "morph": "Degree=Pos",
+   "lemma": "далеко",
+   "was_set": true
+  },
+  {
+   "text": "от",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "от",
+   "was_set": true
+  },
+  {
+   "text": "города",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "город",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Смотри",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Imp|Number=Sing|Person=Second|VerbForm=Fin|Voice=Act",
+   "lemma": "смотреть",
+   "was_set": true
+  },
+  {
+   "text": "-",
+   "pos": "PROPN",
+   "morph": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "-",
+   "was_set": true
+  },
+  {
+   "text": "ка",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Imp|Number=Sing|Person=Second|VerbForm=Fin|Voice=Act",
+   "lemma": "ка",
+   "was_set": true
+  },
+  {
+   "text": ",",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ",",
+   "was_set": true
+  },
+  {
+   "text": "кто",
+   "pos": "PRON",
+   "morph": "Case=Nom",
+   "lemma": "кто",
+   "was_set": true
+  },
+  {
+   "text": "пришёл",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "прийти",
+   "was_set": true
+  },
+  {
+   "text": "!",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": "!",
+   "was_set": true
+  },
+  {
+   "text": "—",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": "—",
+   "was_set": true
+  },
+  {
+   "text": "воскликнул",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "воскликнуть",
+   "was_set": true
+  },
+  {
+   "text": "ребёнок",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "ребёнок",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "Глава",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing",
+   "lemma": "глава",
+   "was_set": true
+  },
+  {
+   "text": "министерства",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing",
+   "lemma": "министерство",
+   "was_set": true
+  },
+  {
+   "text": "сообщил",
+   "pos": "VERB",
+   "morph": "Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "сообщить",
+   "was_set": true
+  },
+  {
+   "text": "о",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "о",
+   "was_set": true
+  },
+  {
+   "text": "новых",
+   "pos": "ADJ",
+   "morph": "Case=Loc|Degree=Pos|Number=Plur",
+   "lemma": "новый",
+   "was_set": true
+  },
+  {
+   "text": "назначениях",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Neut|Number=Plur",
+   "lemma": "назначение",
+   "was_set": true
+  },
+  {
+   "text": "в",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "в",
+   "was_set": true
+  },
+  {
+   "text": "правительстве",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing",
+   "lemma": "правительство",
+   "was_set": true
+  },
+  {
+   "text": ".",
+   "pos": "PUNCT",
+   "morph": "",
+   "lemma": ".",
+   "was_set": true
+  },
+  {
+   "text": "два",
+   "pos": "NUM",
+   "morph": "Case=Nom|Gender=Masc",
+   "lemma": "два",
+   "was_set": true
+  },
+  {
+   "text": "друга",
+   "pos": "NOUN",
+   "morph": "Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing",
+   "lemma": "друг",
+   "was_set": true
+  },
+  {
+   "text": "шли",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "идти",
+   "was_set": true
+  },
+  {
+   "text": "по",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "по",
+   "was_set": true
+  },
+  {
+   "text": "улице",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing",
+   "lemma": "улица",
+   "was_set": true
+  },
+  {
+   "text": "и",
+   "pos": "CCONJ",
+   "morph": "",
+   "lemma": "и",
+   "was_set": true
+  },
+  {
+   "text": "разговаривали",
+   "pos": "VERB",
+   "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act",
+   "lemma": "разговаривать",
+   "was_set": true
+  },
+  {
+   "text": "о",
+   "pos": "ADP",
+   "morph": "",
+   "lemma": "о",
+   "was_set": true
+  },
+  {
+   "text": "жизни",
+   "pos": "NOUN",
+   "morph": "Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing",
+   "lemma": "жизнь",
+   "was_set": true
+  }
+ ]
+}

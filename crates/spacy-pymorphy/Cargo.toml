@@ -1,0 +1,12 @@
+[package]
+name = "spacy-pymorphy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+# float_roundtrip: exact f64 parsing of the fixture scores (Python
+# json.dump writes full round-trip decimal representations; the default
+# fast parser is off by 1 ULP on those).
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+unicode-general-category = { workspace = true }
