@@ -355,6 +355,26 @@ impl RobertaEncoder {
     /// (mirrors `PyTorchTransformerOutput.all_outputs`). Debug/parity aid.
     pub fn forward_traced(&self, input_ids: &Tensor<2, Int>) -> Vec<Tensor<3>> {
         let _ = &self.device;
+        // SPACY_TRF_PROFILE=1: sync the device at each stage boundary and
+        // print per-stage wall times (async launches make naive timing
+        // meaningless — every boundary must force completion).
+        let profile = std::env::var("SPACY_TRF_PROFILE").is_ok();
+        let sync = |device: &Device| {
+            if profile {
+                device.sync().ok();
+            }
+        };
+        let mut t_stage = std::time::Instant::now();
+        let t_total = std::time::Instant::now();
+        macro_rules! profile {
+            ($name:expr) => {
+                if profile {
+                    sync(&self.device);
+                    eprintln!("[trf-profile] {}: {:?}", $name, t_stage.elapsed());
+                    t_stage = std::time::Instant::now();
+                }
+            };
+        }
         let dims = input_ids.dims();
         let (b, s) = (dims[0], dims[1]);
         let h = self.cfg.hidden_width;
@@ -372,6 +392,7 @@ impl RobertaEncoder {
                 // RobertaEmbeddings._get_position_ids: cumsum(non-pad) * mask + pad.
                 let run_lengths = mask_bool.int(); // 1 for real tokens, 0 for pad
                 let cumulative = float_cumsum(run_lengths.clone().float(), 1); // 1..k over non-pads
+                profile!("float_cumsum (sequential cat loop)");
                 (cumulative * run_lengths.float() + pad as f32).int()
             }
             PositionStyle::Arange => {
@@ -384,6 +405,7 @@ impl RobertaEncoder {
                     .repeat_dim(0, b)
             }
         };
+        profile!("position ids");
 
         // BertEmbeddings.forward: word + token_type(0) + position -> LayerNorm
         // select(0, ids) is the embedding-row lookup: (N,) -> (N, h).
@@ -401,8 +423,9 @@ impl RobertaEncoder {
         let mut x = word + tok_type + pos;
         x = layernorm(x, &self.emb_ln_g, &self.emb_ln_b, self.cfg.layer_norm_eps);
         let mut traced = vec![x.clone()];
+        profile!("embeddings");
 
-        for layer in &self.layers {
+        for (li, layer) in self.layers.iter().enumerate() {
             // fused qkv: (B,S,3h)
             let qkv = affine3(x.clone(), &layer.qkv_w, &layer.qkv_b);
             let q = qkv.clone().slice([0..b, 0..s, 0..h]);
@@ -416,13 +439,22 @@ impl RobertaEncoder {
             let v = split(v);
 
             // ScaledDotProductAttention
+            let t_attn = std::time::Instant::now();
             let scores = q.matmul(k.swap_dims(2, 3)) * self.attn_scale as f32; // (B,H,S,S)
             let scores = scores + logit_mask.clone().reshape([b, 1, 1, s]);
             let attn = softmax(scores, 3);
             let ctx = attn.matmul(v).swap_dims(1, 2).reshape([b, s, h]); // combine heads
+            if profile {
+                sync(&self.device);
+                eprintln!(
+                    "[trf-profile] layer {li}: attention block: {:?}",
+                    t_attn.elapsed()
+                );
+            }
             let attn_out = affine3(ctx, &layer.attn_out_w, &layer.attn_out_b);
             x = layernorm(x + attn_out, &layer.ln1_g, &layer.ln1_b, self.cfg.layer_norm_eps);
 
+            let t_ffn = std::time::Instant::now();
             let ffn = affine3(x.clone(), &layer.ffn_in_w, &layer.ffn_in_b);
             let ffn = match self.cfg.hidden_act {
                 // exact erf GELU (torch.nn.GELU default): x * Phi(x)
@@ -440,7 +472,18 @@ impl RobertaEncoder {
             };
             let ffn_out = affine3(ffn, &layer.ffn_out_w, &layer.ffn_out_b);
             x = layernorm(x + ffn_out, &layer.ln2_g, &layer.ln2_b, self.cfg.layer_norm_eps);
+            if profile {
+                sync(&self.device);
+                eprintln!("[trf-profile] layer {li}: ffn block: {:?}", t_ffn.elapsed());
+            }
             traced.push(x.clone());
+        }
+        if profile {
+            sync(&self.device);
+            eprintln!(
+                "[trf-profile] TOTAL forward_traced: {:?} (b={b}, s={s})",
+                t_total.elapsed()
+            );
         }
         traced
     }
