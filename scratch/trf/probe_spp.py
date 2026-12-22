@@ -1,6 +1,6 @@
 """Probe curated_tokenizers.SentencePieceProcessor behavior on the uk model.
 
-Run: .venv-trf/bin/python -I scratch/trf/probe_spp.py
+Run: .venv/bin/python -I scratch/trf/probe_spp.py
 """
 import importlib.metadata as md
 import sys

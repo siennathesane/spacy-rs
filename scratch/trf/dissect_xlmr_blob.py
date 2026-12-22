@@ -1,6 +1,6 @@
 """M1 (XLM-R): dissect the zh_core_web_trf transformer component blob.
 
-Run with: .venv-trf/bin/python -I scratch/trf/dissect_xlmr_blob.py
+Run with: .venv/bin/python -I scratch/trf/dissect_xlmr_blob.py
 Ground truth: /tmp/xlmr_wheel/zh_unpacked (unzipped wheel zh_core_web_trf-3.8.0).
 
 Prints:

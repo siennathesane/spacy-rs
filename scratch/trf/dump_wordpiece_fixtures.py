@@ -1,6 +1,6 @@
 """Dump Python ground-truth fixtures for the WordPiece (BERT) port.
 
-Run with: .venv-trf/bin/python -I scratch/trf/dump_wordpiece_fixtures.py
+Run with: .venv/bin/python -I scratch/trf/dump_wordpiece_fixtures.py
 (ground truth: the trf venv + the installed zh_core_web_trf /
 de_dep_news_trf 3.8.0 wheels; recreate venv per dissect_wordpiece_blob.py
 docstring)
@@ -52,7 +52,7 @@ from curated_tokenizers import WordPieceProcessor
 FIX = Path("/Users/sienna/Development/spacy-rs/crates/spacy-trf/tests/fixtures")
 FIX.mkdir(parents=True, exist_ok=True)
 VENV = Path(
-    "/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages"
+    "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages"
 )
 ZH = VENV / "zh_core_web_trf/zh_core_web_trf-3.8.0"
 DE = VENV / "de_dep_news_trf/de_dep_news_trf-3.8.0"

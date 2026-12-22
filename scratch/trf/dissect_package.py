@@ -1,11 +1,11 @@
 """M1: dissect the en_core_web_trf transformer component blob.
 
-Run with: .venv-trf/bin/python -I scratch/trf/dissect_package.py
-(ground truth lives in the track-private venv .venv-trf; recreate with:
-  uv venv .venv-trf --python .venv/bin/python
-  uv pip install --python .venv-trf/bin/python torch==2.9.1 "spacy-curated-transformers==0.3.1" "curated-transformers==0.1.1" "curated-tokenizers==0.0.10" srsly thinc
-  uv pip install --python .venv-trf/bin/python ./vendor/spaCy
-  uv pip install --python .venv-trf/bin/python "https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl"
+Run with: .venv/bin/python -I scratch/trf/dissect_package.py
+(ground truth lives in the track-private venv .venv; recreate with:
+  uv venv .venv --python .venv/bin/python
+  uv pip install --python .venv/bin/python torch==2.9.1 "spacy-curated-transformers==0.3.1" "curated-transformers==0.1.1" "curated-tokenizers==0.0.10" srsly thinc
+  uv pip install --python .venv/bin/python ./vendor/spaCy
+  uv pip install --python .venv/bin/python "https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl"
 Prints:
   - thinc model graph of the `transformer` component
   - msgpack structure of transformer/model (blob)
@@ -34,7 +34,7 @@ assert md.version("spacy-curated-transformers") == "0.3.1", md.version(
 )
 assert md.version("curated-transformers") == "0.1.1"
 
-VENV = Path("/Users/sienna/Development/spacy-rs/.venv-trf")
+VENV = Path("/Users/sienna/Development/spacy-rs/.venv")
 MODEL = VENV / "lib/python3.12/site-packages/en_core_web_trf/en_core_web_trf-3.8.0"
 
 blob = (MODEL / "transformer/model").read_bytes()

@@ -6,7 +6,7 @@ use spacy_trf::blob::parse_trf_blob;
 use spacy_trf::model::{cpu_device, RobertaConfig, CpuEncoder};
 use spacy_trf::pipeline::PieceEncoder;
 
-const BLOB: &str = "/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages/en_core_web_trf/en_core_web_trf-3.8.0/transformer/model";
+const BLOB: &str = "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/en_core_web_trf/en_core_web_trf-3.8.0/transformer/model";
 
 #[test]
 #[ignore]

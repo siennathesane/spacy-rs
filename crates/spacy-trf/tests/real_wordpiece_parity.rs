@@ -24,14 +24,14 @@ fn fixtures() -> std::path::PathBuf {
 
 fn zh_blob_path() -> String {
     std::env::var("SPACY_TRF_WP_BLOB_ZH").unwrap_or_else(|_| {
-        "/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages/zh_core_web_trf/zh_core_web_trf-3.8.0/transformer/model"
+        "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/zh_core_web_trf/zh_core_web_trf-3.8.0/transformer/model"
             .to_string()
     })
 }
 
 fn de_blob_path() -> String {
     std::env::var("SPACY_TRF_WP_BLOB_DE").unwrap_or_else(|_| {
-        "/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages/de_dep_news_trf/de_dep_news_trf-3.8.0/transformer/model"
+        "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/de_dep_news_trf/de_dep_news_trf-3.8.0/transformer/model"
             .to_string()
     })
 }

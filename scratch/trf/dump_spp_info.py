@@ -1,6 +1,6 @@
 """Dissect fr_dep_news_trf blob + uk state-dict shapes.
 
-Run: .venv-trf/bin/python -I scratch/trf/dump_spp_info.py
+Run: .venv/bin/python -I scratch/trf/dump_spp_info.py
 """
 import io
 import json

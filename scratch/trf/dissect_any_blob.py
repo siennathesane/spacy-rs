@@ -2,8 +2,8 @@
 piece-encoder family + adapter chain, strided-spans attrs, root nO,
 config architecture + model geometry, state-dict inventory summary.
 
-  OMP_NUM_THREADS=1 .venv-trf/bin/python -I scratch/trf/dissect_any_blob.py \
-      .venv-trf/lib/python3.12/site-packages/<model>/<model>-<ver>
+  OMP_NUM_THREADS=1 .venv/bin/python -I scratch/trf/dissect_any_blob.py \
+      .venv/lib/python3.12/site-packages/<model>/<model>-<ver>
 """
 import os
 import sys

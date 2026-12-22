@@ -1,6 +1,6 @@
 """Dump Python ground-truth fixtures for the SentencePiece BPE port (da/sl).
 
-Run with: .venv-trf/bin/python -I scratch/trf/dump_bpe_fixtures.py
+Run with: .venv/bin/python -I scratch/trf/dump_bpe_fixtures.py
 (ground truth: the trf venv + installed da_core_news_trf / sl_core_news_trf
 3.8.0 wheels; OMP_NUM_THREADS=1 for determinism)
 
@@ -44,7 +44,7 @@ from curated_tokenizers import SentencePieceProcessor
 from curated_transformers.models.roberta import RobertaEncoder, RobertaConfig
 
 FIX = Path("/Users/sienna/Development/spacy-rs/crates/spacy-trf/tests/fixtures")
-SP = Path("/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages")
+SP = Path("/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages")
 torch.set_grad_enabled(False)
 
 WHEELS = {

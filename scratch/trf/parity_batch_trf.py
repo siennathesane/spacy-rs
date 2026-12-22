@@ -1,10 +1,10 @@
 """trf-track batch parity runner — identical to
 scratch/pipeline/parity_batch.py except the Python ground truth runs in the
-track-private .venv-trf (spacy 3.8.21 + spacy-curated-transformers 0.3.1 +
+track-private .venv (spacy 3.8.21 + spacy-curated-transformers 0.3.1 +
 torch), so wheel installs never disturb the shared .venv used by other
 tracks. Exits non-zero on mismatch.
 
-  OMP_NUM_THREADS=1 .venv-trf/bin/python -I scratch/trf/parity_batch_trf.py <model-dir>
+  OMP_NUM_THREADS=1 .venv/bin/python -I scratch/trf/parity_batch_trf.py <model-dir>
 
 Rust binary: target/release/spacy-rs when present, else target/debug/spacy-rs
 (SPACY_RS_BIN overrides). Rebuild `cargo build -p spacy --release` before
@@ -25,7 +25,7 @@ RS_BIN = Path(
     or (ROOT / "target" / "release" / "spacy-rs" if (ROOT / "target" / "release" / "spacy-rs").exists()
         else ROOT / "target" / "debug" / "spacy-rs")
 )
-PY = ROOT / ".venv-trf" / "bin" / "python"
+PY = ROOT / ".venv" / "bin" / "python"
 PARITY = Path(__file__).resolve().parents[1] / "pipeline" / "parity.py"
 
 TEXTS = [

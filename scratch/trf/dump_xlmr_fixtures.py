@@ -1,6 +1,6 @@
 """Dump Python ground-truth fixtures for the SentencePiece (XLM-R) port.
 
-Run with: .venv-trf/bin/python -I scratch/trf/dump_xlmr_fixtures.py
+Run with: .venv/bin/python -I scratch/trf/dump_xlmr_fixtures.py
 (ground truth: the trf venv + unpacked uk_core_news_trf / fr_dep_news_trf
 3.8.0 wheels under /tmp/xlmr_wheel)
 

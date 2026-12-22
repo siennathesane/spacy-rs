@@ -12,7 +12,7 @@ Writes (committed, each file < 2MB) into crates/spacy-trf/tests/fixtures/:
 """
 import sys
 
-SITE = "/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages"
+SITE = "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages"
 sys.path.insert(0, SITE)
 
 import io
@@ -39,7 +39,7 @@ assert spacy.__version__ == "3.8.21", spacy.__version__
 import curated_transformers
 from curated_transformers.models.roberta import RobertaConfig, RobertaEncoder
 
-VENV = Path("/Users/sienna/Development/spacy-rs/.venv-trf")
+VENV = Path("/Users/sienna/Development/spacy-rs/.venv")
 MODEL = VENV / "lib/python3.12/site-packages/en_core_web_trf/en_core_web_trf-3.8.0"
 FIX = Path("/Users/sienna/Development/spacy-rs/crates/spacy-trf/tests/fixtures")
 FIX.mkdir(parents=True, exist_ok=True)

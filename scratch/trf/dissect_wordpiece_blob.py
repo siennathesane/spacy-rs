@@ -1,12 +1,12 @@
 """M-WP: dissect the wordpiece (BERT) trf wheel blobs.
 
-Run with: .venv-trf/bin/python -I scratch/trf/dissect_wordpiece_blob.py
-(ground truth lives in the track-private venv .venv-trf; recreate with:
-  uv venv .venv-trf --python .venv/bin/python
-  uv pip install --python .venv-trf/bin/python torch==2.9.1 "spacy-curated-transformers==0.3.1" "curated-transformers==0.1.1" "curated-tokenizers==0.0.10" srsly thinc
-  uv pip install --python .venv-trf/bin/python ./vendor/spaCy
-  uv pip install --python .venv-trf/bin/python "https://github.com/explosion/spacy-models/releases/download/zh_core_web_trf-3.8.0/zh_core_web_trf-3.8.0-py3-none-any.whl"
-  uv pip install --python .venv-trf/bin/python "https://github.com/explosion/spacy-models/releases/download/de_dep_news_trf-3.8.0/de_dep_news_trf-3.8.0-py3-none-any.whl"
+Run with: .venv/bin/python -I scratch/trf/dissect_wordpiece_blob.py
+(ground truth lives in the track-private venv .venv; recreate with:
+  uv venv .venv --python .venv/bin/python
+  uv pip install --python .venv/bin/python torch==2.9.1 "spacy-curated-transformers==0.3.1" "curated-transformers==0.1.1" "curated-tokenizers==0.0.10" srsly thinc
+  uv pip install --python .venv/bin/python ./vendor/spaCy
+  uv pip install --python .venv/bin/python "https://github.com/explosion/spacy-models/releases/download/zh_core_web_trf-3.8.0/zh_core_web_trf-3.8.0-py3-none-any.whl"
+  uv pip install --python .venv/bin/python "https://github.com/explosion/spacy-models/releases/download/de_dep_news_trf-3.8.0/de_dep_news_trf-3.8.0-py3-none-any.whl"
 Prints, for zh_core_web_trf-3.8.0 and de_dep_news_trf-3.8.0:
   - node graph (names + refs)
   - wordpiece_encoder node attrs (payload types + sizes, vocab format)
@@ -31,7 +31,7 @@ import spacy
 
 assert spacy.__version__ == "3.8.21", f"version pin: {spacy.__version__}"
 
-VENV = "/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages"
+VENV = "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages"
 MODELS = [
     ("zh", f"{VENV}/zh_core_web_trf/zh_core_web_trf-3.8.0"),
     ("de", f"{VENV}/de_dep_news_trf/de_dep_news_trf-3.8.0"),

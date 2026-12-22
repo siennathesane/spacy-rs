@@ -15,12 +15,12 @@ fn fixtures() -> std::path::PathBuf {
 
 fn blob_path() -> String {
     std::env::var("SPACY_TRF_BLOB").unwrap_or_else(|_| {
-        "/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages/en_core_web_trf/en_core_web_trf-3.8.0/transformer/model".to_string()
+        "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/en_core_web_trf/en_core_web_trf-3.8.0/transformer/model".to_string()
     })
 }
 
 fn load_pipe() -> TransformerPipe {
-    let bytes = std::fs::read(blob_path()).expect("venv-trf blob present");
+    let bytes = std::fs::read(blob_path()).expect("venv blob present");
     let blob = parse_trf_blob(&bytes).expect("blob parses");
     TransformerPipe::from_blob(blob, RobertaConfig::roberta_base()).expect("pipe builds")
 }

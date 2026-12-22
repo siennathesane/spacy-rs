@@ -9,7 +9,7 @@ assert md.version("spacy") == "3.8.21"
 import srsly
 from pathlib import Path
 
-SP = Path("/Users/sienna/Development/spacy-rs/.venv-trf/lib/python3.12/site-packages")
+SP = Path("/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages")
 
 for wheel in ["da_core_news_trf", "sl_core_news_trf"]:
     pkg = SP / wheel / (wheel + "-3.8.0")
