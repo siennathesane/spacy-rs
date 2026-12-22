@@ -1,0 +1,779 @@
+{"text": "", "words": [], "spaces": [], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "  ", "words": ["  "], "spaces": [false], "norm_overrides": {}}
+{"text": "\n", "words": ["\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\t", "words": ["\t"], "spaces": [false], "norm_overrides": {}}
+{"text": " \n\t ", "words": [" \n\t "], "spaces": [false], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {"0": "  "}}
+{"text": "　", "words": ["　"], "spaces": [false], "norm_overrides": {}}
+{"text": "a  b", "words": ["a", " ", "b"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "a\t\tb", "words": ["a", "\t\t", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a b", "words": ["a", " ", "b"], "spaces": [false, false, false], "norm_overrides": {"1": "  "}}
+{"text": "  tight space", "words": ["  ", "tight", " ", "space"], "spaces": [false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "a\nb c\n\nd", "words": ["a", "\n", "b", "c", "\n\n", "d"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "line1\r\nline2", "words": ["line1", "\r\n", "line2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "trailing space ", "words": ["trailing", "space"], "spaces": [true, true], "norm_overrides": {}}
+{"text": " leading space", "words": [" ", "leading", "space"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "both  ends  ", "words": ["both", " ", "ends", " "], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": " \t\n mixed ws ", "words": [" \t\n ", "mixed", "ws"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "a\u001cb", "words": ["a", "\u001c", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\u001c\u001d\u001e\u001f", "words": ["\u001c\u001d\u001e\u001f"], "spaces": [false], "norm_overrides": {}}
+{"text": "ab", "words": ["a", "", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a​b", "words": ["a​b"], "spaces": [false], "norm_overrides": {}}
+{"text": "3.14", "words": ["3.14"], "spaces": [false], "norm_overrides": {}}
+{"text": "3,000", "words": ["3,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "1.2.3.4", "words": ["1.2.3.4"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30", "words": ["10:30"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30:45", "words": ["10:30:45"], "spaces": [false], "norm_overrides": {}}
+{"text": "1/2", "words": ["1/2"], "spaces": [false], "norm_overrides": {}}
+{"text": "3/4 cup", "words": ["3/4", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "½ cup", "words": ["½", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "±5", "words": ["±5"], "spaces": [false], "norm_overrides": {}}
+{"text": "~10", "words": ["~10"], "spaces": [false], "norm_overrides": {}}
+{"text": "+42", "words": ["+42"], "spaces": [false], "norm_overrides": {}}
+{"text": "-17", "words": ["-17"], "spaces": [false], "norm_overrides": {}}
+{"text": "3+4=7", "words": ["3", "+", "4=7"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "1990s", "words": ["1990s"], "spaces": [false], "norm_overrides": {}}
+{"text": "0x1F", "words": ["0x1F"], "spaces": [false], "norm_overrides": {}}
+{"text": "5km", "words": ["5", "km"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "100%", "words": ["100", "%"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "$100", "words": ["$", "100"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "€50", "words": ["€", "50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "£3.50", "words": ["£", "3.50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¥2000", "words": ["¥", "2000"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₹500", "words": ["₹", "500"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₽400", "words": ["₽", "400"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5$6", "words": ["5$6"], "spaces": [false], "norm_overrides": {}}
+{"text": "$3.50,$4.20", "words": ["$", "3.50,$4.20"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "+1 (555) 123-4567", "words": ["+1", "(", "555", ")", "123", "-", "4567"], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "555-123-4567", "words": ["555", "-", "123", "-", "4567"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "(212) 555-0123", "words": ["(", "212", ")", "555", "-", "0123"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "https://www.example.com", "words": ["https://www.example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "http://example.com/path?q=1&r=2", "words": ["http://example.com/path?q=1&r=2"], "spaces": [false], "norm_overrides": {}}
+{"text": "https://example.com:8080/a/b?c=d#frag", "words": ["https://example.com:8080/a/b?c=d#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com", "words": ["example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.co", "words": ["example.co"], "spaces": [false], "norm_overrides": {}}
+{"text": "Example.COM", "words": ["Example", ".", "COM"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo-bar.example.co.uk", "words": ["foo-bar.example.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "www.example.com.", "words": ["www.example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Visit https://example.com today", "words": ["Visit", "https://example.com", "today"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "http://user:pass@example.com:8080/x", "words": ["http://user:pass@example.com:8080/x"], "spaces": [false], "norm_overrides": {}}
+{"text": "ftp://files.example.org", "words": ["ftp://files.example.org"], "spaces": [false], "norm_overrides": {}}
+{"text": "mailto:someone@example.com", "words": ["mailto:someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "someone@example.com", "words": ["someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo@bar.co.uk", "words": ["foo@bar.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com/path#frag", "words": ["example.com/path#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com.", "words": ["example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "example.com,", "words": ["example.com", ","], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a.io", "words": ["a.io"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.c", "words": ["example.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "see http://x.com.", "words": ["see", "http://x.com", "."], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "localhost:5000", "words": ["localhost:5000"], "spaces": [false], "norm_overrides": {}}
+{"text": "127.0.0.1:8080", "words": ["127.0.0.1:8080"], "spaces": [false], "norm_overrides": {}}
+{"text": "email me at foo.bar@example.com please", "words": ["email", "me", "at", "foo.bar@example.com", "please"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "FOO@BAR.COM", "words": ["FOO@BAR.COM"], "spaces": [false], "norm_overrides": {}}
+{"text": "a@b.c", "words": ["a@b.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "/usr/local/bin/python3", "words": ["/usr", "/", "local", "/", "bin", "/", "python3"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "C:\\Program Files\\App", "words": ["C:\\Program", "Files\\App"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "~/Documents/file.txt", "words": ["~/Documents", "/", "file.txt"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "path/to/file.py:42", "words": ["path", "/", "to", "/", "file.py:42"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "@user", "words": ["@user"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user_name", "words": ["@user_name"], "spaces": [false], "norm_overrides": {}}
+{"text": "hi @you!", "words": ["hi", "@you", "!"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "#blessed", "words": ["#", "blessed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "#NYC2024", "words": ["#", "NYC2024"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "@user.#mix", "words": ["@user.#mix"], "spaces": [false], "norm_overrides": {}}
+{"text": "real-time", "words": ["real", "-", "time"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "e-mail", "words": ["e-mail"], "spaces": [false], "norm_overrides": {}}
+{"text": "mother-in-law", "words": ["mother", "-", "in", "-", "law"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "a--b", "words": ["a", "--", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a---b", "words": ["a", "---", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a-b-c-d", "words": ["a", "-", "b", "-", "c", "-", "d"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-start", "words": ["-start"], "spaces": [false], "norm_overrides": {}}
+{"text": "end-", "words": ["end-"], "spaces": [false], "norm_overrides": {}}
+{"text": "--", "words": ["--"], "spaces": [false], "norm_overrides": {}}
+{"text": "a - b", "words": ["a", "-", "b"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello—world", "words": ["hello", "—", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello — world", "words": ["hello", "—", "world"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello–world", "words": ["hello", "–", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "x—", "words": ["x", "—"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "—x", "words": ["—", "x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "———", "words": ["—", "—", "—"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "wait…", "words": ["wait", "…"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "so……", "words": ["so", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "………", "words": ["…", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a…b", "words": ["a", "…", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "…a", "words": ["…", "a"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".....", "words": ["....."], "spaces": [false], "norm_overrides": {}}
+{"text": "..", "words": [".."], "spaces": [false], "norm_overrides": {}}
+{"text": "a..b", "words": ["a", "..", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a...b", "words": ["a", "...", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "end.", "words": ["end", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".start", "words": [".start"], "spaces": [false], "norm_overrides": {}}
+{"text": "He said \"hi\" there", "words": ["He", "said", "\"", "hi", "\"", "there"], "spaces": [true, true, false, false, true, false], "norm_overrides": {}}
+{"text": "It's 'so' \"quoted\"", "words": ["It", "'s", "'", "so", "'", "\"", "quoted", "\""], "spaces": [false, true, false, false, true, false, false, false], "norm_overrides": {"2": "a", "4": "a"}}
+{"text": "''", "words": ["''"], "spaces": [false], "norm_overrides": {}}
+{"text": "\"'\"", "words": ["\"", "'", "\""], "spaces": [false, false, false], "norm_overrides": {"1": "a"}}
+{"text": "''x''", "words": ["''", "x", "''"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\"a\"b\"c\"", "words": ["\"", "a\"b\"c", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "“curly”", "words": ["“", "curly", "”"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "„low“", "words": ["„", "low", "“"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«guillemet»", "words": ["«", "guillemet", "»"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "《corner》", "words": ["《", "corner", "》"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "「kagi」", "words": ["「", "kagi", "」"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(parenthetical)", "words": ["(", "parenthetical", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "[bracket]", "words": ["[", "bracket", "]"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "{brace}", "words": ["{", "brace", "}"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<angle>", "words": ["<", "angle", ">"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "f(x)", "words": ["f(x", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "array[0]", "words": ["array[0", "]"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "([]){}", "words": ["(", "[", "]", ")", "{", "}"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")(", "words": [")", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "}{", "words": ["}", "{"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "(unclosed", "words": ["(", "unclosed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "unclosed)", "words": ["unclosed", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "!!!", "words": ["!", "!", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "?!", "words": ["?", "!"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…?!", "words": ["…", "?", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«»", "words": ["«", "»"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~~~", "words": ["~~~"], "spaces": [false], "norm_overrides": {}}
+{"text": "-", "words": ["-"], "spaces": [false], "norm_overrides": {}}
+{"text": "___", "words": ["_", "_", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "###", "words": ["#", "#", "#"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(((", "words": ["(", "(", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",.;:", "words": [",", ".", ";", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "!?…", "words": ["!", "?", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "؟؟", "words": ["؟", "؟"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¡¿", "words": ["¡", "¿"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wait, what?!", "words": ["wait", ",", "what", "?", "!"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Stop!!! Now?", "words": ["Stop", "!", "!", "!", "Now", "?"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "(like this).", "words": ["(", "like", "this", ")", "."], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "a, b, c", "words": ["a", ",", "b", ",", "c"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one; two; three", "words": ["one", ";", "two", ";", "three"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one: two", "words": ["one", ":", "two"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "Hello?World", "words": ["Hello?World"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar", "words": ["foo", ",", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo;bar", "words": ["foo;bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo:bar", "words": ["foo", ":", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo!bar", "words": ["foo!bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo.bar", "words": ["foo.bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar,baz", "words": ["foo", ",", "bar", ",", "baz"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "A,B", "words": ["A", ",", "B"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":)", "words": [":)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-)", "words": [":-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":( :)", "words": [":(", ":)"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "xD", "words": ["xD"], "spaces": [false], "norm_overrides": {}}
+{"text": "XD", "words": ["XD"], "spaces": [false], "norm_overrides": {}}
+{"text": "<3", "words": ["<3"], "spaces": [false], "norm_overrides": {}}
+{"text": "^_^", "words": ["^_^"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.O", "words": ["o.O"], "spaces": [false], "norm_overrides": {}}
+{"text": "O.o", "words": ["O.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.0", "words": ["0.0"], "spaces": [false], "norm_overrides": {}}
+{"text": ";)", "words": [";)"], "spaces": [false], "norm_overrides": {}}
+{"text": "=D", "words": ["=D"], "spaces": [false], "norm_overrides": {}}
+{"text": "¯\\_(ツ)_/¯", "words": ["¯\\_(ツ)_/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.v", "words": ["v.v"], "spaces": [false], "norm_overrides": {}}
+{"text": "👋", "words": ["👋"], "spaces": [false], "norm_overrides": {}}
+{"text": "😀😀", "words": ["😀", "😀"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "❤️", "words": ["❤", "️"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "👨‍👩‍👧", "words": ["👨", "‍", "👩", "‍", "👧"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "你好世界", "words": ["你好世界"], "spaces": [false], "norm_overrides": {}}
+{"text": "中文和English混合", "words": ["中文和English混合"], "spaces": [false], "norm_overrides": {}}
+{"text": "這是測試。", "words": ["這是測試", "。"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "カタカナひらがな", "words": ["カタカナひらがな"], "spaces": [false], "norm_overrides": {}}
+{"text": "mixed中文text", "words": ["mixed中文text"], "spaces": [false], "norm_overrides": {}}
+{"text": "مرحبا بالعالم", "words": ["مرحبا", "بالعالم"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "العربية ٣ ٤", "words": ["العربية", "٣", "٤"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "עברית", "words": ["עברית"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ελληνικά", "words": ["Ελληνικά"], "spaces": [false], "norm_overrides": {}}
+{"text": "Русский текст", "words": ["Русский", "текст"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "_forum_user", "words": ["_", "forum_user"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "_spam_", "words": ["_", "spam", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "words": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "spaces": [false], "norm_overrides": {}}
+{"text": "xxxxxxxxxx…yyyyyyyyyy", "words": ["xxxxxxxxxx", "…", "yyyyyyyyyy"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂🙂🙂", "words": ["🙂", "🙂", "🙂"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello🙂world", "words": ["hello", "🙂", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂", "words": ["🙂"], "spaces": [false], "norm_overrides": {}}
+{"text": "'Ar", "words": ["'Ar"], "spaces": [false], "norm_overrides": {}}
+{"text": "'Gad", "words": ["'Gad"], "spaces": [false], "norm_overrides": {}}
+{"text": "'Ill'", "words": ["'Ill'"], "spaces": [false], "norm_overrides": {}}
+{"text": "'N diugh", "words": ["'N", "diugh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "'Nad", "words": ["'Nad"], "spaces": [false], "norm_overrides": {}}
+{"text": "'Nur", "words": ["'Nur"], "spaces": [false], "norm_overrides": {}}
+{"text": "'Sna", "words": ["'Sna"], "spaces": [false], "norm_overrides": {}}
+{"text": "'eil", "words": ["'eil"], "spaces": [false], "norm_overrides": {}}
+{"text": "'gar", "words": ["'gar"], "spaces": [false], "norm_overrides": {}}
+{"text": "'iodh", "words": ["'iodh"], "spaces": [false], "norm_overrides": {}}
+{"text": "'n seo", "words": ["'n", "seo"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "'nar", "words": ["'nar"], "spaces": [false], "norm_overrides": {}}
+{"text": "'sa'", "words": ["'sa'"], "spaces": [false], "norm_overrides": {}}
+{"text": "(*_*)", "words": ["(*_*)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(=", "words": ["(="], "spaces": [false], "norm_overrides": {}}
+{"text": ")-:", "words": [")-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "8D", "words": ["8D"], "spaces": [false], "norm_overrides": {}}
+{"text": ":(((", "words": [":((("], "spaces": [false], "norm_overrides": {}}
+{"text": ":-((", "words": [":-(("], "spaces": [false], "norm_overrides": {}}
+{"text": ":-0", "words": [":-0"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-o", "words": [":-o"], "spaces": [false], "norm_overrides": {}}
+{"text": ":1", "words": [":1"], "spaces": [false], "norm_overrides": {}}
+{"text": ":]", "words": [":]"], "spaces": [false], "norm_overrides": {}}
+{"text": ":’(", "words": [":’("], "spaces": [false], "norm_overrides": {}}
+{"text": ";D", "words": [";D"], "spaces": [false], "norm_overrides": {}}
+{"text": "<space>", "words": ["<space>"], "spaces": [false], "norm_overrides": {}}
+{"text": "=]", "words": ["=]"], "spaces": [false], "norm_overrides": {}}
+{"text": "@_@", "words": ["@_@"], "spaces": [false], "norm_overrides": {}}
+{"text": "A bhòn-raoir", "words": ["A bhòn-raoir"], "spaces": [false], "norm_overrides": {}}
+{"text": "A chionn", "words": ["A chionn"], "spaces": [false], "norm_overrides": {}}
+{"text": "A deas", "words": ["A deas"], "spaces": [false], "norm_overrides": {}}
+{"text": "A nall", "words": ["A nall"], "spaces": [false], "norm_overrides": {}}
+{"text": "A nuas", "words": ["A nuas"], "spaces": [false], "norm_overrides": {}}
+{"text": "A seothach", "words": ["A seothach"], "spaces": [false], "norm_overrides": {}}
+{"text": "A stigh", "words": ["A stigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "A's", "words": ["A's"], "spaces": [false], "norm_overrides": {}}
+{"text": "A-mhàin", "words": ["A-mhàin"], "spaces": [false], "norm_overrides": {}}
+{"text": "A-nisd", "words": ["A-nisd"], "spaces": [false], "norm_overrides": {}}
+{"text": "A-raoir", "words": ["A-raoir"], "spaces": [false], "norm_overrides": {}}
+{"text": "A-sineach", "words": ["A-sineach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ac’", "words": ["Ac’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Aghaidh-bhualaich", "words": ["Aghaidh-bhualaich"], "spaces": [false], "norm_overrides": {}}
+{"text": "Air choireigin-ach", "words": ["Air choireigin-ach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Am a màireach muigh", "words": ["Am a màireach muigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "An aodann bàn", "words": ["An aodann bàn"], "spaces": [false], "norm_overrides": {}}
+{"text": "An ath-bhliadhna", "words": ["An", "ath-bhliadhna"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "An ceartuair", "words": ["An ceartuair"], "spaces": [false], "norm_overrides": {}}
+{"text": "An dè", "words": ["An dè"], "spaces": [false], "norm_overrides": {}}
+{"text": "An làrna-mhàireach", "words": ["An", "làrna-mhàireach"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "An siod", "words": ["An siod"], "spaces": [false], "norm_overrides": {}}
+{"text": "An àird", "words": ["An àird"], "spaces": [false], "norm_overrides": {}}
+{"text": "An-dràsta", "words": ["An-dràsta"], "spaces": [false], "norm_overrides": {}}
+{"text": "An-àbhaisteach", "words": ["An-àbhaisteach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ana-sin", "words": ["Ana-sin"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ann a shiodach", "words": ["Ann a shiodach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ann a-sin", "words": ["Ann", "a-sin"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Ann an shiud", "words": ["Ann an shiud"], "spaces": [false], "norm_overrides": {}}
+{"text": "Annams'", "words": ["Annams'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Aois-léinn", "words": ["Aois-léinn"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ath-bhaile", "words": ["Ath-bhaile"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ath-sgrùdadh", "words": ["Ath-sgrùdadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "A’m", "words": ["A’m"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ball-sampaill", "words": ["Ball-sampaill"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ban-righ ’nn", "words": ["Ban-righ ’nn"], "spaces": [false], "norm_overrides": {}}
+{"text": "Beairt-fhuaigheil", "words": ["Beairt-fhuaigheil"], "spaces": [false], "norm_overrides": {}}
+{"text": "Beò-shlàint'", "words": ["Beò-shlàint'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bhall'", "words": ["Bhall'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bhan-sheinneadair", "words": ["Bhan-sheinneadair"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bheairtean-fuaigheil", "words": ["Bheairtean-fuaigheil"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bhithinn-sa", "words": ["Bhithinn-sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bhon an", "words": ["Bhon an"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bhun-sheòrsa", "words": ["Bhun-sheòrsa"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bioraicht'", "words": ["Bioraicht'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bliadhn’", "words": ["Bliadhn’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Brist’", "words": ["Brist’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bun-chomharraidhean", "words": ["Bun-chomharraidhean"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bàta-bathair", "words": ["Bàta-bathair"], "spaces": [false], "norm_overrides": {}}
+{"text": "Camp'", "words": ["Camp'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ceann-suidhe", "words": ["Ceann-suidhe"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cheala-deug", "words": ["Cheala-deug"], "spaces": [false], "norm_overrides": {}}
+{"text": "Chearcall-mheadhain", "words": ["Chearcall-mheadhain"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cho-dhùnadh", "words": ["Cho-dhùnadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Chomhairl'", "words": ["Chomhairl'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Chual'", "words": ["Chual'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cinn-iùil", "words": ["Cinn-iùil"], "spaces": [false], "norm_overrides": {}}
+{"text": "Clàran-ama", "words": ["Clàran-ama"], "spaces": [false], "norm_overrides": {}}
+{"text": "Co-cheangail", "words": ["Co-cheangail"], "spaces": [false], "norm_overrides": {}}
+{"text": "Co-dhiù", "words": ["Co-dhiù"], "spaces": [false], "norm_overrides": {}}
+{"text": "Co-ionad", "words": ["Co-ionad"], "spaces": [false], "norm_overrides": {}}
+{"text": "Coille chaoil", "words": ["Coille chaoil"], "spaces": [false], "norm_overrides": {}}
+{"text": "Comhairl’", "words": ["Comhairl’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Craobh-sgaoileadh", "words": ["Craobh-sgaoileadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cuid-eigin", "words": ["Cuid-eigin"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cur-seachadan", "words": ["Cur-seachadan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cò-dhunadh", "words": ["Cò-dhunadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "C’à", "words": ["C’à"], "spaces": [false], "norm_overrides": {}}
+{"text": "Da-rìribh", "words": ["Da-rìribh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Deimhinn’", "words": ["Deimhinn’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Dhaib'", "words": ["Dhaib'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Dheidhinn-sa", "words": ["Dheidhinn-sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "Dhuine-dubh", "words": ["Dhuine-dubh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Di-sathairne", "words": ["Di-sathairne"], "spaces": [false], "norm_overrides": {}}
+{"text": "Do-sheachant'", "words": ["Do-sheachant'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Duin'", "words": ["Duin'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Dì-moladh", "words": ["Dì-moladh"], "spaces": [false], "norm_overrides": {}}
+{"text": "D’", "words": ["D’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Eadar-dhealaichte", "words": ["Eadar-dhealaichte"], "spaces": [false], "norm_overrides": {}}
+{"text": "Eòrp-innseanach", "words": ["Eòrp-innseanach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fad'", "words": ["Fad'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fear-ceasnachaidh", "words": ["Fear-ceasnachaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fear-sgrùdaidh", "words": ["Fear-sgrùdaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fhad'", "words": ["Fhad'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fhear-gleidhidh", "words": ["Fhear-gleidhidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fhiosd’", "words": ["Fhiosd’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fon an", "words": ["Fon an"], "spaces": [false], "norm_overrides": {}}
+{"text": "F’a", "words": ["F’a"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ge brith", "words": ["Ge brith"], "spaces": [false], "norm_overrides": {}}
+{"text": "Geàrr-chunntais", "words": ["Geàrr-chunntais"], "spaces": [false], "norm_overrides": {}}
+{"text": "Gill’", "words": ["Gill’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Gu bè gu dè", "words": ["Gu bè gu dè"], "spaces": [false], "norm_overrides": {}}
+{"text": "G’", "words": ["G’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Inneal-spreadhaidh", "words": ["Inneal-spreadhaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Join-adh", "words": ["Join-adh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Leat-sa", "words": ["Leat-sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "Leth-pocannan", "words": ["Leth-pocannan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Lobht'", "words": ["Lobht'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Luchd-amhairc", "words": ["Luchd-amhairc"], "spaces": [false], "norm_overrides": {}}
+{"text": "Luchd-gnìomhachais", "words": ["Luchd-gnìomhachais"], "spaces": [false], "norm_overrides": {}}
+{"text": "Luchd-reic", "words": ["Luchd-reic"], "spaces": [false], "norm_overrides": {}}
+{"text": "Làmh-chuideachaidh", "words": ["Làmh-chuideachaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Làrna-mhàireach", "words": ["Làrna-mhàireach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ma dheireadh thall", "words": ["Ma dheireadh thall"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mac-an-duine", "words": ["Mac-an-duine"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mar bu trice", "words": ["Mar bu trice"], "spaces": [false], "norm_overrides": {}}
+{"text": "Meadhan-oidhche", "words": ["Meadhan-oidhche"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mheantraiginn-sa", "words": ["Mheantraiginn-sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mhuth’", "words": ["Mhuth’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mhòr-chuid", "words": ["Mhòr-chuid"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mi-chneasda", "words": ["Mi-chneasda"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mis'", "words": ["Mis'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mu n", "words": ["Mu n"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mun a’", "words": ["Mun", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Mì-fhortanach", "words": ["Mì-fhortanach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mòr'", "words": ["Mòr'"], "spaces": [false], "norm_overrides": {}}
+{"text": "M’s", "words": ["M’s"], "spaces": [false], "norm_overrides": {}}
+{"text": "Neach-casaid", "words": ["Neach-casaid"], "spaces": [false], "norm_overrides": {}}
+{"text": "Nua-bhàrdachd", "words": ["Nua-bhàrdachd"], "spaces": [false], "norm_overrides": {}}
+{"text": "O_o", "words": ["O_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "Oirr’", "words": ["Oirr’"], "spaces": [false], "norm_overrides": {}}
+{"text": "O’n", "words": ["O’n"], "spaces": [false], "norm_overrides": {}}
+{"text": "Phàipeir-naidheachd", "words": ["Phàipeir-naidheachd"], "spaces": [false], "norm_overrides": {}}
+{"text": "Prionns’", "words": ["Prionns’"], "spaces": [false], "norm_overrides": {}}
+{"text": "R'", "words": ["R'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Riuth’", "words": ["Riuth’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Roinn eorpa", "words": ["Roinn eorpa"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ruith thairis", "words": ["Ruith thairis"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sadadh a-steach", "words": ["Sadadh", "a-steach"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Sead-fhighe", "words": ["Sead-fhighe"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sgeulachdan-gaisge", "words": ["Sgeulachdan-gaisge"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sheann-fhasanta", "words": ["Sheann-fhasanta"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sin'", "words": ["Sin'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Stall'", "words": ["Stall'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sònraicht’", "words": ["Sònraicht’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Taigh-céilidh", "words": ["Taigh-céilidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Taighean-aoigheachd", "words": ["Taighean-aoigheachd"], "spaces": [false], "norm_overrides": {}}
+{"text": "Teaghlach-chànanan", "words": ["Teaghlach-chànanan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Thoilicht'", "words": ["Thoilicht'"], "spaces": [false], "norm_overrides": {}}
+{"text": "Thuigs’", "words": ["Thuigs’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tigh-còmhnaidh", "words": ["Tigh-còmhnaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Travel-adh", "words": ["Travel-adh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Troimhe-chéile", "words": ["Troimhe-chéile"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tuilleadh sa chòir", "words": ["Tuilleadh sa chòir"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ugam-sa", "words": ["Ugam-sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "V.V", "words": ["V.V"], "spaces": [false], "norm_overrides": {}}
+{"text": "[:", "words": ["[:"], "spaces": [false], "norm_overrides": {}}
+{"text": "^__^", "words": ["^__^"], "spaces": [false], "norm_overrides": {}}
+{"text": "a bhòn uiridh", "words": ["a bhòn uiridh"], "spaces": [false], "norm_overrides": {}}
+{"text": "a chaoidh", "words": ["a chaoidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "a chèile", "words": ["a chèile"], "spaces": [false], "norm_overrides": {}}
+{"text": "a muigh", "words": ["a muigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "a niste", "words": ["a niste"], "spaces": [false], "norm_overrides": {}}
+{"text": "a seo", "words": ["a seo"], "spaces": [false], "norm_overrides": {}}
+{"text": "a steach", "words": ["a steach"], "spaces": [false], "norm_overrides": {}}
+{"text": "a'd", "words": ["a'd"], "spaces": [false], "norm_overrides": {}}
+{"text": "a-deas", "words": ["a-deas"], "spaces": [false], "norm_overrides": {}}
+{"text": "a-ni", "words": ["a-ni"], "spaces": [false], "norm_overrides": {}}
+{"text": "a-nuas", "words": ["a-nuas"], "spaces": [false], "norm_overrides": {}}
+{"text": "a-seo", "words": ["a-seo"], "spaces": [false], "norm_overrides": {}}
+{"text": "ac'", "words": ["ac'"], "spaces": [false], "norm_overrides": {}}
+{"text": "agams'", "words": ["agams'"], "spaces": [false], "norm_overrides": {}}
+{"text": "ainmeannan-àite", "words": ["ainmeannan-àite"], "spaces": [false], "norm_overrides": {}}
+{"text": "air neo", "words": ["air neo"], "spaces": [false], "norm_overrides": {}}
+{"text": "am-màireach", "words": ["am-màireach"], "spaces": [false], "norm_overrides": {}}
+{"text": "an ath oidhch’", "words": ["an ath oidhch’"], "spaces": [false], "norm_overrides": {}}
+{"text": "an ath-sheachdain", "words": ["an ath-sheachdain"], "spaces": [false], "norm_overrides": {}}
+{"text": "an dràsda", "words": ["an dràsda"], "spaces": [false], "norm_overrides": {}}
+{"text": "an iar", "words": ["an iar"], "spaces": [false], "norm_overrides": {}}
+{"text": "an sin", "words": ["an sin"], "spaces": [false], "norm_overrides": {}}
+{"text": "an uair sin", "words": ["an uair sin"], "spaces": [false], "norm_overrides": {}}
+{"text": "an-dràsd", "words": ["an-dràsd"], "spaces": [false], "norm_overrides": {}}
+{"text": "an-nochd", "words": ["an-nochd"], "spaces": [false], "norm_overrides": {}}
+{"text": "ana nàdarra", "words": ["ana nàdarra"], "spaces": [false], "norm_overrides": {}}
+{"text": "ann a sheothach", "words": ["ann a sheothach"], "spaces": [false], "norm_overrides": {}}
+{"text": "ann a-seo", "words": ["ann", "a-seo"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "ann an seo", "words": ["ann an seo"], "spaces": [false], "norm_overrides": {}}
+{"text": "ann seo", "words": ["ann seo"], "spaces": [false], "norm_overrides": {}}
+{"text": "anns a’ bhad", "words": ["anns", "a’", "bhad"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "ard-luchd-poilitics", "words": ["ard-luchd-poilitics"], "spaces": [false], "norm_overrides": {}}
+{"text": "ath-nuadhais", "words": ["ath-nuadhais"], "spaces": [false], "norm_overrides": {}}
+{"text": "a’ diugh", "words": ["a’", "diugh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "ball'", "words": ["ball'"], "spaces": [false], "norm_overrides": {}}
+{"text": "ban-fhuamhaire", "words": ["ban-fhuamhaire"], "spaces": [false], "norm_overrides": {}}
+{"text": "bana-bhàird", "words": ["bana-bhàird"], "spaces": [false], "norm_overrides": {}}
+{"text": "bean-phòsta", "words": ["bean-phòsta"], "spaces": [false], "norm_overrides": {}}
+{"text": "bh'", "words": ["bh'"], "spaces": [false], "norm_overrides": {}}
+{"text": "bhan-chompanach", "words": ["bhan-chompanach"], "spaces": [false], "norm_overrides": {}}
+{"text": "bhath-room", "words": ["bhath-room"], "spaces": [false], "norm_overrides": {}}
+{"text": "bheul-aithris", "words": ["bheul-aithris"], "spaces": [false], "norm_overrides": {}}
+{"text": "bhogsa-chiùil", "words": ["bhogsa-chiùil"], "spaces": [false], "norm_overrides": {}}
+{"text": "bhrist '", "words": ["bhrist '"], "spaces": [false], "norm_overrides": {}}
+{"text": "bhàn-rìgh", "words": ["bhàn-rìgh"], "spaces": [false], "norm_overrides": {}}
+{"text": "bith-beò", "words": ["bith-beò"], "spaces": [false], "norm_overrides": {}}
+{"text": "bonnant'", "words": ["bonnant'"], "spaces": [false], "norm_overrides": {}}
+{"text": "buille-a-mach", "words": ["buille-a-mach"], "spaces": [false], "norm_overrides": {}}
+{"text": "bun-stèidh", "words": ["bun-stèidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "c.", "words": ["c."], "spaces": [false], "norm_overrides": {}}
+{"text": "cead-telebhisean", "words": ["cead-telebhisean"], "spaces": [false], "norm_overrides": {}}
+{"text": "champ’", "words": ["champ’"], "spaces": [false], "norm_overrides": {}}
+{"text": "cheann-feadhna", "words": ["cheann-feadhna"], "spaces": [false], "norm_overrides": {}}
+{"text": "chlò-bhuaileadh", "words": ["chlò-bhuaileadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "cho-labhairt", "words": ["cho-labhairt"], "spaces": [false], "norm_overrides": {}}
+{"text": "chrann-snàth", "words": ["chrann-snàth"], "spaces": [false], "norm_overrides": {}}
+{"text": "chàch-a-chéile", "words": ["chàch-a-chéile"], "spaces": [false], "norm_overrides": {}}
+{"text": "claon-fhaireachdainn", "words": ["claon-fhaireachdainn"], "spaces": [false], "norm_overrides": {}}
+{"text": "co-aimsireach", "words": ["co-aimsireach"], "spaces": [false], "norm_overrides": {}}
+{"text": "co-chreutairean", "words": ["co-chreutairean"], "spaces": [false], "norm_overrides": {}}
+{"text": "co-dhùnaidhean", "words": ["co-dhùnaidhean"], "spaces": [false], "norm_overrides": {}}
+{"text": "co-labhairtean", "words": ["co-labhairtean"], "spaces": [false], "norm_overrides": {}}
+{"text": "colaisd'", "words": ["colaisd'"], "spaces": [false], "norm_overrides": {}}
+{"text": "crann-aodaich", "words": ["crann-aodaich"], "spaces": [false], "norm_overrides": {}}
+{"text": "cruth-rannsachadh", "words": ["cruth-rannsachadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "cuin’", "words": ["cuin’"], "spaces": [false], "norm_overrides": {}}
+{"text": "càit'", "words": ["càit'"], "spaces": [false], "norm_overrides": {}}
+{"text": "có dhiubh", "words": ["có dhiubh"], "spaces": [false], "norm_overrides": {}}
+{"text": "d' rachadh", "words": ["d'", "rachadh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "daoin'", "words": ["daoin'"], "spaces": [false], "norm_overrides": {}}
+{"text": "deoch-làidir", "words": ["deoch-làidir"], "spaces": [false], "norm_overrides": {}}
+{"text": "dhaib’", "words": ["dhaib’"], "spaces": [false], "norm_overrides": {}}
+{"text": "dhol-sìos", "words": ["dhol-sìos"], "spaces": [false], "norm_overrides": {}}
+{"text": "dhu’sa", "words": ["dhu’sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "dian-amharc", "words": ["dian-amharc"], "spaces": [false], "norm_overrides": {}}
+{"text": "do-sheachant’", "words": ["do-sheachant’"], "spaces": [false], "norm_overrides": {}}
+{"text": "duin’", "words": ["duin’"], "spaces": [false], "norm_overrides": {}}
+{"text": "dòch'", "words": ["dòch'"], "spaces": [false], "norm_overrides": {}}
+{"text": "d’readh", "words": ["d’readh"], "spaces": [false], "norm_overrides": {}}
+{"text": "eadar-nàiseanta", "words": ["eadar-nàiseanta"], "spaces": [false], "norm_overrides": {}}
+{"text": "f'a", "words": ["f'a"], "spaces": [false], "norm_overrides": {}}
+{"text": "fad as", "words": ["fad as"], "spaces": [false], "norm_overrides": {}}
+{"text": "fear-a-ropa", "words": ["fear-a-ropa"], "spaces": [false], "norm_overrides": {}}
+{"text": "fear-pòsta", "words": ["fear-pòsta"], "spaces": [false], "norm_overrides": {}}
+{"text": "fhac’", "words": ["fhac’"], "spaces": [false], "norm_overrides": {}}
+{"text": "fhear-gleidhidh", "words": ["fhear-gleidhidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "fhiosd’", "words": ["fhiosd’"], "spaces": [false], "norm_overrides": {}}
+{"text": "fon a'", "words": ["fon", "a'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "féin-mholadh", "words": ["féin-mholadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "ge 's bith", "words": ["ge", "'s", "bith"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "ge-ta", "words": ["ge-ta"], "spaces": [false], "norm_overrides": {}}
+{"text": "ghill’", "words": ["ghill’"], "spaces": [false], "norm_overrides": {}}
+{"text": "gleann ois", "words": ["gleann ois"], "spaces": [false], "norm_overrides": {}}
+{"text": "gàir’", "words": ["gàir’"], "spaces": [false], "norm_overrides": {}}
+{"text": "ho ro gheallaidh", "words": ["ho ro gheallaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "innt'", "words": ["innt'"], "spaces": [false], "norm_overrides": {}}
+{"text": "k.", "words": ["k."], "spaces": [false], "norm_overrides": {}}
+{"text": "lease-adh", "words": ["lease-adh"], "spaces": [false], "norm_overrides": {}}
+{"text": "leth-ghàidhealtachd", "words": ["leth-ghàidhealtachd"], "spaces": [false], "norm_overrides": {}}
+{"text": "litir-aonta", "words": ["litir-aonta"], "spaces": [false], "norm_overrides": {}}
+{"text": "luchd-amhairc", "words": ["luchd-amhairc"], "spaces": [false], "norm_overrides": {}}
+{"text": "luchd-gnìomhachais", "words": ["luchd-gnìomhachais"], "spaces": [false], "norm_overrides": {}}
+{"text": "luchd-reic", "words": ["luchd-reic"], "spaces": [false], "norm_overrides": {}}
+{"text": "làmh-chuideachaidh", "words": ["làmh-chuideachaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "làn-ùine", "words": ["làn-ùine"], "spaces": [false], "norm_overrides": {}}
+{"text": "m.", "words": ["m."], "spaces": [false], "norm_overrides": {}}
+{"text": "ma-thà", "words": ["ma-thà"], "spaces": [false], "norm_overrides": {}}
+{"text": "mar an ceudna", "words": ["mar an ceudna"], "spaces": [false], "norm_overrides": {}}
+{"text": "meadhan-latha", "words": ["meadhan-latha"], "spaces": [false], "norm_overrides": {}}
+{"text": "mheadhan-oidhche", "words": ["mheadhan-oidhche"], "spaces": [false], "norm_overrides": {}}
+{"text": "mhuth'", "words": ["mhuth'"], "spaces": [false], "norm_overrides": {}}
+{"text": "mhì-shocair", "words": ["mhì-shocair"], "spaces": [false], "norm_overrides": {}}
+{"text": "mhór-chuid", "words": ["mhór-chuid"], "spaces": [false], "norm_overrides": {}}
+{"text": "mion-fhiosrach", "words": ["mion-fhiosrach"], "spaces": [false], "norm_overrides": {}}
+{"text": "mu dheireadh thall", "words": ["mu dheireadh thall"], "spaces": [false], "norm_overrides": {}}
+{"text": "mun an", "words": ["mun an"], "spaces": [false], "norm_overrides": {}}
+{"text": "mì-fhair", "words": ["mì-fhair"], "spaces": [false], "norm_overrides": {}}
+{"text": "mì-thlachd", "words": ["mì-thlachd"], "spaces": [false], "norm_overrides": {}}
+{"text": "m’", "words": ["m’"], "spaces": [false], "norm_overrides": {}}
+{"text": "na b’", "words": ["na", "b’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "neo-eisimeileach", "words": ["neo-eisimeileach"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.0", "words": ["o.0"], "spaces": [false], "norm_overrides": {}}
+{"text": "oidhch '", "words": ["oidhch '"], "spaces": [false], "norm_overrides": {}}
+{"text": "on a'", "words": ["on", "a'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "o’n uairsin", "words": ["o’n uairsin"], "spaces": [false], "norm_overrides": {}}
+{"text": "phàipeir-naidheachd", "words": ["phàipeir-naidheachd"], "spaces": [false], "norm_overrides": {}}
+{"text": "prionns’", "words": ["prionns’"], "spaces": [false], "norm_overrides": {}}
+{"text": "pòs’", "words": ["pòs’"], "spaces": [false], "norm_overrides": {}}
+{"text": "riums'", "words": ["riums'"], "spaces": [false], "norm_overrides": {}}
+{"text": "ro-làimh", "words": ["ro-làimh"], "spaces": [false], "norm_overrides": {}}
+{"text": "ro’n", "words": ["ro’n"], "spaces": [false], "norm_overrides": {}}
+{"text": "sa bhad", "words": ["sa bhad"], "spaces": [false], "norm_overrides": {}}
+{"text": "samhradh-a-chaidh", "words": ["samhradh-a-chaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "seirbhis-aisig", "words": ["seirbhis-aisig"], "spaces": [false], "norm_overrides": {}}
+{"text": "sgìr'", "words": ["sgìr'"], "spaces": [false], "norm_overrides": {}}
+{"text": "shlatan-connaidh", "words": ["shlatan-connaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "so-labhairt", "words": ["so-labhairt"], "spaces": [false], "norm_overrides": {}}
+{"text": "sìod'", "words": ["sìod'"], "spaces": [false], "norm_overrides": {}}
+{"text": "t'", "words": ["t'"], "spaces": [false], "norm_overrides": {}}
+{"text": "taigh-sheinnse", "words": ["taigh-sheinnse"], "spaces": [false], "norm_overrides": {}}
+{"text": "taobh a-muigh", "words": ["taobh", "a-muigh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "tein’", "words": ["tein’"], "spaces": [false], "norm_overrides": {}}
+{"text": "thoilicht’", "words": ["thoilicht’"], "spaces": [false], "norm_overrides": {}}
+{"text": "thus’", "words": ["thus’"], "spaces": [false], "norm_overrides": {}}
+{"text": "tigh-sheinnse", "words": ["tigh-sheinnse"], "spaces": [false], "norm_overrides": {}}
+{"text": "triob-sa", "words": ["triob-sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "tron an", "words": ["tron an"], "spaces": [false], "norm_overrides": {}}
+{"text": "tè-labhairt", "words": ["tè-labhairt"], "spaces": [false], "norm_overrides": {}}
+{"text": "ugam-s’", "words": ["ugam-s’"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.", "words": ["v."], "spaces": [false], "norm_overrides": {}}
+{"text": "°K.", "words": ["°", "K", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "Àrd-chomhairliche", "words": ["Àrd-chomhairliche"], "spaces": [false], "norm_overrides": {}}
+{"text": "Àrd-ìre", "words": ["Àrd-ìre"], "spaces": [false], "norm_overrides": {}}
+{"text": "Òg'", "words": ["Òg'"], "spaces": [false], "norm_overrides": {}}
+{"text": "àrd-cheannard", "words": ["àrd-cheannard"], "spaces": [false], "norm_overrides": {}}
+{"text": "àrd-sgoil", "words": ["àrd-sgoil"], "spaces": [false], "norm_overrides": {}}
+{"text": "ìre-sa", "words": ["ìre-sa"], "spaces": [false], "norm_overrides": {}}
+{"text": "ü.", "words": ["ü."], "spaces": [false], "norm_overrides": {}}
+{"text": "’Ar", "words": ["’Ar"], "spaces": [false], "norm_overrides": {}}
+{"text": "’Gad", "words": ["’Gad"], "spaces": [false], "norm_overrides": {}}
+{"text": "’Ille", "words": ["’Ille"], "spaces": [false], "norm_overrides": {}}
+{"text": "’N diugh", "words": ["’N", "diugh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "’Nad", "words": ["’Nad"], "spaces": [false], "norm_overrides": {}}
+{"text": "’Nur", "words": ["’Nur"], "spaces": [false], "norm_overrides": {}}
+{"text": "’Son", "words": ["’Son"], "spaces": [false], "norm_overrides": {}}
+{"text": "’eil", "words": ["’eil"], "spaces": [false], "norm_overrides": {}}
+{"text": "’gar", "words": ["’gar"], "spaces": [false], "norm_overrides": {}}
+{"text": "’iodh", "words": ["’iodh"], "spaces": [false], "norm_overrides": {}}
+{"text": "’n seo", "words": ["’n", "seo"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "’nar", "words": ["’nar"], "spaces": [false], "norm_overrides": {}}
+{"text": "’san", "words": ["’san"], "spaces": [false], "norm_overrides": {}}
+{"text": "'N iar", "words": ["'N", "iar"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "'n diugh", "words": ["'n", "diugh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "'n uairsin", "words": ["'n", "uairsin"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "A bhos", "words": ["A bhos"], "spaces": [false], "norm_overrides": {}}
+{"text": "A bhòn-dè", "words": ["A bhòn-dè"], "spaces": [false], "norm_overrides": {}}
+{"text": "A bu'", "words": ["A bu'"], "spaces": [false], "norm_overrides": {}}
+{"text": "A chaoidh", "words": ["A chaoidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "A chionn ’s", "words": ["A chionn", "’s"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "A chèile", "words": ["A chèile"], "spaces": [false], "norm_overrides": {}}
+{"text": "A dh’", "words": ["A", "dh’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "A muigh", "words": ["A muigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "A neisd", "words": ["A neisd"], "spaces": [false], "norm_overrides": {}}
+{"text": "A niste", "words": ["A niste"], "spaces": [false], "norm_overrides": {}}
+{"text": "A null", "words": ["A null"], "spaces": [false], "norm_overrides": {}}
+{"text": "A s", "words": ["A s"], "spaces": [false], "norm_overrides": {}}
+{"text": "A shineach", "words": ["A shineach"], "spaces": [false], "norm_overrides": {}}
+{"text": "A staidh", "words": ["A staidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "A tuath", "words": ["A tuath"], "spaces": [false], "norm_overrides": {}}
+{"text": "A' s", "words": ["A'", "s"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Air choreigin", "words": ["Air choreigin"], "spaces": [false], "norm_overrides": {}}
+{"text": "Air neo", "words": ["Air neo"], "spaces": [false], "norm_overrides": {}}
+{"text": "Am bliadhna", "words": ["Am bliadhna"], "spaces": [false], "norm_overrides": {}}
+{"text": "An ath bhliadhna", "words": ["An ath bhliadhna"], "spaces": [false], "norm_overrides": {}}
+{"text": "An ath oidhch’", "words": ["An ath oidhch’"], "spaces": [false], "norm_overrides": {}}
+{"text": "An ath-oidhch'", "words": ["An", "ath-oidhch'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "An ath-sheachdain", "words": ["An ath-sheachdain"], "spaces": [false], "norm_overrides": {}}
+{"text": "An diugh", "words": ["An diugh"], "spaces": [false], "norm_overrides": {}}
+{"text": "An earras", "words": ["An earras"], "spaces": [false], "norm_overrides": {}}
+{"text": "An seothach", "words": ["An seothach"], "spaces": [false], "norm_overrides": {}}
+{"text": "An toiseach", "words": ["An toiseach"], "spaces": [false], "norm_overrides": {}}
+{"text": "An uirigh", "words": ["An uirigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "An ìre mhath", "words": ["An ìre mhath"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ann a sheothach", "words": ["Ann a sheothach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ann a'", "words": ["Ann", "a'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Ann am", "words": ["Ann am"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ann a’", "words": ["Ann", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Anns a' bhad", "words": ["Anns", "a'", "bhad"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "A’ s", "words": ["A’", "s"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Bho thoiseach", "words": ["Bho thoiseach"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bhon a’", "words": ["Bhon", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Bhrist ’", "words": ["Bhrist ’"], "spaces": [false], "norm_overrides": {}}
+{"text": "Car son", "words": ["Car son"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cò mheud", "words": ["Cò mheud"], "spaces": [false], "norm_overrides": {}}
+{"text": "Dhen an", "words": ["Dhen an"], "spaces": [false], "norm_overrides": {}}
+{"text": "D’ rachadh", "words": ["D’", "rachadh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Fad as", "words": ["Fad as"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ge 's bith", "words": ["Ge", "'s", "bith"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "Gleann dail", "words": ["Gleann dail"], "spaces": [false], "norm_overrides": {}}
+{"text": "Gu dè", "words": ["Gu dè"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ho ro gheallaidh", "words": ["Ho ro gheallaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ma tha", "words": ["Ma tha"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mar tha", "words": ["Mar tha"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mu dheas", "words": ["Mu dheas"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mun an", "words": ["Mun an"], "spaces": [false], "norm_overrides": {}}
+{"text": "Na bu", "words": ["Na bu"], "spaces": [false], "norm_overrides": {}}
+{"text": "Nach maireann", "words": ["Nach maireann"], "spaces": [false], "norm_overrides": {}}
+{"text": "On a'", "words": ["On", "a'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "O’n uairsin", "words": ["O’n uairsin"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ron a'", "words": ["Ron", "a'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Ruaidh mhònaidh", "words": ["Ruaidh mhònaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sadadh a-mach", "words": ["Sadadh", "a-mach"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Srath chluaidh", "words": ["Srath chluaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Taobh an iar", "words": ["Taobh an iar"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tron a’", "words": ["Tron", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "Tuilleadh ’s a chòir", "words": ["Tuilleadh", "’s", "a", "chòir"], "spaces": [true, true, true, false], "norm_overrides": {}}
+{"text": "a bhos", "words": ["a bhos"], "spaces": [false], "norm_overrides": {}}
+{"text": "a bhòn-dè", "words": ["a bhòn-dè"], "spaces": [false], "norm_overrides": {}}
+{"text": "a bu'", "words": ["a bu'"], "spaces": [false], "norm_overrides": {}}
+{"text": "a cheana", "words": ["a cheana"], "spaces": [false], "norm_overrides": {}}
+{"text": "a chionn ’s", "words": ["a chionn", "’s"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "a dh’", "words": ["a", "dh’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "a nis", "words": ["a nis"], "spaces": [false], "norm_overrides": {}}
+{"text": "a null", "words": ["a null"], "spaces": [false], "norm_overrides": {}}
+{"text": "a s", "words": ["a s"], "spaces": [false], "norm_overrides": {}}
+{"text": "a shineach", "words": ["a shineach"], "spaces": [false], "norm_overrides": {}}
+{"text": "a staigh", "words": ["a staigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "a tuath", "words": ["a tuath"], "spaces": [false], "norm_overrides": {}}
+{"text": "air bith", "words": ["air bith"], "spaces": [false], "norm_overrides": {}}
+{"text": "air choreigin", "words": ["air choreigin"], "spaces": [false], "norm_overrides": {}}
+{"text": "am muigh", "words": ["am muigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "an ath bhliadhna", "words": ["an ath bhliadhna"], "spaces": [false], "norm_overrides": {}}
+{"text": "an ath sheachdain", "words": ["an ath sheachdain"], "spaces": [false], "norm_overrides": {}}
+{"text": "an ath-oidhch'", "words": ["an", "ath-oidhch'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "an còmhnaidh", "words": ["an còmhnaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "an diugh", "words": ["an diugh"], "spaces": [false], "norm_overrides": {}}
+{"text": "an ear", "words": ["an ear"], "spaces": [false], "norm_overrides": {}}
+{"text": "an earras", "words": ["an earras"], "spaces": [false], "norm_overrides": {}}
+{"text": "an làrna-mhàireach", "words": ["an", "làrna-mhàireach"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "an seothach", "words": ["an seothach"], "spaces": [false], "norm_overrides": {}}
+{"text": "an siod", "words": ["an siod"], "spaces": [false], "norm_overrides": {}}
+{"text": "an uair", "words": ["an uair"], "spaces": [false], "norm_overrides": {}}
+{"text": "an uirigh", "words": ["an uirigh"], "spaces": [false], "norm_overrides": {}}
+{"text": "an ìre mhath", "words": ["an ìre mhath"], "spaces": [false], "norm_overrides": {}}
+{"text": "ann a shiodach", "words": ["ann a shiodach"], "spaces": [false], "norm_overrides": {}}
+{"text": "ann a' shiudach", "words": ["ann", "a'", "shiudach"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "ann a-sin", "words": ["ann", "a-sin"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "ann am", "words": ["ann am"], "spaces": [false], "norm_overrides": {}}
+{"text": "ann an shiud", "words": ["ann an shiud"], "spaces": [false], "norm_overrides": {}}
+{"text": "ann a’", "words": ["ann", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "anns an", "words": ["anns an"], "spaces": [false], "norm_overrides": {}}
+{"text": "a’ s", "words": ["a’", "s"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "bho thoiseach", "words": ["bho thoiseach"], "spaces": [false], "norm_overrides": {}}
+{"text": "bhon a’", "words": ["bhon", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "bhrist ’", "words": ["bhrist ’"], "spaces": [false], "norm_overrides": {}}
+{"text": "ceann a tuath", "words": ["ceann a tuath"], "spaces": [false], "norm_overrides": {}}
+{"text": "cò mheud", "words": ["cò mheud"], "spaces": [false], "norm_overrides": {}}
+{"text": "do n", "words": ["do n"], "spaces": [false], "norm_overrides": {}}
+{"text": "d’ rachadh", "words": ["d’", "rachadh"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "fon a’", "words": ["fon", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "ge brì", "words": ["ge brì"], "spaces": [false], "norm_overrides": {}}
+{"text": "gleann dail", "words": ["gleann dail"], "spaces": [false], "norm_overrides": {}}
+{"text": "gu dè", "words": ["gu dè"], "spaces": [false], "norm_overrides": {}}
+{"text": "ma dheireadh", "words": ["ma dheireadh"], "spaces": [false], "norm_overrides": {}}
+{"text": "ma tha", "words": ["ma tha"], "spaces": [false], "norm_overrides": {}}
+{"text": "meadhan aoiseil", "words": ["meadhan aoiseil"], "spaces": [false], "norm_overrides": {}}
+{"text": "mu dheas", "words": ["mu dheas"], "spaces": [false], "norm_overrides": {}}
+{"text": "mu n", "words": ["mu n"], "spaces": [false], "norm_overrides": {}}
+{"text": "na bu", "words": ["na bu"], "spaces": [false], "norm_overrides": {}}
+{"text": "o'n uairsin", "words": ["o'n uairsin"], "spaces": [false], "norm_overrides": {}}
+{"text": "ron a'", "words": ["ron", "a'"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "ruaidh mhònaidh", "words": ["ruaidh mhònaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "sadadh a-steach", "words": ["sadadh", "a-steach"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "srath chluaidh", "words": ["srath chluaidh"], "spaces": [false], "norm_overrides": {}}
+{"text": "taobh an iar", "words": ["taobh an iar"], "spaces": [false], "norm_overrides": {}}
+{"text": "tron a’", "words": ["tron", "a’"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "tuilleadh ’s a chòir", "words": ["tuilleadh", "’s", "a", "chòir"], "spaces": [true, true, true, false], "norm_overrides": {}}
+{"text": "’N seo", "words": ["’N", "seo"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "’n dà", "words": ["’n", "dà"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "'ad 'ar 'ga 'gam 'gan 'gar 'gur", "words": ["'ad", "'ar", "'ga", "'gam", "'gan", "'gar", "'gur"], "spaces": [true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "'na 'nad 'nam 'nan 'nar 'nuair 'nur.", "words": ["'na", "'nad", "'nam", "'nan", "'nar", "'nuair", "'nur", "."], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "'s 'sa 'san 'sann 'se 'sna a!", "words": ["'s", "'sa", "'san", "'sann", "'se", "'sna", "a", "!"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "a' a-chèile a-seo a-sin a-siud aca aca-san?", "words": ["a'", "a-chèile", "a-seo", "a-sin", "a-siud", "aca", "aca-san", "?"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "acasan ach ag agad agad-sa agads' agadsa …", "words": ["acasan", "ach", "ag", "agad", "agad-sa", "agads'", "agadsa", "…"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "agaibh agaibhse againn againne agam agam-sa agams' «", "words": ["agaibh", "agaibhse", "againn", "againne", "agam", "agam-sa", "agams'", "«"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "agamsa agus aice aice-se aicese aig aige»", "words": ["agamsa", "agus", "aice", "aice-se", "aicese", "aig", "aige", "»"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "aige-san aigesan air air-san airsan am an;", "words": ["aige-san", "aigesan", "air", "air-san", "airsan", "am", "an", ";"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "&…\n'nad(", "words": ["&", "…", "\n", "'nad", "("], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "Soch-mhalairteach… a'm(_   .", "words": ["Soch-mhalairteach", "…", " ", "a'm", "(", "_", "  ", "."], "spaces": [false, false, false, false, false, true, false, false], "norm_overrides": {"2": "  "}}
+{"text": "):--Leth-sgeulan\n'gan   -. asda,¿", "words": ["):", "--Leth", "-", "sgeulan", "\n", "'gan", "  ", "-", ".", "asda", ",", "¿"], "spaces": [false, false, false, false, false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "]-\t.Luchd-gnìomhachais1", "words": ["]", "-", "\t", ".Luchd", "-", "gnìomhachais1"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "g'  ('co-dhiubh) A' diughD", "words": ["g'", " ", "(", "'", "co-dhiubh", ")", "A'", "diughD"], "spaces": [true, false, false, false, false, true, true, false], "norm_overrides": {"3": "a"}}
+{"text": "'nur-\ta,c'à…\n*", "words": ["'", "nur-", "\t", "a", ",", "c'à", "…", "\n", "*"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {"0": "a"}}
+{"text": "An-dé,annta    ,)phump-adh\t", "words": ["An-dé", ",", "annta", "   ", ",", ")", "phump-adh", "\t"], "spaces": [false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":\nx'. c'à\t'sann:\tBeò-shlàint’)Ge b' e air bith(", "words": [":", "\n", "x", "'", ".", "c'à", "\t", "'sann", ":", "\t", "Beò", "-", "shlàint’)Ge", "b'", "e", "air bith", "("], "spaces": [false, false, false, false, true, false, false, false, false, false, false, false, true, true, true, false, false], "norm_overrides": {"3": "a"}}
+{"text": ".)\tO.O\taige-san)'(mì-nàdarra…annam-s'   annamsaDPholl a' ghrùthain1", "words": [".", ")", "\t", "O.O", "\t", "aige", "-", "san)'(mì", "-", "nàdarra", "…", "annam-s'", "  ", "annamsaDPholl", "a'", "ghrùthain1"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, true, false, true, true, false], "norm_overrides": {}}
+{"text": "…, a-nuas' \\( 'ga(thaighean-altraim:’'air-san\tFa-leth\t( ", "words": ["…", ",", " ", "a-nuas", "'", "\\", "(", "'", "ga(thaighean", "-", "altraim:’'air", "-", "san", "\t", "Fa-leth", "\t", "("], "spaces": [false, false, false, false, true, false, true, false, false, false, false, false, false, false, false, false, true], "norm_overrides": {"2": "  ", "4": "a", "7": "a"}}
+{"text": "Radio-beò-;:\n\n ", "words": ["Radio", "-", "beò-", ";", ":", "\n\n "], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Chomhairl’'ach.Bhuain-mhòine(D\t'nar,¡.\t:", "words": ["Chomhairl’'ach", ".", "Bhuain", "-", "mhòine(D", "\t", "'nar", ",", "¡", ".", "\t", ":"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "dhan1dhe-salt-adh :D …(  -‘)", "words": ["dhan1dhe", "-", "salt", "-", "adh", ":D", " ", "…", "(", " ", "-", "‘", ")"], "spaces": [false, false, false, false, true, false, false, false, true, false, false, false, false], "norm_overrides": {"6": "  "}}
+{"text": "'ga' ]…D   asda-", "words": ["'ga", "'", "]", "…", "D", "  ", "asda-"], "spaces": [false, true, false, false, true, false, false], "norm_overrides": {"1": "a"}}
+{"text": "('agamsa,%-’gar…a-seo   …) ", "words": ["(", "'", "agamsa,%-’gar", "…", "a-seo", "  ", "…", ")", " "], "spaces": [false, false, false, false, true, false, false, false, false], "norm_overrides": {"1": "a", "8": "  "}}
+{"text": "'san.)( -' \"Dcrann-snàth()agad-", "words": ["'san", ".", ")", "(", "-", "'", "\"", "Dcrann", "-", "snàth()agad-"], "spaces": [false, false, false, true, false, true, false, false, false, false], "norm_overrides": {"5": "a"}}
+{"text": "Ge b' e air bith  })@\nx…¡1 ", "words": ["Ge", "b'", "e", "air bith", " ", "}", ")", "@", "\n", "x", "…", "¡1"], "spaces": [true, true, true, true, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "Gleann dailx_x", "words": ["Gleann", "dailx_x"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "…\t:…chèile:  còx'sna1-   có…’D", "words": ["…", "\t", ":", "…", "chèile", ":", " ", "còx'sna1-", "  ", "có", "…", "’D"], "spaces": [false, false, false, false, false, true, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "1, .1Dx।1\t/ -", "words": ["1", ",", ".1Dx।1", "\t", "/", "-"], "spaces": [false, true, false, false, true, false], "norm_overrides": {}}
+{"text": "bhur:,.", "words": ["bhur", ":", ",", "."], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "！,leas-adh,Chomhairl’  bhuaithe. 'Nise)dha. agamD", "words": ["！", ",", "leas-adh", ",", "Chomhairl’", " ", "bhuaithe", ".", "'", "Nise)dha", ".", "agamD"], "spaces": [false, false, false, false, true, false, false, true, false, false, true, false], "norm_overrides": {"8": "a"}}
+{"text": "\"-Taigh-tasgaidh\tlost-s’\t%   ..( thaighean-altraimx", "words": ["\"", "-Taigh", "-", "tasgaidh", "\t", "lost-s’", "\t", "%", "  ", "..", "(", "thaighean", "-", "altraimx"], "spaces": [false, false, false, false, false, false, false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "  ..bhun-sheòrsaagam.:.'nam' \n", "words": ["  ", "..", "bhun", "-", "sheòrsaagam.:.'nam", "'", "\n"], "spaces": [false, false, false, false, false, true, false], "norm_overrides": {"5": "a"}}
+{"text": "؟x'n-dràsda…  :(&1 ban-ghillìosach:._.D(-8D An ath-sheachdainn \n", "words": ["؟", "x'n", "-", "dràsda", "…", " ", ":(", "&", "1", "ban", "-", "ghillìosach:._.D(-8D", "An ath-sheachdainn", "\n"], "spaces": [false, false, false, false, true, false, false, false, true, false, false, true, true, false], "norm_overrides": {}}
+{"text": "{-  --Ugam-sa cuine   a''agads’D.(！ \t  ", "words": ["{", "-", " ", "--Ugam", "-", "sa", "cuine", "  ", "a''agads’D.", "(", "！", "\t  "], "spaces": [false, true, false, false, false, true, true, false, false, false, true, false], "norm_overrides": {}}
+{"text": "Ban-fhuamhairexbhuaipe\t\n*(¡D ^xFear-teagaisg)aice-", "words": ["Ban", "-", "fhuamhairexbhuaipe", "\t\n", "*", "(", "¡", "D", " ", "^xFear", "-", "teagaisg)aice-"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"8": "  "}}
+{"text": ":D   \n–  a chionn ’s… \\)D  \" .D ", "words": [":D", "  \n", "–", " ", "a chionn", "’s", "…", " ", "\\)D", " ", "\"", ".D", " "], "spaces": [true, false, true, false, true, false, false, false, true, false, true, false, false], "norm_overrides": {"7": "  ", "12": "  "}}
+{"text": "}\naige,>x x dòigh-beatha'cuineDasta ", "words": ["}", "\n", "aige,>x", "x", "dòigh", "-", "beatha'cuineDasta"], "spaces": [false, false, true, true, false, false, true], "norm_overrides": {}}
+{"text": "-\n fhear-saDx\n", "words": ["-", "\n ", "fhear", "-", "saDx", "\n"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":.¡(  chorra-ghritheach:\nDheidhinn-sa-]\tphump-adhx", "words": [":", ".", "¡", "(", " ", "chorra-ghritheach", ":", "\n", "Dheidhinn", "-", "sa-", "]", "\t", "phump", "-", "adhx"], "spaces": [false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "A cheana-'ad. 1..\t)  asad(chèilexaige-san,\t  ", "words": ["A", "cheana-'ad", ".", "1", "..", "\t", ")", " ", "asad(chèilexaige", "-", "san", ",", "\t  "], "spaces": [true, false, true, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":\n\tag,\tban-ghillìosach  ", "words": [":", "\n\t", "ag", ",", "\t", "ban-ghillìosach", " "], "spaces": [false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "co-dhiubh:！…«( xxx ", "words": ["co-dhiubh", ":", "！", "…", "«", "(", "xxx"], "spaces": [false, false, false, false, false, true, true], "norm_overrides": {}}
+{"text": "“ ！'luchd-turais.(…", "words": ["“", " ", "！", "'", "luchd-turais", ".", "(", "…"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {"1": "  ", "3": "a"}}
+{"text": "dhe: 'Dann( ", "words": ["dhe", ":", "'", "Dann", "("], "spaces": [false, true, false, false, true], "norm_overrides": {"2": "a"}}
+{"text": "cléir-seanchain1 )Brist'  \\) .-an: am:da-rìribh'Co-fhaireachdainn\n\t", "words": ["cléir", "-", "seanchain1", ")", "Brist'", " ", "\\", ")", " ", ".-an", ":", "am", ":", "da", "-", "rìribh'Co", "-", "fhaireachdainn", "\n\t"], "spaces": [false, false, true, false, true, false, false, false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"8": "  "}}
+{"text": "Travel-adh  \n(1Seòmar-cadail)  %chan  \t", "words": ["Travel-adh", " \n", "(", "1Seòmar", "-", "cadail", ")", " ", "%", "chan", " \t"], "spaces": [true, false, false, false, false, false, true, false, false, true, false], "norm_overrides": {}}
+{"text": "Annam-s’   '.annamsa…cuide,’,nach maireann1Mun a’ fhear-sa-|…", "words": ["Annam-s’", "  ", "'", ".annamsa", "…", "cuide,’,nach", "maireann1Mun", "a’", "fhear", "-", "sa-|", "…"], "spaces": [true, false, false, false, false, true, true, true, false, false, false, false], "norm_overrides": {"2": "a"}}
+{"text": "a null:-D", "words": ["a", "null:-D"], "spaces": [true, false], "norm_overrides": {}}
+{"text": ".\tanns\nbhuaithe,)\t\\)Innt':/x", "words": [".", "\t", "anns", "\n", "bhuaithe", ",", ")", "\t", "\\)Innt':/x"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "!D;,cheann-feadhna\n('asad-", "words": ["!", "D;,cheann", "-", "feadhna", "\n", "(", "'", "asad-"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {"6": "a"}}
+{"text": "asda…dòigh-beatha  '.    airsan:‘./…", "words": ["asda", "…", "dòigh-beatha", " ", "'", ".", "   ", "airsan:‘./", "…"], "spaces": [false, false, true, false, false, true, false, false, false], "norm_overrides": {"4": "a"}}
+{"text": "A cheana(M’…\n'gardo'n''adD#1-1\t", "words": ["A", "cheana(M", "’", "…", "\n", "'", "gardo'n''adD#1", "-", "1", "\t"], "spaces": [true, false, false, false, false, false, false, false, false, false], "norm_overrides": {"2": "a", "5": "a"}}
+{"text": "'se  x\\…1,(xciamar'  … ,x  ", "words": ["'se", " ", "x\\", "…", "1,(xciamar", "'", " ", "…", " ", ",", "x", " "], "spaces": [true, false, false, false, false, true, false, false, false, false, true, false], "norm_overrides": {"5": "a", "8": "  "}}
+{"text": "càil1-,'ga\n\naige   […", "words": ["càil1-,'ga", "\n\n", "aige", "  ", "[", "…"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "\\: a-seo-\n's\t asda…\nairsan  Brist'  -…Pholl a' ghrùthain)\n,,", "words": ["\\", ":", " ", "a", "-", "seo-", "\n", "'s", "\t ", "asda", "…", "\n", "airsan", " ", "Brist'", " ", "-", "…", "Pholl", "a'", "ghrùthain", ")", "\n", ",", ","], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, true, false, true, false, false, false, true, true, false, false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "،  càite(Ann a shiudD a(-8\n phump-adh' ", "words": ["،", " ", "càite(Ann", "a", "shiudD", "a(-8", "\n ", "phump-adh", "'"], "spaces": [true, false, true, true, true, false, false, false, true], "norm_overrides": {"8": "a"}}
+{"text": "chòir  Air-sanBrist'\nLàn-thuigse :’-(…(){\tbhuapa\n", "words": ["chòir", " ", "Air", "-", "sanBrist", "'", "\n", "Làn-thuigse", ":’-(", "…", "(", ")", "{", "\t", "bhuapa", "\n"], "spaces": [true, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"5": "a"}}
+{"text": "b')¡-,)dhe-salt-adh  Air-san(\n", "words": ["b')¡-,)dhe", "-", "salt", "-", "adh", " ", "Air-san", "(", "\n"], "spaces": [false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "fear-naidheachdx\t(;    Soch-mhalairteach1", "words": ["fear", "-", "naidheachdx", "\t", "(;", "   ", "Soch", "-", "mhalairteach1"], "spaces": [false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "Fa-leth… \t\nda-rìribh {(chionn  })'-", "words": ["Fa-leth", "…", "\t\n", "da-rìribh", "{", "(", "chionn", " ", "}", ")", "'", "-"], "spaces": [false, true, false, true, false, false, true, false, false, false, false, false], "norm_overrides": {"10": "a"}}
+{"text": "brì)‘<.\n<1'  anns,", "words": ["brì", ")", "‘", "<", ".", "\n", "<", "1", "'", " ", "anns", ","], "spaces": [false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {"8": "a"}}
+{"text": "。 'nuair1&),(", "words": ["。", "'", "nuair1", "&", ")", ",", "("], "spaces": [true, false, false, false, false, false, false], "norm_overrides": {"1": "a"}}
+{"text": "aicesean.~\t  ", "words": ["aicesean.~", "\t  "], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~  \nx\ncàit':  DLuchd-gnìomhachais)', - {(bh'(", "words": ["~", " \n", "x", "\n", "càit'", ":", " ", "DLuchd", "-", "gnìomhachais", ")", "'", ",", "-", "{", "(", "bh'", "("], "spaces": [true, false, false, false, false, true, false, false, false, false, false, false, true, true, false, false, false, false], "norm_overrides": {"11": "a"}}
+{"text": "\n\tam bliadhna'Maor-chladaich(\nx'gan'Taigh-tasgaidhD।  \tagainn,]=1\t", "words": ["\n\t", "am", "bliadhna'Maor", "-", "chladaich", "(", "\n", "x'gan'Taigh", "-", "tasgaidhD", "।", " \t", "againn,]=1", "\t"], "spaces": [false, true, false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "chòir' Ban-fhuamhaire: dhan…Clàran-ama)agaibhse:”\tchionnx", "words": ["chòir", "'", "Ban-fhuamhaire", ":", "dhan", "…", "Clàran", "-", "ama)agaibhse", ":", "”", "\t", "chionnx"], "spaces": [false, true, false, true, false, false, false, false, false, false, false, false, false], "norm_overrides": {"1": "a"}}
+{"text": "|\t  annad-'se.co-dhiubh.y.) ,x'Nise)", "words": ["|", "\t  ", "annad-'se.co", "-", "dhiubh.y", ".", ")", ",", "x'Nise", ")"], "spaces": [false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "Co-fhaireachdainn\tath-sgrùdadh\tan  cuide- ！  >\n", "words": ["Co-fhaireachdainn", "\t", "ath-sgrùdadh", "\t", "an", " ", "cuide-", "！", " ", ">", "\n"], "spaces": [false, false, false, false, true, false, true, true, false, false, false], "norm_overrides": {}}
+{"text": "':(D ciamar ", "words": ["'", ":(", "D", "ciamar"], "spaces": [false, false, true, true], "norm_overrides": {"0": "a"}}
+{"text": "'gan:、,！:toilicht'. .annam.", "words": ["'gan", ":", "、,！:toilicht", "'", ".", ".annam", "."], "spaces": [false, false, false, false, true, false, false], "norm_overrides": {"3": "a"}}
+{"text": ".: annam1 ',A' diughDcha}1(.\t\n", "words": [".", ":", "annam1", "'", ",", "A'", "diughDcha}1", "(", ".", "\t\n"], "spaces": [false, true, true, false, false, true, false, false, false, false], "norm_overrides": {"3": "a"}}
+{"text": "'na…A cheana…dha dhaibh\taca-san:annamsaD  …", "words": ["'na", "…", "A cheana", "…", "dha", "dhaibh", "\t", "aca-san", ":", "annamsaD", " ", "…"], "spaces": [false, false, false, false, true, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": ".Ddhe-salt-adh,as'bhun-sheòrsa)againne)toilicht'… ！:D ", "words": [".Ddhe", "-", "salt", "-", "adh", ",", "as'bhun", "-", "sheòrsa)againne)toilicht", "'", "…", "！", ":D"], "spaces": [false, false, false, false, false, false, false, false, false, false, true, false, true], "norm_overrides": {"9": "a"}}
+{"text": "'\n ''", "words": ["'", "\n ", "''"], "spaces": [false, false, false], "norm_overrides": {"0": "a"}}
+{"text": "…(।1’  ", "words": ["…", "(", "।", "1", "’", " "], "spaces": [false, false, false, false, true, false], "norm_overrides": {"4": "a"}}
+{"text": "(.\t.1Luchd-gnìomhachais.", "words": ["(", ".", "\t", ".1Luchd", "-", "gnìomhachais", "."], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "có\n« ؟. ’\taice-se,”.co-dhiubh, Daoin'  ", "words": ["có", "\n", "«", "؟", ".", "’", "\t", "aice", "-", "se,”.co", "-", "dhiubh", ",", " ", "Daoin'", " "], "spaces": [false, false, true, false, true, false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {"5": "a", "13": "  "}}
+{"text": "« }-", "words": ["«", "}", "-"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "rèidio-beò…\\:))annamsa… ", "words": ["rèidio-beò", "…", "\\:))annamsa", "…"], "spaces": [false, false, false, true], "norm_overrides": {}}
+{"text": "toilicht''bhun-sheòrsa\t¿'dhexdhe'+… …'", "words": ["toilicht''bhun", "-", "sheòrsa", "\t", "¿", "'", "dhexdhe'+", "…", " ", "…", "'"], "spaces": [false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"5": "a", "8": "  ", "10": "a"}}
+{"text": "rithe-se'1\tdheth dh':  )) ‘'bho", "words": ["rithe", "-", "se'1", "\t", "dheth", "dh'", ":", " ", ")", ")", "‘", "'", "bho"], "spaces": [false, false, false, false, true, false, true, false, false, true, false, false, false], "norm_overrides": {"11": "a"}}
+{"text": "a'.),^…  ath-sgrùdadh1\t\n  >)C++xagamsa  ", "words": ["a'.),^", "…", " ", "ath", "-", "sgrùdadh1", "\t\n  ", ">", ")", "C++xagamsa", " "], "spaces": [false, true, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "annad.^\t….choir )\n Seòmar-cadail\t", "words": ["annad.^", "\t", "…", ".choir", ")", "\n ", "Seòmar-cadail", "\t"], "spaces": [false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "¡  'ad  …'\n#'\t'D bhon \n", "words": ["¡", " ", "'ad", " ", "…", "'", "\n", "#", "'", "\t", "'D", "bhon", "\n"], "spaces": [true, false, true, false, false, false, false, false, false, false, true, true, false], "norm_overrides": {"5": "a", "8": "a"}}
+{"text": "،xx'", "words": ["،", "xx", "'"], "spaces": [false, false, false], "norm_overrides": {"2": "a"}}
+{"text": "agad-sa.Chomhairl’,seòmar-cadail(", "words": ["agad-sa", ".", "Chomhairl’,seòmar", "-", "cadail", "("], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Gleann dailxaD.- ..،:'na agusA niste:", "words": ["Gleann", "dailxaD.-", "..", "،", ":", "'na", "agusA", "niste", ":"], "spaces": [true, true, false, false, false, true, true, false, false], "norm_overrides": {}}
+{"text": "Beò-shlàint’ Pholl a' ghrùthain:'gam'g'- am,", "words": ["Beò-shlàint’", "Pholl", "a'", "ghrùthain:'gam'g'-", "am", ","], "spaces": [true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "]=-…x1'", "words": ["]=", "-", "…", "x1", "'"], "spaces": [false, false, false, false, false], "norm_overrides": {"4": "a"}}
+{"text": "'xcàil.", "words": ["'", "xcàil", "."], "spaces": [false, false, false], "norm_overrides": {"0": "a"}}
+{"text": "?:\\: an ceartuair   ,asda:bhun-sheòrsa.", "words": ["?", ":", "\\", ":", "an ceartuair", "  ", ",", "asda", ":", "bhun-sheòrsa", "."], "spaces": [false, false, false, true, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "agad-sa,'n-dràsdax ') 'ga…«DGe b' e air bith)  ", "words": ["agad", "-", "sa,'n", "-", "dràsdax", "'", ")", "'ga", "…", "«DGe", "b'", "e", "air bith", ")", " "], "spaces": [false, false, false, false, true, false, true, false, false, true, true, true, false, true, false], "norm_overrides": {"5": "a"}}
+{"text": "Leth-sgeulan  - Seòmar-cadail1.\n", "words": ["Leth-sgeulan", " ", "-", " ", "Seòmar", "-", "cadail1", ".", "\n"], "spaces": [true, false, false, false, false, false, false, false, false], "norm_overrides": {"3": "  "}}
+{"text": "fhear-sa\n'D\t cuin   nach maireann…D(!", "words": ["fhear-sa", "\n", "'D", "\t ", "cuin", "  ", "nach maireann", "…", "D", "(", "!"], "spaces": [false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "t’' ¿…airx ", "words": ["t’", "'", "¿", "…", "airx"], "spaces": [false, true, false, false, true], "norm_overrides": {"1": "a"}}
+{"text": "a1  ", "words": ["a1", " "], "spaces": [true, false], "norm_overrides": {}}
+{"text": "( \t(\n\n'  ]A niste- @,؟\nannam…}.", "words": ["(", "\t", "(", "\n\n", "'", " ", "]", "A", "niste-", "@", ",", "؟", "\n", "annam", "…", "}", "."], "spaces": [true, false, false, false, true, false, false, true, true, false, false, false, false, false, false, false, false], "norm_overrides": {"4": "a"}}
+{"text": ")  a chionn ’s,D agaibh1seòmar-cadailbrì.dhe.", "words": [")", " ", "a chionn ’s", ",", "D", "agaibh1seòmar-cadailbrì.dhe", "."], "spaces": [true, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "aicese  'snaD\n.:-,", "words": ["aicese", " ", "'", "snaD", "\n", ".:-", ","], "spaces": [true, false, false, false, false, false, false], "norm_overrides": {"2": "a"}}
+{"text": "/x'nad1asta……  Agad-sa- ,cléir-seanchainx\" ", "words": ["/x'nad1asta", "……", " ", "Agad", "-", "sa-", ",", "cléir", "-", "seanchainx", "\""], "spaces": [false, true, false, false, false, true, false, false, false, false, true], "norm_overrides": {}}
+{"text": "agad-sa.\tAgad-sa).,'nan1", "words": ["agad-sa", ".", "\t", "Agad", "-", "sa).,'nan1"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "luchd-turais(”-A niste1: 'sa-|)A cheana\tasad   Thoilicht’…", "words": ["luchd", "-", "turais(”-A", "niste1", ":", "'", "sa-|)A", "cheana", "\t", "asad", "  ", "Thoilicht’", "…"], "spaces": [false, false, true, false, true, false, true, false, false, true, false, false, false], "norm_overrides": {"5": "a"}}
+{"text": "\\\t  -Bheath'(Air-san  ", "words": ["\\", "\t  ", "-Bheath'(Air", "-", "san", " "], "spaces": [false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "»-\n)", "words": ["»", "-", "\n", ")"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "chòir,dhaibh\n, ", "words": ["chòir", ",", "dhaibh", "\n", ","], "spaces": [false, false, false, false, true], "norm_overrides": {}}
+{"text": "'(Chomhairl’\n\".bheath’x ' –x…)'… ", "words": ["'", "(", "Chomhairl’", "\n", "\"", ".bheath’x", "'", "–", "x", "…", ")", "'", "…", " "], "spaces": [false, false, false, false, false, true, true, false, false, false, false, false, false, false], "norm_overrides": {"0": "a", "6": "a", "11": "a", "13": "  "}}
+{"text": "._.  aon\"D agam-sa1bhur1mhì-riaraichte.a-sin:", "words": ["._.", " ", "aon\"D", "agam", "-", "sa1bhur1mhì", "-", "riaraichte.a", "-", "sin", ":"], "spaces": [true, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "' bho\n  1  bheath’\tcainnt-san\nx,،…air-san1rithe-se\n ", "words": ["'", "bho", "\n  ", "1", " ", "bheath’", "\t", "cainnt-san", "\n", "x,،", "…", "air", "-", "san1rithe", "-", "se", "\n "], "spaces": [true, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"0": "a"}}

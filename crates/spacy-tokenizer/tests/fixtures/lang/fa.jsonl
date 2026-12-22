@@ -1,0 +1,662 @@
+{"text": "", "words": [], "spaces": [], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "  ", "words": ["  "], "spaces": [false], "norm_overrides": {}}
+{"text": "\n", "words": ["\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\t", "words": ["\t"], "spaces": [false], "norm_overrides": {}}
+{"text": " \n\t ", "words": [" \n\t "], "spaces": [false], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "　", "words": ["　"], "spaces": [false], "norm_overrides": {}}
+{"text": "a  b", "words": ["a", " ", "b"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "a\t\tb", "words": ["a", "\t\t", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a b", "words": ["a", " ", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "  tight space", "words": ["  ", "tight", " ", "space"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "a\nb c\n\nd", "words": ["a", "\n", "b", "c", "\n\n", "d"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "line1\r\nline2", "words": ["line1", "\r\n", "line2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "trailing space ", "words": ["trailing", "space"], "spaces": [true, true], "norm_overrides": {}}
+{"text": " leading space", "words": [" ", "leading", "space"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "both  ends  ", "words": ["both", " ", "ends", " "], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": " \t\n mixed ws ", "words": [" \t\n ", "mixed", "ws"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "a\u001cb", "words": ["a", "\u001c", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\u001c\u001d\u001e\u001f", "words": ["\u001c\u001d\u001e\u001f"], "spaces": [false], "norm_overrides": {}}
+{"text": "ab", "words": ["a", "", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a​b", "words": ["a​b"], "spaces": [false], "norm_overrides": {}}
+{"text": "3.14", "words": ["3.14"], "spaces": [false], "norm_overrides": {}}
+{"text": "3,000", "words": ["3,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "1.2.3.4", "words": ["1.2.3.4"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30", "words": ["10:30"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30:45", "words": ["10:30:45"], "spaces": [false], "norm_overrides": {}}
+{"text": "1/2", "words": ["1/2"], "spaces": [false], "norm_overrides": {}}
+{"text": "3/4 cup", "words": ["3/4", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "½ cup", "words": ["½", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "±5", "words": ["±5"], "spaces": [false], "norm_overrides": {}}
+{"text": "~10", "words": ["~10"], "spaces": [false], "norm_overrides": {}}
+{"text": "+42", "words": ["+42"], "spaces": [false], "norm_overrides": {}}
+{"text": "-17", "words": ["-17"], "spaces": [false], "norm_overrides": {}}
+{"text": "3+4=7", "words": ["3", "+", "4=7"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "1990s", "words": ["1990s"], "spaces": [false], "norm_overrides": {}}
+{"text": "0x1F", "words": ["0x1F"], "spaces": [false], "norm_overrides": {}}
+{"text": "5km", "words": ["5", "km"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "100%", "words": ["100", "%"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "$100", "words": ["$", "100"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "€50", "words": ["€", "50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "£3.50", "words": ["£", "3.50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¥2000", "words": ["¥", "2000"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₹500", "words": ["₹", "500"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₽400", "words": ["₽", "400"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5$6", "words": ["5$6"], "spaces": [false], "norm_overrides": {}}
+{"text": "$3.50,$4.20", "words": ["$", "3.50,$4.20"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "+1 (555) 123-4567", "words": ["+1", "(", "555", ")", "123", "-", "4567"], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "555-123-4567", "words": ["555", "-", "123", "-", "4567"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "(212) 555-0123", "words": ["(", "212", ")", "555", "-", "0123"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "https://www.example.com", "words": ["https://www.example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "http://example.com/path?q=1&r=2", "words": ["http://example.com/path?q=1&r=2"], "spaces": [false], "norm_overrides": {}}
+{"text": "https://example.com:8080/a/b?c=d#frag", "words": ["https://example.com:8080/a/b?c=d#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com", "words": ["example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.co", "words": ["example.co"], "spaces": [false], "norm_overrides": {}}
+{"text": "Example.COM", "words": ["Example", ".", "COM"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo-bar.example.co.uk", "words": ["foo-bar.example.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "www.example.com.", "words": ["www.example.com."], "spaces": [false], "norm_overrides": {}}
+{"text": "Visit https://example.com today", "words": ["Visit", "https://example.com", "today"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "http://user:pass@example.com:8080/x", "words": ["http://user:pass@example.com:8080/x"], "spaces": [false], "norm_overrides": {}}
+{"text": "ftp://files.example.org", "words": ["ftp://files.example.org"], "spaces": [false], "norm_overrides": {}}
+{"text": "mailto:someone@example.com", "words": ["mailto:someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "someone@example.com", "words": ["someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo@bar.co.uk", "words": ["foo@bar.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com/path#frag", "words": ["example.com/path#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com.", "words": ["example.com."], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com,", "words": ["example.com", ","], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a.io", "words": ["a.io"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.c", "words": ["example.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "see http://x.com.", "words": ["see", "http://x.com."], "spaces": [true, false], "norm_overrides": {}}
+{"text": "localhost:5000", "words": ["localhost:5000"], "spaces": [false], "norm_overrides": {}}
+{"text": "127.0.0.1:8080", "words": ["127.0.0.1:8080"], "spaces": [false], "norm_overrides": {}}
+{"text": "email me at foo.bar@example.com please", "words": ["email", "me", "at", "foo.bar@example.com", "please"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "FOO@BAR.COM", "words": ["FOO@BAR.COM"], "spaces": [false], "norm_overrides": {}}
+{"text": "a@b.c", "words": ["a@b.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "/usr/local/bin/python3", "words": ["/usr", "/", "local", "/", "bin", "/", "python3"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "C:\\Program Files\\App", "words": ["C:\\Program", "Files\\App"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "~/Documents/file.txt", "words": ["~/Documents", "/", "file.txt"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "path/to/file.py:42", "words": ["path", "/", "to", "/", "file.py:42"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "@user", "words": ["@user"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user_name", "words": ["@user_name"], "spaces": [false], "norm_overrides": {}}
+{"text": "hi @you!", "words": ["hi", "@you", "!"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "#blessed", "words": ["#", "blessed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "#NYC2024", "words": ["#", "NYC2024"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "@user.#mix", "words": ["@user.#mix"], "spaces": [false], "norm_overrides": {}}
+{"text": "real-time", "words": ["real", "-", "time"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "e-mail", "words": ["e", "-", "mail"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "mother-in-law", "words": ["mother", "-", "in", "-", "law"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "a--b", "words": ["a", "--", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a---b", "words": ["a", "---", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a-b-c-d", "words": ["a", "-", "b", "-", "c", "-", "d"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-start", "words": ["-start"], "spaces": [false], "norm_overrides": {}}
+{"text": "end-", "words": ["end-"], "spaces": [false], "norm_overrides": {}}
+{"text": "--", "words": ["--"], "spaces": [false], "norm_overrides": {}}
+{"text": "a - b", "words": ["a", "-", "b"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello—world", "words": ["hello", "—", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello — world", "words": ["hello", "—", "world"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello–world", "words": ["hello", "–", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "x—", "words": ["x—"], "spaces": [false], "norm_overrides": {}}
+{"text": "—x", "words": ["—", "x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "———", "words": ["—", "—", "—"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "wait…", "words": ["wait", "…"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "so……", "words": ["so", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "………", "words": ["…", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a…b", "words": ["a", "…", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "…a", "words": ["…", "a"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".....", "words": ["....."], "spaces": [false], "norm_overrides": {}}
+{"text": "..", "words": [".."], "spaces": [false], "norm_overrides": {}}
+{"text": "a..b", "words": ["a", "..", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a...b", "words": ["a", "...", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "end.", "words": ["end."], "spaces": [false], "norm_overrides": {}}
+{"text": ".start", "words": [".start"], "spaces": [false], "norm_overrides": {}}
+{"text": "He said \"hi\" there", "words": ["He", "said", "\"", "hi", "\"", "there"], "spaces": [true, true, false, false, true, false], "norm_overrides": {}}
+{"text": "It's 'so' \"quoted\"", "words": ["It's", "'", "so", "'", "\"", "quoted", "\""], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "''", "words": ["'", "'"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "\"'\"", "words": ["\"", "'", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "''x''", "words": ["'", "'", "x", "'", "'"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "\"a\"b\"c\"", "words": ["\"", "a\"b\"c", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "“curly”", "words": ["“", "curly", "”"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "„low“", "words": ["„", "low", "“"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«guillemet»", "words": ["«", "guillemet", "»"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "《corner》", "words": ["《", "corner", "》"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "「kagi」", "words": ["「", "kagi", "」"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(parenthetical)", "words": ["(", "parenthetical", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "[bracket]", "words": ["[", "bracket", "]"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "{brace}", "words": ["{", "brace", "}"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<angle>", "words": ["<", "angle", ">"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "f(x)", "words": ["f(x", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "array[0]", "words": ["array[0", "]"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "([]){}", "words": ["(", "[", "]", ")", "{", "}"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")(", "words": [")", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "}{", "words": ["}", "{"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "(unclosed", "words": ["(", "unclosed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "unclosed)", "words": ["unclosed", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "!!!", "words": ["!", "!", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "?!", "words": ["?", "!"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…?!", "words": ["…", "?", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«»", "words": ["«", "»"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~~~", "words": ["~~~"], "spaces": [false], "norm_overrides": {}}
+{"text": "-", "words": ["-"], "spaces": [false], "norm_overrides": {}}
+{"text": "___", "words": ["_", "_", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "###", "words": ["#", "#", "#"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(((", "words": ["(", "(", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",.;:", "words": [",", ".", ";", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "!?…", "words": ["!", "?", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "؟؟", "words": ["؟", "؟"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¡¿", "words": ["¡", "¿"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wait, what?!", "words": ["wait", ",", "what", "?", "!"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Stop!!! Now?", "words": ["Stop", "!", "!", "!", "Now", "?"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "(like this).", "words": ["(", "like", "this)."], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "a, b, c", "words": ["a", ",", "b", ",", "c"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one; two; three", "words": ["one", ";", "two", ";", "three"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one: two", "words": ["one", ":", "two"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "Hello?World", "words": ["Hello?World"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar", "words": ["foo", ",", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo;bar", "words": ["foo;bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo:bar", "words": ["foo", ":", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo!bar", "words": ["foo!bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo.bar", "words": ["foo.bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar,baz", "words": ["foo", ",", "bar", ",", "baz"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "A,B", "words": ["A", ",", "B"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":)", "words": [":", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ":-)", "words": [":", "-", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":( :)", "words": [":", "(", ":", ")"], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "xD", "words": ["xD"], "spaces": [false], "norm_overrides": {}}
+{"text": "XD", "words": ["XD"], "spaces": [false], "norm_overrides": {}}
+{"text": "<3", "words": ["<", "3"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "^_^", "words": ["^_^"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.O", "words": ["o", ".", "O"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "O.o", "words": ["O.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.0", "words": ["0.0"], "spaces": [false], "norm_overrides": {}}
+{"text": ";)", "words": [";", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "=D", "words": ["=", "D"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¯\\_(ツ)_/¯", "words": ["¯\\_(ツ)_/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.v", "words": ["v.v"], "spaces": [false], "norm_overrides": {}}
+{"text": "👋", "words": ["👋"], "spaces": [false], "norm_overrides": {}}
+{"text": "😀😀", "words": ["😀", "😀"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "❤️", "words": ["❤", "️"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "👨‍👩‍👧", "words": ["👨", "‍", "👩", "‍", "👧"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "你好世界", "words": ["你好世界"], "spaces": [false], "norm_overrides": {}}
+{"text": "中文和English混合", "words": ["中文和English混合"], "spaces": [false], "norm_overrides": {}}
+{"text": "這是測試。", "words": ["這是測試", "。"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "カタカナひらがな", "words": ["カタカナひらがな"], "spaces": [false], "norm_overrides": {}}
+{"text": "mixed中文text", "words": ["mixed中文text"], "spaces": [false], "norm_overrides": {}}
+{"text": "مرحبا بالعالم", "words": ["مرحبا", "بالعالم"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "العربية ٣ ٤", "words": ["العربية", "٣", "٤"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "עברית", "words": ["עברית"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ελληνικά", "words": ["Ελληνικά"], "spaces": [false], "norm_overrides": {}}
+{"text": "Русский текст", "words": ["Русский", "текст"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "_forum_user", "words": ["_", "forum_user"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "_spam_", "words": ["_", "spam", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "words": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "spaces": [false], "norm_overrides": {}}
+{"text": "xxxxxxxxxx…yyyyyyyyyy", "words": ["xxxxxxxxxx", "…", "yyyyyyyyyy"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂🙂🙂", "words": ["🙂", "🙂", "🙂"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello🙂world", "words": ["hello", "🙂", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂", "words": ["🙂"], "spaces": [false], "norm_overrides": {}}
+{"text": ".ق ", "words": [".ق"], "spaces": [true], "norm_overrides": {}}
+{"text": ".م", "words": [".م"], "spaces": [false], "norm_overrides": {}}
+{"text": "آبرویت", "words": ["آبروی", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آثارش", "words": ["آثار", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آدمهاست", "words": ["آدمها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آزادند", "words": ["آزاد", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آفریده‌اند", "words": ["آفریده‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آمریکاست", "words": ["آمریکا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آنست", "words": ["آن", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آن‌هاست", "words": ["آن‌ها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اجتماعی‌مان", "words": ["اجتماعی‌", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اجدادش", "words": ["اجداد", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اجراست", "words": ["اجرا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اخلاقشان", "words": ["اخلاق", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اذیتش", "words": ["اذیت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ارتباطش", "words": ["ارتباط", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ارزشهاست", "words": ["ارزشها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اره‌اش", "words": ["اره‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ازین", "words": ["از", "ین"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "استخوانند", "words": ["استخوان", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اسلامند", "words": ["اسلام", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اسلحه‌هایشان", "words": ["اسلحه‌های", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اسمش", "words": ["اسم", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اصلش", "words": ["اصل", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اعتقادند", "words": ["اعتقاد", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "افتراست", "words": ["افترا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اقوامش", "words": ["اقوام", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اموالش", "words": ["اموال", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "امیدواریم", "words": ["امیدوار", "یم"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "انتظارم", "words": ["انتظار", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اندرش", "words": ["اندر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "انگشتشان", "words": ["انگشت", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اهمیتشان", "words": ["اهمیت", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اوایلش", "words": ["اوایل", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اولش", "words": ["اول", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اولم", "words": ["اول", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ایتالیاست", "words": ["ایتالیا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اینجاست", "words": ["اینجا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ب.م", "words": ["ب.م"], "spaces": [false], "norm_overrides": {}}
+{"text": "بابات", "words": ["بابا", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بازیگرانش", "words": ["بازیگران", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بازیگرهایم", "words": ["بازیگرها", "یم"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بالاست", "words": ["بالا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بجاست", "words": ["بجا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بدش", "words": ["بد", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بدنم", "words": ["بدن", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بدین", "words": ["ب", "دین"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "برادرت", "words": ["برادر", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "برایت", "words": ["برای", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "برایش", "words": ["برای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "برایم", "words": ["برای", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "برخوردارند", "words": ["برخوردار", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "برهمش", "words": ["برهم", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "برگهایش", "words": ["برگها", "یش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بزرگش", "words": ["بزرگ", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بساطش", "words": ["بساط", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بعضیهایشان", "words": ["بعضیهای", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بقیه‌اش", "words": ["بقیه‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بناگوشش", "words": ["بناگوش", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بنظرم", "words": ["ب", "نظر", "م"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "بهترش", "words": ["بهتر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بهتری", "words": ["بهتر", "ی"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "به‌شان", "words": ["به‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بودنش", "words": ["بودن", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بوستانش", "words": ["بوستان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بچه‌اش", "words": ["بچه‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بچه‌هایش", "words": ["بچه‌های", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بیدارم", "words": ["بیدار", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بی‌اطلاعند", "words": ["بی‌اطلاع", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بی‌بهره‌اند", "words": ["بی‌بهره‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بی‌حسابش", "words": ["بی‌حساب", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تجربه‌هایم", "words": ["تجربه‌ها", "یم"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تحولند", "words": ["تحول", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ترا", "words": ["ت", "را"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ترکش", "words": ["ترک", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تشکیلاتی‌اش", "words": ["تشکیلاتی‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تلاششان", "words": ["تلاش", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تماشاگرش", "words": ["تماشاگر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تمامشان", "words": ["تمام", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تنمان", "words": ["تن", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "توانایی‌اش", "words": ["توانایی‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "توست", "words": ["تو", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "تیغه‌اش", "words": ["تیغه‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "جامعه‌اند", "words": ["جامعه‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "جایش", "words": ["جای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "جدیدش", "words": ["جدید", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "جلوست", "words": ["جلو", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "جمهوریست", "words": ["جمهوری", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "جنس‌اند", "words": ["جنس‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "جویش", "words": ["جوی", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حاضرم", "words": ["حاضر", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حالیست", "words": ["حالی", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حاکیست", "words": ["حاکی", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حرفتان", "words": ["حرف", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حرفشان", "words": ["حرف", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حرف‌های‌شان", "words": ["حرف‌های‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حریفانشان", "words": ["حریفان", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حمایتش", "words": ["حمایت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حواسش", "words": ["حواس", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حوصله‌مان", "words": ["حوصله‌", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "حکومتشان", "words": ["حکومت", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خاندانش", "words": ["خاندان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خانه‌شان", "words": ["خانه‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خانه‌هایشان", "words": ["خانه‌های", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خانواده‌اش", "words": ["خانواده‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خانواده‌شان", "words": ["خانواده‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خدایش", "words": ["خدا", "یش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خردسالش", "words": ["خردسال", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خسته‌ای", "words": ["خسته‌", "ای"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خوابمان", "words": ["خواب", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خواهرش", "words": ["خواهر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خودت", "words": ["خود", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خودش", "words": ["خود", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خودمان", "words": ["خود", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خوردنشان", "words": ["خوردن", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خوشوقتم", "words": ["خوشوقت", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خویش", "words": ["خوی", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خویشتنم", "words": ["خویشتن", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "خیسش", "words": ["خیس", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "داستانهایش", "words": ["داستانهای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دخیلند", "words": ["دخیل", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "درباره‌اش", "words": ["درباره‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دردشان", "words": ["درد", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "درش", "words": ["در", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "درین", "words": ["در", "ین"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دزدانش", "words": ["دزدان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دستش", "words": ["دست", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دستهایشان", "words": ["دستهای", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دشمنند", "words": ["دشمن", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دشمنیم", "words": ["دشمن", "یم"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دفنشان", "words": ["دفن", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دلش", "words": ["دل", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دلم", "words": ["دل", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دنبالش", "words": ["دنبال", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دهاتی‌هایش", "words": ["دهاتی‌های", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دهنش", "words": ["دهن", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دوروبریهاشان", "words": ["دوروبریها", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دوستانش", "words": ["دوستان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دوستت", "words": ["دوست", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دومش", "words": ["دوم", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دکورهایمان", "words": ["دکورهای", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دیرت", "words": ["دیر", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دینت", "words": ["دین", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دین‌شان", "words": ["دین‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دیوانه‌ای", "words": ["دیوانه‌", "ای"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "دیگرم", "words": ["دیگر", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ذهنش", "words": ["ذهن", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ذهنم", "words": ["ذهن", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "راهشان", "words": ["راه", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "رایانه‌هایشان", "words": ["رایانه‌های", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "رفتارش", "words": ["رفتار", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "رفتارمان", "words": ["رفتار", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "رفتارهایشان", "words": ["رفتارهای", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "رقیق‌ترش", "words": ["رقیق‌تر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "رهگشاست", "words": ["رهگشا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "روبروست", "words": ["روبرو", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "روحی‌اش", "words": ["روحی‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "روزه‌ست", "words": ["روزه‌", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "روشتان", "words": ["روش", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زبانش", "words": ["زبان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زدنهایشان", "words": ["زدنهای", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زشتش", "words": ["زشت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زلفش", "words": ["زلف", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زنبوری‌اش", "words": ["زنبوری‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زنده‌ام", "words": ["زنده‌", "ام"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زندگی‌اش", "words": ["زندگی‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زندگی‌شان", "words": ["زندگی‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زنند", "words": ["زن", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زیاده", "words": ["زیاد", "ه"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زیبایش", "words": ["زیبای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "زیربناست", "words": ["زیربنا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سؤالتان", "words": ["سؤال", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سابقه‌اش", "words": ["سابقه‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ساده‌اش", "words": ["ساده‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سازمانش", "words": ["سازمان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سالته", "words": ["سال", "ت", "ه"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "سالش", "words": ["سال", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ساله‌اش", "words": ["ساله‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ساکنند", "words": ["ساکن", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سبیل‌مان", "words": ["سبیل‌", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سخنانش", "words": ["سخنان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سخنتان", "words": ["سخن", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سخنم", "words": ["سخن", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سرزمینشان", "words": ["سرزمین", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سرمایه‌دارهاست", "words": ["سرمایه‌دارها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سرنوشتشان", "words": ["سرنوشت", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سرچشمه‌اش", "words": ["سرچشمه‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سنش", "words": ["سن", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "سیاسیشان", "words": ["سیاسی", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شاخه‌هایشان", "words": ["شاخه‌های", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شانه‌هایش", "words": ["شانه‌های", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شاهکارهایش", "words": ["شاهکارهای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شدنشان", "words": ["شدن", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شعارهاشان", "words": ["شعارها", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شغلش", "words": ["شغل", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شماست", "words": ["شما", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شنیدنش", "words": ["شنیدن", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شومت", "words": ["شوم", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "شیطان‌اند", "words": ["شیطان‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "صاحبش", "words": ["صاحب", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "صدایش", "words": ["صدای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "صندوق‌هاست", "words": ["صندوق‌ها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "صورتش", "words": ["صورت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ضمیرش", "words": ["ضمیر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "طلسمش", "words": ["طلسم", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عاشوراست", "words": ["عاشورا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عزیزانتان", "words": ["عزیزان", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عزیزش", "words": ["عزیز", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عقبیم", "words": ["عقب", "یم"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "علمیمان", "words": ["علمی", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عمرشان", "words": ["عمر", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عملی‌اند", "words": ["عملی‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عمویش", "words": ["عموی", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عواملش", "words": ["عوامل", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "عوضشان", "words": ["عوض", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "غریبه‌اند", "words": ["غریبه‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "غلطهاست", "words": ["غلطها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "فردی‌اند", "words": ["فردی‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "فرزندش", "words": ["فرزند", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "فرهنگی‌مان", "words": ["فرهنگی‌", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "فضایی‌شان", "words": ["فضایی‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "فوری‌شان", "words": ["فوری‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قائلند", "words": ["قائل", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قادرند", "words": ["قادر", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قبلند", "words": ["قبل", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قبلی‌مان", "words": ["قبلی‌", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قدمش", "words": ["قدم", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قضایاست", "words": ["قضایا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قهرمانهایشان", "words": ["قهرمانهای", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "قومت", "words": ["قوم", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مأموریتش", "words": ["مأموریت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مأموریت‌اند", "words": ["مأموریت‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مادرت", "words": ["مادر", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مادرم", "words": ["مادر", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ماست", "words": ["ما", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ماهیتش", "words": ["ماهیت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مجازاتش", "words": ["مجازات", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "محتاجند", "words": ["محتاج", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "محلش", "words": ["محل", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مخدرش", "words": ["مخدر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مدرسه‌ات", "words": ["مدرسه", "‌ات"], "spaces": [false, false], "norm_overrides": {"1": "ات"}}
+{"text": "مدیرانش", "words": ["مدیران", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مذهبی‌اند", "words": ["مذهبی‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مرادت", "words": ["مراد", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مردمند", "words": ["مردم", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مرزشان", "words": ["مرز", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مزدورش", "words": ["مزدور", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مسائلش", "words": ["مسائل", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مسلمانم", "words": ["مسلمان", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مشتریانش", "words": ["مشتریان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مشخصند", "words": ["مشخص", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مشغولیم", "words": ["مشغول", "یم"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مشکلاتشان", "words": ["مشکلات", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مشکلم", "words": ["مشکل", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "معامله‌مان", "words": ["معامله‌", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "معتقدند", "words": ["معتقد", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "معرفی‌اش", "words": ["معرفی‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "معضلاتمان", "words": ["معضلات", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "معنایش", "words": ["معنای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مفیدند", "words": ["مفید", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مقاله‌اش", "words": ["مقاله‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مقرش", "words": ["مقر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مقصرند", "words": ["مقصر", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ملاقاتهایش", "words": ["ملاقاتهای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ممیزیهاست", "words": ["ممیزیها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "منی", "words": ["من", "ی"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مهربانش", "words": ["مهربان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مواجهند", "words": ["مواجه", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مواخذه‌ات", "words": ["مواخذه", "‌ات"], "spaces": [false, false], "norm_overrides": {"1": "ات"}}
+{"text": "مواضعمان", "words": ["مواضع", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "موجوداتش", "words": ["موجودات", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "موردش", "words": ["مورد", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "موظفند", "words": ["موظف", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "موهایش", "words": ["موهای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "مویم", "words": ["مو", "یم"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "ناراحتیش", "words": ["ناراحتی", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نارواست", "words": ["ناروا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نامش", "words": ["نام", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نامم", "words": ["نام", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نامه‌ام", "words": ["نامه‌", "ام"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نخست‌وزیری‌اش", "words": ["نخست‌وزیری‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نشانم", "words": ["نشان", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نظرتان", "words": ["نظر", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نظرشان", "words": ["نظر", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نظرهایشان", "words": ["نظرهای", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نفرند", "words": ["نفر", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نقطه‌نظراتتان", "words": ["نقطه‌نظرات", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نمایندگی‌شان", "words": ["نمایندگی‌", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نمی‌پذیرندش", "words": ["نمی‌پذیرند", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نوشته‌هایشان", "words": ["نوشته‌های", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نکردنشان", "words": ["نکردن", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نگاهش", "words": ["نگاه", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نگرانم", "words": ["نگران", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "نیازمندند", "words": ["نیازمند", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "همانست", "words": ["همان", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "همسرتان", "words": ["همسر", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "همسرم", "words": ["همسر", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "همه‌اش", "words": ["همه‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "همکارانش", "words": ["همکاران", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "هنرش", "words": ["هنر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "هویتش", "words": ["هویت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "واقفند", "words": ["واقف", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "وجدان‌تان", "words": ["وجدان‌", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "وطنم", "words": ["وطن", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "وقتمان", "words": ["وقت", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پایانش", "words": ["پایان", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پایین‌ترند", "words": ["پایین‌تر", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پدرش", "words": ["پدر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پدرم", "words": ["پدر", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پروردگارت", "words": ["پروردگار", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پسرش", "words": ["پسر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پسر‌عمویت", "words": ["پسر‌عموی", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پشتش", "words": ["پشت", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پولش", "words": ["پول", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پیامبرش", "words": ["پیامبر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پیامش", "words": ["پیام", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پیراهنش", "words": ["پیراهن", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پیشانی‌اش", "words": ["پیشانی‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "پیوندشان", "words": ["پیوند", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "چت", "words": ["چ", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "چرخ‌هایش", "words": ["چرخ‌های", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "چشمهایش", "words": ["چشمهای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "چمنم", "words": ["چمن", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "چکاره‌اند", "words": ["چکاره‌", "اند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "چیزهایش", "words": ["چیزهای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "چیست", "words": ["چی", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کارشان", "words": ["کار", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کارند", "words": ["کار", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کافیست", "words": ["کافی", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کتابش", "words": ["کتاب", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کجاست", "words": ["کجا", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کدورتهایشان", "words": ["کدورتهای", "شان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کرم‌خورده‌اش", "words": ["کرم‌خورده‌", "اش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کشورش", "words": ["کشور", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کشورمان", "words": ["کشور", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کلیشه‌هاست", "words": ["کلیشه‌ها", "ست"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کمتره", "words": ["کمتر", "ه"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کنارش", "words": ["کنار", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کوچکش", "words": ["کوچک", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "کیفش", "words": ["کیف", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گرانقدرش", "words": ["گرانقدر", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گردنتان", "words": ["گردن", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گرفتارند", "words": ["گرفتار", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گروهند", "words": ["گروه", "ند"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گریمش", "words": ["گریم", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گلهایش", "words": ["گلهای", "ش"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گناهت", "words": ["گناه", "ت"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "گوشم", "words": ["گوش", "م"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "یادتان", "words": ["یاد", "تان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "یادمان", "words": ["یاد", "مان"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "آخرین آقای آمد آمده آمده‌است آن آنان", "words": ["آخرین", "آقای", "آمد", "آمده", "آمده‌است", "آن", "آنان"], "spaces": [true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "آنجا آنها آنچه آنکه آورد آوری آیا.", "words": ["آنجا", "آنها", "آنچه", "آنکه", "آورد", "آوری", "آیا", "."], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "ابتدا اثر اجرا اخیر از است اش!", "words": ["ابتدا", "اثر", "اجرا", "اخیر", "از", "است", "اش", "!"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "اغلب افراد افرادی افزود البته اما امر?", "words": ["اغلب", "افراد", "افرادی", "افزود", "البته", "اما", "امر", "?"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "امکان اند او اول اولین اکنون اگر …", "words": ["امکان", "اند", "او", "اول", "اولین", "اکنون", "اگر", "…"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "ایشان این اینجا اینکه با بار باره «", "words": ["ایشان", "این", "اینجا", "اینکه", "با", "بار", "باره", "«"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "باز باشد باشند باعث بالا باید بخش»", "words": ["باز", "باشد", "باشند", "باعث", "بالا", "باید", "بخش", "»"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "بخشی بدون بر برابر براساس برای برخی;", "words": ["بخشی", "بدون", "بر", "برابر", "براساس", "برای", "برخی", ";"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "بیست ده سی ششصد صد", "words": ["بیست", "ده", "سی", "ششصد", "صد"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+بیلیارد", "words": ["+", "بیلیارد"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "بیلیون,000", "words": ["بیلیون,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "تریلیارد-دویست-شانزده", "words": ["تریلیارد", "-", "دویست", "-", "شانزده"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "تریلیون سه شش شیشصد نه", "words": ["تریلیون", "سه", "شش", "شیشصد", "نه"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+ده", "words": ["+", "ده"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "اول اولین بیستم بیستمین بیست‌ام بیست‌امین بیلیاردم بیلیاردمین", "words": ["اول", "اولین", "بیستم", "بیستمین", "بیست‌ام", "بیست‌امین", "بیلیاردم", "بیلیاردمین"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "اول, اولین.", "words": ["اول", ",", "اولین", "."], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "—: :xنفرند تشنه‌ت..,\t]D))", "words": ["—", ":", ":", "xنفرند", "تشنه‌", "ت", "..", ",", "\t", "]", "D", ")", ")"], "spaces": [false, true, false, true, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "<1باره\t\nبندی(بندیD))", "words": ["<", "1باره", "\t\n", "بندی(بندیD", ")", ")"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "x- حدود- ):‘: DDبعد'باباتx ^(افزود) ", "words": ["x-", "حدود-", ")", ":", "‘", ":", " ", "DDبعد'باباتx", "^(افزود", ")"], "spaces": [true, true, false, false, false, false, false, true, false, true], "norm_overrides": {}}
+{"text": ".    、\n ", "words": [".", "   ", "、", "\n "], "spaces": [true, false, false, false], "norm_overrides": {}}
+{"text": "  ,کیفش,مجبورند   دنباله‌اش(", "words": ["  ", ",", "کیفش", ",", "مجبورند", "  ", "دنباله‌", "اش", "("], "spaces": [false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "&\tx  1)\n) \n-')", "words": ["&", "\t", "x", " ", "1", ")", "\n", ")", " \n", "-", "'", ")"], "spaces": [false, false, true, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "。1 1  1:خودمان1مسئولیتش(آمد-;\t\t\t", "words": ["。", "1", "1", " ", "1", ":", "خودمان1مسئولیتش(آمد-", ";", "\t\t\t"], "spaces": [false, true, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "x1 ).بودند…\tپدرم:?1\tآنان…\t", "words": ["x1", ")", ".بودند", "…", "\t", "پدرم:?1", "\t", "آنان", "…", "\t"], "spaces": [true, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "x…تحولند…تعیینD", "words": ["x", "…", "تحولند", "…", "تعیینD"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": " (.ق بازی‌اش(_Dx: بنابراین' (:دومش(\t", "words": [" ", "(", ".ق", "بازی‌اش(_Dx", ":", "بنابراین", "'", "(", ":", "دوم", "ش", "(", "\t"], "spaces": [false, false, true, false, true, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "}. آنچه.پدرم ", "words": ["}", ".", " ", "آنچه.پدرم"], "spaces": [false, false, false, true], "norm_overrides": {}}
+{"text": "بی‌تفاوتندxبودند,+   -)\nناراحتیش\n", "words": ["بی‌تفاوتندxبودند,+", "  ", "-", ")", "\n", "ناراحتی", "ش", "\n"], "spaces": [true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "[   جمعی1»\nحیفم\nمشتریانش1\nبعدxمسئولیتش…", "words": ["[", "  ", "جمعی1", "»", "\n", "حیف", "م", "\n", "مشتریانش1", "\n", "بعدxمسئولیتش", "…"], "spaces": [true, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "'- ¿  مقصرند,آخرین\t\nساعتم1", "words": ["'", "-", "¿", " ", "مقصرند", ",", "آخرین", "\t\n", "ساعتم1"], "spaces": [false, true, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "* =):\tیادمان\n…'سخنانش-مردمند: ", "words": ["*", "=", ")", ":", "\t", "یاد", "مان", "\n", "…", "'", "سخنانش", "-", "مردمند", ":"], "spaces": [true, false, false, false, false, false, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "<…انتخابهایم1گردنش.برای'^D", "words": ["<", "…", "انتخابهایم1گردنش", ".", "برای'^D"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "|…(1,D)\tبیدارم,خوب ", "words": ["|", "…", "(1,D", ")", "\t", "بیدارم", ",", "خوب"], "spaces": [false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "امر\t D.D.مشتریانش\t  اولین  »…“حاضرم(", "words": ["امر", "\t ", "D.D.مشتریانش", "\t  ", "اولین", " ", "»", "…", "“", "حاضر", "م", "("], "spaces": [false, false, false, false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "سخنانش' .x,.باشد,؟…  ", "words": ["سخنان", "ش", "'", ".x,", ".", "باشد", ",", "؟", "…", " "], "spaces": [false, false, true, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "بروز(!xآثارش: :)\n[D { بسیاری  حیفم  ", "words": ["بروز(!xآثارش", ":", ":", ")", "\n", "[", "D", "{", "بسیاری", " ", "حیف", "م", " "], "spaces": [false, true, false, false, false, false, true, true, true, false, false, true, false], "norm_overrides": {}}
+{"text": ".\nهمسرش,x'\nxبرابرش حدود…ازین… نامشان  ", "words": [".", "\n", "همسرش", ",", "x", "'", "\n", "xبرابرش", "حدود", "…", "ازین", "…", "نام", "شان", " "], "spaces": [false, false, false, false, false, false, false, true, false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "خوب آنچه'", "words": ["خوب", "آنچه", "'"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "بود\tبعد:.-جاری…به‌شان &1", "words": ["بود", "\t", "بعد:.-جاری", "…", "به‌شان", "&", "1"], "spaces": [false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "بیرون   باعث… ", "words": ["بیرون", "  ", "باعث", "…"], "spaces": [true, false, false, true], "norm_overrides": {}}
+{"text": "=ابتداx» \n(-D  بروز ", "words": ["=", "ابتداx", "»", "\n", "(", "-D", " ", "بروز"], "spaces": [false, false, true, false, false, true, false, true], "norm_overrides": {}}
+{"text": "\t\n  :}…  ) ؟   چیزهاست'\t", "words": ["\t\n  ", ":", "}", "…", " ", ")", "؟", "  ", "چیزها", "ست", "'", "\t"], "spaces": [false, false, false, true, false, true, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "کتابخانه‌اشxبهتر…سرنوشتشان1داراست1ازین   تشنه‌ت:اطاقش جمع) ", "words": ["کتابخانه‌اشxبهتر", "…", "سرنوشتشان1داراست1ازین", "  ", "تشنه‌ت", ":", "اطاقش", "جمع", ")"], "spaces": [false, false, true, false, false, false, true, false, true], "norm_overrides": {}}
+{"text": ":(\t; ", "words": [":", "(", "\t", ";"], "spaces": [false, false, false, true], "norm_overrides": {}}
+{"text": "<\nxx", "words": ["<", "\n", "xx"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "جز1پژوهش‌هایش-\")فوری‌شان\t,-    , …(کارشان-\n", "words": ["جز1پژوهش‌هایش-\")فوری‌شان", "\t", ",", "-", "   ", ",", "…", "(", "کارشان-", "\n"], "spaces": [false, false, false, true, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "بعضی‌شان,1' ।:تا'  ", "words": ["بعضی‌شان,1", "'", "।", ":", "تا", "'", " "], "spaces": [false, true, false, false, false, true, false], "norm_overrides": {}}
+{"text": "تشنه‌ت)\nخاص-“(", "words": ["تشنه‌", "ت", ")", "\n", "خاص-", "“", "("], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "/…,\t", "words": ["/", "…", ",", "\t"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "اینD,\t,Dافراد\n", "words": ["اینD", ",", "\t", ",", "Dافراد", "\n"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "  بیدارم-پژوهش‌هایش…<,?x\"\t{D+  ", "words": ["  ", "بیدارم", "-", "پژوهش‌هایش", "…", "<,?x", "\"", "\t", "{", "D+", " "], "spaces": [false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "—1جنسش'بالا\nآقای.", "words": ["—", "1جنسش'بالا", "\n", "آقای", "."], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "مأموریت‌اند)ساکتند نفرندxحد: کردنش…همکارانش\nجدید(…(", "words": ["مأموریت‌اند)ساکتند", "نفرندxحد", ":", "کردنش", "…", "همکارانش", "\n", "جدید", "(", "…", "("], "spaces": [true, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "آنست-دوروبریهاشان.\nحرف‌های‌شان1,  ,.x\t بیشتر.یادمان(", "words": ["آنست", "-", "دوروبریهاشان", ".", "\n", "حرف‌های‌شان1", ",", " ", ",", ".x", "\t ", "بیشتر.یادمان", "("], "spaces": [false, false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "ماست-|'\n(  اخیر. ", "words": ["ماست-|", "'", "\n", "(", " ", "اخیر", "."], "spaces": [false, false, false, true, false, false, true], "norm_overrides": {}}
+{"text": " 1به‌شان تماشاگرشx  xنمونه‌اش(\t", "words": [" ", "1به‌شان", "تماشاگرشx", " ", "xنمونه‌اش", "(", "\t"], "spaces": [false, true, true, false, false, false, false], "norm_overrides": {}}
+{"text": ".)رایانه‌هایشان,D…, _xD-  , باعثD", "words": [".)رایانه‌هایشان", ",", "D", "…", ",", "_", "xD-", " ", ",", "باعثD"], "spaces": [false, false, false, false, true, false, true, false, true, false], "norm_overrides": {}}
+{"text": "نامشان\t اطاقش'اجدادت.- خانه‌هایشانDانگشتشان…", "words": ["نام", "شان", "\t ", "اطاقش'اجدادت.-", "خانه‌هایشانDانگشتشان", "…"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": ")-بروز1\nساعتم(\n)).ق )", "words": [")", "-بروز1", "\n", "ساعت", "م", "(", "\n", ")", ")", ".ق", ")"], "spaces": [false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "  \t&'\nآمد( ^(آنها(بسیار…", "words": ["  \t", "&", "'", "\n", "آمد", "(", "^(آنها(بسیار", "…"], "spaces": [false, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "].  اما-", "words": ["]", ".", " ", "اما-"], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "\n'اگر(زلفش \nتماشاگرشDتمام1?.", "words": ["\n", "'", "اگر(زلفش", "\n", "تماشاگرشDتمام1?."], "spaces": [false, false, true, false, false], "norm_overrides": {}}
+{"text": "()زلفش ,  ..\n…\nآثارش\t\tحالا\t–(", "words": ["(", ")", "زلف", "ش", ",", " ", "..", "\n", "…", "\n", "آثار", "ش", "\t\t", "حالا", "\t", "–", "("], "spaces": [false, false, false, true, true, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "؟دشمنیشانxوطنم   زنند)وطنم.……", "words": ["؟", "دشمنیشانxوطنم", "  ", "زنند)وطنم", ".", "……"], "spaces": [false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "جاری(\nکارشان   پیراهنش", "words": ["جاری", "(", "\n", "کار", "شان", "  ", "پیراهن", "ش"], "spaces": [false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "خطر   ) بی-  برخی…", "words": ["خطر", "  ", ")", " ", "بی-", " ", "برخی", "…"], "spaces": [true, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "1 بعضی, بیاناثر-।'\n\t\t！,\t", "words": ["1", "بعضی", ",", "بیاناثر-", "।", "'", "\n\t\t", "！", ",", "\t"], "spaces": [true, false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "بدونx:…  »1حالا:、D\tD¿\nبرنامه‌سازهاستx\t", "words": ["بدونx", ":", "…", " ", "»", "1حالا", ":", "、D", "\t", "D", "¿", "\n", "برنامه‌سازهاستx", "\t"], "spaces": [false, false, true, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "!-#Dآیا1با همسرش  بیشتری\t", "words": ["!", "-#Dآیا1با", "همسر", "ش", " ", "بیشتری", "\t"], "spaces": [false, true, false, true, false, false, false], "norm_overrides": {}}
+{"text": "!)آمده)     ", "words": ["!", ")", "آمده", ")", "    "], "spaces": [false, false, false, true, false], "norm_overrides": {}}
+{"text": "پیراهنش\t“'کمکم)-'", "words": ["پیراهن", "ش", "\t", "“", "'", "کمکم)-", "'"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "   بویش  \t) :D\t", "words": ["   ", "بو", "یش", " \t", ")", ":", "D", "\t"], "spaces": [false, false, true, false, true, false, false, false], "norm_overrides": {}}
+{"text": "زحماتشان-جدیدش) ''خطر\n ", "words": ["زحماتشان", "-", "جدیدش", ")", "'", "'", "خطر", "\n "], "spaces": [false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "جز-%…مشتریانش'¿:خصوصx جاری ‘\t,حیفم)", "words": ["جز-%", "…", "مشتریانش'¿:خصوصx", " ", "جاری", "‘", "\t", ",", "حیف", "م", ")"], "spaces": [false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")\t/'…)", "words": [")", "\t", "/", "'", "…", ")"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "بلکه)?\n …-انگشتشان.~\t((\tمقصرند:((\n", "words": ["بلکه", ")", "?", "\n ", "…", "-انگشتشان.~", "\t", "(", "(", "\t", "مقصر", "ند", ":", "(", "(", "\n"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "نمونه‌اشDآمده‌استسپاهشDنفرندD……خداست(‘1.", "words": ["نمونه‌اشDآمده‌استسپاهشDنفرندD", "…", "…", "خداست(‘1."], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": ".-  ابتدا \\.", "words": [".-", " ", "ابتدا", "\\."], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": "مدیونمx\nدرون‌شان,.'।:'.", "words": ["مدیونمx", "\n", "درون‌شان,", ".", "'।:'."], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "بدشxبر.دلشD ", "words": ["بدشxبر", ".", "دلشD"], "spaces": [false, false, true], "norm_overrides": {}}
+{"text": "باعث' D", "words": ["باعث", "'", "D"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "آیا1آسیب‌پذیرندxاست-پیراهنشxبر,اخیر…(:همکارانش)_…", "words": ["آیا1آسیب‌پذیرندxاست", "-", "پیراهنشxبر", ",", "اخیر", "…", "(:همکارانش", ")", "_", "…"], "spaces": [false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "بودهx:.", "words": ["بودهx:."], "spaces": [false], "norm_overrides": {}}
+{"text": "عبارتند''بخش..ق .ابتدا.\tدنباله‌اش:", "words": ["عبارتند''بخش", "..", "ق", ".ابتدا", ".", "\t", "دنباله‌", "اش", ":"], "spaces": [false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ".  آمده‌است  بازی‌اش\tحد.:  {,", "words": [".", " ", "آمده‌است", " ", "بازی‌", "اش", "\t", "حد", ".", ":", " ", "{", ","], "spaces": [true, false, true, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "\n _Dبار  x,}'باید  \tانگشتشان) اینجاx 1…", "words": ["\n ", "_", "Dبار", " ", "x,}'باید", " \t", "انگشت", "شان", ")", " ", "اینجاx", "1", "…"], "spaces": [false, false, true, false, true, false, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "نامشان1عبارتند-خودمانx 1  :1فرم‌هایش);.1(\n", "words": ["نامشان1عبارتند", "-", "خودمانx", "1", " ", ":", "1فرم‌هایش);.1", "(", "\n"], "spaces": [false, false, true, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "D …او\t…-", "words": ["D", "…", "او", "\t", "…", "-"], "spaces": [true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "x-…(اجرا. ", "words": ["x-", "…", "(اجرا", "."], "spaces": [false, false, false, true], "norm_overrides": {}}
+{"text": "مشهورش,بدون  ", "words": ["مشهورش", ",", "بدون", " "], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": ":   اول\t。Dپدرم1اینکه\t  -جدی.", "words": [":", "  ", "اول", "\t", "。", "Dپدرم1اینکه", "\t  ", "-جدی", "."], "spaces": [true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":-)’-,।- ماست,", "words": [":", "-)’-,।-", "ما", "ست", ","], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "'D\n؟',…'.D\n\t", "words": ["'", "D", "\n", "؟", "'", ",", "…", "'", ".D", "\n\t"], "spaces": [false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "=(  '\tحالا)|- نخست‌وزیری‌اشDخصوصxداراست)فرم‌هایش(  ", "words": ["=", "(", " ", "'", "\t", "حالا)|-", "نخست‌وزیری‌اشDخصوصxداراست)فرم‌هایش", "(", " "], "spaces": [false, true, false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "…\t  عملش(x'،1  بلکه-  سابقه‌اش'   ", "words": ["…", "\t  ", "عملش(x'،1", " ", "بلکه-", " ", "سابقه‌", "اش", "'", "  "], "spaces": [false, false, true, false, true, false, false, false, true, false], "norm_overrides": {}}
+{"text": "(|x 'جدی   ", "words": ["(", "|x", "'", "جدی", "  "], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "وطنم,دوروبریهاشان'D   خواهد‌شدD", "words": ["وطنم", ",", "دوروبریهاشان'D", "  ", "خواهد‌شدD"], "spaces": [false, false, true, false, false], "norm_overrides": {}}
+{"text": "1-'  ^:(-,x", "words": ["1-", "'", " ", "^:(-,x"], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "\n…مشتریانش-D~,چاپش…غلطهاست(جمع1سخنانش… . ", "words": ["\n", "…", "مشتریانش", "-", "D~,چاپش", "…", "غلطهاست(جمع1سخنانش", "…", " ", ".", " "], "spaces": [false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "|(\tوابسته‌اند.گردنش)  غلطهاست\tباشد\nتبدیل1عواملش.داراست\t 1D", "words": ["|", "(", "\t", "وابسته‌اند.گردنش", ")", " ", "غلطها", "ست", "\t", "باشد", "\n", "تبدیل1عواملش.داراست", "\t ", "1D"], "spaces": [false, false, false, false, true, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "بعد\tالبته:فرم‌هایش-خطر ", "words": ["بعد", "\t", "البته", ":", "فرم‌هایش", "-", "خطر"], "spaces": [false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": ".,باید)نامشان\n«xازین ", "words": [".,باید)نامشان", "\n", "«", "xازین"], "spaces": [false, false, false, true], "norm_overrides": {}}
+{"text": "بندی(برابرD\tدلش  ", "words": ["بندی(برابرD", "\t", "دل", "ش", " "], "spaces": [false, false, false, true, false], "norm_overrides": {}}
+{"text": "خصوصDالبته.آنها.\n/  پسرعمویشDتوانایی‌اش\t مشهورش    ,", "words": ["خصوصDالبته.آنها", ".", "\n", "/", " ", "پسرعمویشDتوانایی‌اش", "\t ", "مشهور", "ش", "   ", ","], "spaces": [false, false, false, true, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "پایش…شیطان‌اندxنظرش…\n.…(--\t।…", "words": ["پایش", "…", "شیطان‌اندxنظرش", "…", "\n", ".", "…", "(--", "\t", "।", "…"], "spaces": [false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "جای\nحاضرم.…(  دیوانه‌ای…،…", "words": ["جای", "\n", "حاضر", "م", ".", "…", "(", " ", "دیوانه‌", "ای", "…", "،", "…"], "spaces": [false, false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "همسرشاجدادت بی‌تفاوتند،1بیش\tکارشان-…… –", "words": ["همسرشاجدادت", "بی‌تفاوتند،1بیش", "\t", "کارشان-", "……", "–"], "spaces": [true, false, false, false, true, false], "norm_overrides": {}}
+{"text": "\\.جاD", "words": ["\\.جاD"], "spaces": [false], "norm_overrides": {}}
+{"text": "xD&D", "words": ["xD&D"], "spaces": [false], "norm_overrides": {}}
+{"text": "D,ناراحتیشDخواهد‌بود…", "words": ["D", ",", "ناراحتیشDخواهد‌بود", "…"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "<…دستش1", "words": ["<", "…", "دستش1"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "|D::\n  <)حالی…آنست'", "words": ["|D", ":", ":", "\n  ", "<", ")", "حالی", "…", "آنست", "'"], "spaces": [false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "خودمان   بهت1x':\t)x\nبرای\t حتیD~ ", "words": ["خود", "مان", "  ", "بهت1x", "'", ":", "\t", ")", "x", "\n", "برای", "\t ", "حتیD~"], "spaces": [false, true, false, false, false, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "بیشتر,بی,+x =.।(برداری, ", "words": ["بیشتر", ",", "بی,+x", " ", "=", ".।(برداری", ","], "spaces": [false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "(\t\t_  کیفش,موافقند1", "words": ["(", "\t\t", "_", " ", "کیفش", ",", "موافقند1"], "spaces": [false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "@)اینجاx '(*- حرامزادگی‌اش-کمکم …,وابسته‌اند1", "words": ["@)اینجاx", "'", "(", "*", "-", " ", "حرامزادگی‌اش", "-", "کمکم", " ", "…", ",", "وابسته‌اند1"], "spaces": [true, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}

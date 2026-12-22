@@ -1,0 +1,655 @@
+{"text": "", "words": [], "spaces": [], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "  ", "words": ["  "], "spaces": [false], "norm_overrides": {}}
+{"text": "\n", "words": ["\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\t", "words": ["\t"], "spaces": [false], "norm_overrides": {}}
+{"text": " \n\t ", "words": [" \n\t "], "spaces": [false], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {"0": "  "}}
+{"text": "　", "words": ["　"], "spaces": [false], "norm_overrides": {}}
+{"text": "a  b", "words": ["a", " ", "b"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "a\t\tb", "words": ["a", "\t\t", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a b", "words": ["a", " ", "b"], "spaces": [false, false, false], "norm_overrides": {"1": "  "}}
+{"text": "  tight space", "words": ["  ", "tight", " ", "space"], "spaces": [false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "a\nb c\n\nd", "words": ["a", "\n", "b", "c", "\n\n", "d"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "line1\r\nline2", "words": ["line1", "\r\n", "line2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "trailing space ", "words": ["trailing", "space"], "spaces": [true, true], "norm_overrides": {}}
+{"text": " leading space", "words": [" ", "leading", "space"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "both  ends  ", "words": ["both", " ", "ends", " "], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": " \t\n mixed ws ", "words": [" \t\n ", "mixed", "ws"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "a\u001cb", "words": ["a", "\u001c", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\u001c\u001d\u001e\u001f", "words": ["\u001c\u001d\u001e\u001f"], "spaces": [false], "norm_overrides": {}}
+{"text": "ab", "words": ["a", "", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a​b", "words": ["a​b"], "spaces": [false], "norm_overrides": {}}
+{"text": "3.14", "words": ["3.14"], "spaces": [false], "norm_overrides": {}}
+{"text": "3,000", "words": ["3,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "1.2.3.4", "words": ["1.2.3.4"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30", "words": ["10:30"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30:45", "words": ["10:30:45"], "spaces": [false], "norm_overrides": {}}
+{"text": "1/2", "words": ["1/2"], "spaces": [false], "norm_overrides": {}}
+{"text": "3/4 cup", "words": ["3/4", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "½ cup", "words": ["½", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "±5", "words": ["±5"], "spaces": [false], "norm_overrides": {}}
+{"text": "~10", "words": ["~10"], "spaces": [false], "norm_overrides": {}}
+{"text": "+42", "words": ["+42"], "spaces": [false], "norm_overrides": {}}
+{"text": "-17", "words": ["-17"], "spaces": [false], "norm_overrides": {}}
+{"text": "3+4=7", "words": ["3", "+", "4=7"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "1990s", "words": ["1990s"], "spaces": [false], "norm_overrides": {}}
+{"text": "0x1F", "words": ["0x1F"], "spaces": [false], "norm_overrides": {}}
+{"text": "5km", "words": ["5", "km"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "100%", "words": ["100", "%"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "$100", "words": ["$", "100"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "€50", "words": ["€", "50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "£3.50", "words": ["£", "3.50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¥2000", "words": ["¥", "2000"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₹500", "words": ["₹", "500"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₽400", "words": ["₽", "400"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5$6", "words": ["5$6"], "spaces": [false], "norm_overrides": {}}
+{"text": "$3.50,$4.20", "words": ["$", "3.50,$4.20"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "+1 (555) 123-4567", "words": ["+1", "(", "555", ")", "123", "-", "4567"], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "555-123-4567", "words": ["555", "-", "123", "-", "4567"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "(212) 555-0123", "words": ["(", "212", ")", "555", "-", "0123"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "https://www.example.com", "words": ["https://www.example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "http://example.com/path?q=1&r=2", "words": ["http://example.com/path?q=1&r=2"], "spaces": [false], "norm_overrides": {}}
+{"text": "https://example.com:8080/a/b?c=d#frag", "words": ["https://example.com:8080/a/b?c=d#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com", "words": ["example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.co", "words": ["example.co"], "spaces": [false], "norm_overrides": {}}
+{"text": "Example.COM", "words": ["Example", ".", "COM"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo-bar.example.co.uk", "words": ["foo-bar.example.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "www.example.com.", "words": ["www.example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Visit https://example.com today", "words": ["Visit", "https://example.com", "today"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "http://user:pass@example.com:8080/x", "words": ["http://user:pass@example.com:8080/x"], "spaces": [false], "norm_overrides": {}}
+{"text": "ftp://files.example.org", "words": ["ftp://files.example.org"], "spaces": [false], "norm_overrides": {}}
+{"text": "mailto:someone@example.com", "words": ["mailto:someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "someone@example.com", "words": ["someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo@bar.co.uk", "words": ["foo@bar.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com/path#frag", "words": ["example.com/path#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com.", "words": ["example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "example.com,", "words": ["example.com", ","], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a.io", "words": ["a.io"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.c", "words": ["example.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "see http://x.com.", "words": ["see", "http://x.com", "."], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "localhost:5000", "words": ["localhost:5000"], "spaces": [false], "norm_overrides": {}}
+{"text": "127.0.0.1:8080", "words": ["127.0.0.1:8080"], "spaces": [false], "norm_overrides": {}}
+{"text": "email me at foo.bar@example.com please", "words": ["email", "me", "at", "foo.bar@example.com", "please"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "FOO@BAR.COM", "words": ["FOO@BAR.COM"], "spaces": [false], "norm_overrides": {}}
+{"text": "a@b.c", "words": ["a@b.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "/usr/local/bin/python3", "words": ["/usr", "/", "local", "/", "bin", "/", "python3"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "C:\\Program Files\\App", "words": ["C:\\Program", "Files\\App"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "~/Documents/file.txt", "words": ["~/Documents", "/", "file.txt"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "path/to/file.py:42", "words": ["path", "/", "to", "/", "file.py:42"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "@user", "words": ["@user"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user_name", "words": ["@user_name"], "spaces": [false], "norm_overrides": {}}
+{"text": "hi @you!", "words": ["hi", "@you", "!"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "#blessed", "words": ["#", "blessed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "#NYC2024", "words": ["#", "NYC2024"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "@user.#mix", "words": ["@user.#mix"], "spaces": [false], "norm_overrides": {}}
+{"text": "real-time", "words": ["real", "-", "time"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "e-mail", "words": ["e", "-", "mail"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "mother-in-law", "words": ["mother", "-", "in", "-", "law"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "a--b", "words": ["a", "--", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a---b", "words": ["a", "---", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a-b-c-d", "words": ["a", "-", "b", "-", "c", "-", "d"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-start", "words": ["-start"], "spaces": [false], "norm_overrides": {}}
+{"text": "end-", "words": ["end-"], "spaces": [false], "norm_overrides": {}}
+{"text": "--", "words": ["--"], "spaces": [false], "norm_overrides": {}}
+{"text": "a - b", "words": ["a", "-", "b"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello—world", "words": ["hello", "—", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello — world", "words": ["hello", "—", "world"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello–world", "words": ["hello", "–", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "x—", "words": ["x", "—"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "—x", "words": ["—", "x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "———", "words": ["—", "—", "—"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "wait…", "words": ["wait", "…"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "so……", "words": ["so", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "………", "words": ["…", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a…b", "words": ["a", "…", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "…a", "words": ["…", "a"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".....", "words": ["....."], "spaces": [false], "norm_overrides": {}}
+{"text": "..", "words": [".."], "spaces": [false], "norm_overrides": {}}
+{"text": "a..b", "words": ["a", "..", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a...b", "words": ["a", "...", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "end.", "words": ["end", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".start", "words": [".start"], "spaces": [false], "norm_overrides": {}}
+{"text": "He said \"hi\" there", "words": ["He", "said", "\"", "hi", "\"", "there"], "spaces": [true, true, false, false, true, false], "norm_overrides": {}}
+{"text": "It's 'so' \"quoted\"", "words": ["It", "'s", "'", "so", "'", "\"", "quoted", "\""], "spaces": [false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "''", "words": ["''"], "spaces": [false], "norm_overrides": {}}
+{"text": "\"'\"", "words": ["\"", "'", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "''x''", "words": ["''", "x", "''"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\"a\"b\"c\"", "words": ["\"", "a\"b\"c", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "“curly”", "words": ["“", "curly", "”"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "„low“", "words": ["„", "low", "“"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«guillemet»", "words": ["«", "guillemet", "»"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "《corner》", "words": ["《", "corner", "》"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "「kagi」", "words": ["「", "kagi", "」"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(parenthetical)", "words": ["(", "parenthetical", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "[bracket]", "words": ["[", "bracket", "]"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "{brace}", "words": ["{", "brace", "}"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<angle>", "words": ["<", "angle", ">"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "f(x)", "words": ["f(x", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "array[0]", "words": ["array[0", "]"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "([]){}", "words": ["(", "[", "]", ")", "{", "}"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")(", "words": [")", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "}{", "words": ["}", "{"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "(unclosed", "words": ["(", "unclosed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "unclosed)", "words": ["unclosed", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "!!!", "words": ["!", "!", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "?!", "words": ["?", "!"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…?!", "words": ["…", "?", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«»", "words": ["«", "»"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~~~", "words": ["~~~"], "spaces": [false], "norm_overrides": {}}
+{"text": "-", "words": ["-"], "spaces": [false], "norm_overrides": {}}
+{"text": "___", "words": ["_", "_", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "###", "words": ["#", "#", "#"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(((", "words": ["(", "(", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",.;:", "words": [",", ".", ";", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "!?…", "words": ["!", "?", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "؟؟", "words": ["؟", "؟"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¡¿", "words": ["¡", "¿"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wait, what?!", "words": ["wait", ",", "what", "?", "!"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Stop!!! Now?", "words": ["Stop", "!", "!", "!", "Now", "?"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "(like this).", "words": ["(", "like", "this", ")", "."], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "a, b, c", "words": ["a", ",", "b", ",", "c"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one; two; three", "words": ["one", ";", "two", ";", "three"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one: two", "words": ["one", ":", "two"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "Hello?World", "words": ["Hello?World"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar", "words": ["foo", ",", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo;bar", "words": ["foo;bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo:bar", "words": ["foo", ":", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo!bar", "words": ["foo!bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo.bar", "words": ["foo.bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar,baz", "words": ["foo", ",", "bar", ",", "baz"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "A,B", "words": ["A", ",", "B"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":)", "words": [":)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-)", "words": [":-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":( :)", "words": [":(", ":)"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "xD", "words": ["xD"], "spaces": [false], "norm_overrides": {}}
+{"text": "XD", "words": ["XD"], "spaces": [false], "norm_overrides": {}}
+{"text": "<3", "words": ["<3"], "spaces": [false], "norm_overrides": {}}
+{"text": "^_^", "words": ["^_^"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.O", "words": ["o.O"], "spaces": [false], "norm_overrides": {}}
+{"text": "O.o", "words": ["O.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.0", "words": ["0.0"], "spaces": [false], "norm_overrides": {}}
+{"text": ";)", "words": [";)"], "spaces": [false], "norm_overrides": {}}
+{"text": "=D", "words": ["=D"], "spaces": [false], "norm_overrides": {}}
+{"text": "¯\\_(ツ)_/¯", "words": ["¯\\_(ツ)_/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.v", "words": ["v.v"], "spaces": [false], "norm_overrides": {}}
+{"text": "👋", "words": ["👋"], "spaces": [false], "norm_overrides": {}}
+{"text": "😀😀", "words": ["😀", "😀"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "❤️", "words": ["❤", "️"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "👨‍👩‍👧", "words": ["👨", "‍", "👩", "‍", "👧"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "你好世界", "words": ["你好世界"], "spaces": [false], "norm_overrides": {}}
+{"text": "中文和English混合", "words": ["中文和English混合"], "spaces": [false], "norm_overrides": {}}
+{"text": "這是測試。", "words": ["這是測試", "。"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "カタカナひらがな", "words": ["カタカナひらがな"], "spaces": [false], "norm_overrides": {}}
+{"text": "mixed中文text", "words": ["mixed中文text"], "spaces": [false], "norm_overrides": {}}
+{"text": "مرحبا بالعالم", "words": ["مرحبا", "بالعالم"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "العربية ٣ ٤", "words": ["العربية", "٣", "٤"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "עברית", "words": ["עברית"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ελληνικά", "words": ["Ελληνικά"], "spaces": [false], "norm_overrides": {}}
+{"text": "Русский текст", "words": ["Русский", "текст"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "_forum_user", "words": ["_", "forum_user"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "_spam_", "words": ["_", "spam", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "words": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "spaces": [false], "norm_overrides": {}}
+{"text": "xxxxxxxxxx…yyyyyyyyyy", "words": ["xxxxxxxxxx", "…", "yyyyyyyyyy"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂🙂🙂", "words": ["🙂", "🙂", "🙂"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello🙂world", "words": ["hello", "🙂", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂", "words": ["🙂"], "spaces": [false], "norm_overrides": {}}
+{"text": "'", "words": ["'"], "spaces": [false], "norm_overrides": {}}
+{"text": "'Coz", "words": ["'Coz"], "spaces": [false], "norm_overrides": {"0": "because"}}
+{"text": "'cause", "words": ["'cause"], "spaces": [false], "norm_overrides": {"0": "because"}}
+{"text": "'d", "words": ["'d"], "spaces": [false], "norm_overrides": {}}
+{"text": "'re", "words": ["'re"], "spaces": [false], "norm_overrides": {"0": "are"}}
+{"text": "(-:", "words": ["(-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "(._.)", "words": ["(._.)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(>_<)", "words": ["(>_<)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(ಠ_ಠ)", "words": ["(ಠ_ಠ)"], "spaces": [false], "norm_overrides": {}}
+{"text": "-_-", "words": ["-_-"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.o", "words": ["0.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "10am", "words": ["10", "am"], "spaces": [false, false], "norm_overrides": {"1": "a.m."}}
+{"text": "11am", "words": ["11", "am"], "spaces": [false, false], "norm_overrides": {"1": "a.m."}}
+{"text": "12a.m.", "words": ["12", "a.m."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "1a.m.", "words": ["1", "a.m."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "2a.m.", "words": ["2", "a.m."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "3a.m.", "words": ["3", "a.m."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "4a.m.", "words": ["4", "a.m."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5a.m.", "words": ["5", "a.m."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5pm", "words": ["5", "pm"], "spaces": [false, false], "norm_overrides": {"1": "p.m."}}
+{"text": "6pm", "words": ["6", "pm"], "spaces": [false, false], "norm_overrides": {"1": "p.m."}}
+{"text": "7pm", "words": ["7", "pm"], "spaces": [false, false], "norm_overrides": {"1": "p.m."}}
+{"text": "8D", "words": ["8D"], "spaces": [false], "norm_overrides": {}}
+{"text": "8pm", "words": ["8", "pm"], "spaces": [false, false], "norm_overrides": {"1": "p.m."}}
+{"text": "9pm", "words": ["9", "pm"], "spaces": [false, false], "norm_overrides": {"1": "p.m."}}
+{"text": ":'-)", "words": [":'-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":(((", "words": [":((("], "spaces": [false], "norm_overrides": {}}
+{"text": ":)))", "words": [":)))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-(((", "words": [":-((("], "spaces": [false], "norm_overrides": {}}
+{"text": ":-*", "words": [":-*"], "spaces": [false], "norm_overrides": {}}
+{"text": ":->", "words": [":->"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-X", "words": [":-X"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-x", "words": [":-x"], "spaces": [false], "norm_overrides": {}}
+{"text": ":/", "words": [":/"], "spaces": [false], "norm_overrides": {}}
+{"text": ":>", "words": [":>"], "spaces": [false], "norm_overrides": {}}
+{"text": ":X", "words": [":X"], "spaces": [false], "norm_overrides": {}}
+{"text": ":p", "words": [":p"], "spaces": [false], "norm_overrides": {}}
+{"text": ":’(", "words": [":’("], "spaces": [false], "norm_overrides": {}}
+{"text": ";D", "words": [";D"], "spaces": [false], "norm_overrides": {}}
+{"text": "=(", "words": ["=("], "spaces": [false], "norm_overrides": {}}
+{"text": ">.<", "words": [">.<"], "spaces": [false], "norm_overrides": {}}
+{"text": "><(((*>", "words": ["><(((*>"], "spaces": [false], "norm_overrides": {}}
+{"text": "Aint", "words": ["Ai", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Ala.", "words": ["Ala."], "spaces": [false], "norm_overrides": {"0": "Alabama"}}
+{"text": "Aren’t", "words": ["Are", "n’t"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Bros.", "words": ["Bros."], "spaces": [false], "norm_overrides": {}}
+{"text": "Can't", "words": ["Ca", "n't"], "spaces": [false, false], "norm_overrides": {"0": "can", "1": "not"}}
+{"text": "Cantve", "words": ["Ca", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"0": "can", "1": "not", "2": "have"}}
+{"text": "Colo.", "words": ["Colo."], "spaces": [false], "norm_overrides": {"0": "Colorado"}}
+{"text": "Could've", "words": ["Could", "'ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Couldntve", "words": ["Could", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "Could’ve", "words": ["Could", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Darent", "words": ["Dare", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Didn't", "words": ["Did", "n't"], "spaces": [false, false], "norm_overrides": {"0": "do", "1": "not"}}
+{"text": "Didn’t", "words": ["Did", "n’t"], "spaces": [false, false], "norm_overrides": {"0": "do", "1": "not"}}
+{"text": "Doesnt", "words": ["Does", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Doesn’t’ve", "words": ["Does", "n’t", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "Don't", "words": ["Do", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Don’t", "words": ["Do", "n’t"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "E.g.", "words": ["E.g."], "spaces": [false], "norm_overrides": {}}
+{"text": "Gen.", "words": ["Gen."], "spaces": [false], "norm_overrides": {}}
+{"text": "Gonna", "words": ["Gon", "na"], "spaces": [false, false], "norm_overrides": {"0": "going", "1": "to"}}
+{"text": "Hadn't've", "words": ["Had", "n't", "'ve"], "spaces": [false, false, false], "norm_overrides": {"0": "have", "1": "not", "2": "have"}}
+{"text": "Hadn’t", "words": ["Had", "n’t"], "spaces": [false, false], "norm_overrides": {"0": "have", "1": "not"}}
+{"text": "Hasn’t", "words": ["Has", "n’t"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Havin", "words": ["Havin"], "spaces": [false], "norm_overrides": {"0": "having"}}
+{"text": "He'd've", "words": ["He", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "Hed", "words": ["He", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "He’d", "words": ["He", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "He’ll’ve", "words": ["He", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "How'd'y", "words": ["How", "'d", "'y"], "spaces": [false, false, false], "norm_overrides": {"2": "you"}}
+{"text": "How's", "words": ["How", "'s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Howll", "words": ["How", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Howve", "words": ["How", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "How’ll", "words": ["How", "’ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "How’ve", "words": ["How", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "I'll", "words": ["I", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "I've", "words": ["I", "'ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "Id", "words": ["I", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "Illve", "words": ["I", "ll", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "Ind.", "words": ["Ind."], "spaces": [false], "norm_overrides": {"0": "Indiana"}}
+{"text": "It'd", "words": ["It", "'d"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "It'll've", "words": ["It", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "Itll", "words": ["It", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "It’ll", "words": ["It", "’ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "I’d", "words": ["I", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "I’m", "words": ["I", "’m"], "spaces": [false, false], "norm_overrides": {"1": "am"}}
+{"text": "Jr.", "words": ["Jr."], "spaces": [false], "norm_overrides": {}}
+{"text": "Kans.", "words": ["Kans."], "spaces": [false], "norm_overrides": {"0": "Kansas"}}
+{"text": "Let's", "words": ["Let", "'s"], "spaces": [false, false], "norm_overrides": {"1": "us"}}
+{"text": "Lovin’", "words": ["Lovin’"], "spaces": [false], "norm_overrides": {"0": "loving"}}
+{"text": "Mass.", "words": ["Mass."], "spaces": [false], "norm_overrides": {"0": "Massachusetts"}}
+{"text": "Mayntve", "words": ["May", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "Md.", "words": ["Md."], "spaces": [false], "norm_overrides": {}}
+{"text": "Mightn't", "words": ["Might", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Mightn’t", "words": ["Might", "n’t"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Might’ve", "words": ["Might", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Mont.", "words": ["Mont."], "spaces": [false], "norm_overrides": {}}
+{"text": "Mt.", "words": ["Mt."], "spaces": [false], "norm_overrides": {"0": "Mount"}}
+{"text": "Mustnt", "words": ["Must", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Mustve", "words": ["Must", "ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "N.H.", "words": ["N.H."], "spaces": [false], "norm_overrides": {"0": "New Hampshire"}}
+{"text": "N.Y.", "words": ["N.Y."], "spaces": [false], "norm_overrides": {"0": "New York"}}
+{"text": "Needn't've", "words": ["Need", "n't", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "Needn’t’ve", "words": ["Need", "n’t", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "Nothin'", "words": ["Nothin'"], "spaces": [false], "norm_overrides": {"0": "nothing"}}
+{"text": "Nov.", "words": ["Nov."], "spaces": [false], "norm_overrides": {"0": "November"}}
+{"text": "O'clock", "words": ["O'clock"], "spaces": [false], "norm_overrides": {}}
+{"text": "O_o", "words": ["O_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ol", "words": ["Ol"], "spaces": [false], "norm_overrides": {"0": "old"}}
+{"text": "Oughtn't", "words": ["Ought", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Oughtn’t", "words": ["Ought", "n’t"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Ph.D.", "words": ["Ph.D."], "spaces": [false], "norm_overrides": {}}
+{"text": "S.C.", "words": ["S.C."], "spaces": [false], "norm_overrides": {"0": "South Carolina"}}
+{"text": "Shan't", "words": ["Sha", "n't"], "spaces": [false, false], "norm_overrides": {"0": "shall", "1": "not"}}
+{"text": "Shantve", "words": ["Sha", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"0": "shall", "1": "not", "2": "have"}}
+{"text": "She'd've", "words": ["She", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "Shedve", "words": ["She", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "She’d’ve", "words": ["She", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "Should've", "words": ["Should", "'ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Shouldntve", "words": ["Should", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "Should’ve", "words": ["Should", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Somethin’", "words": ["Somethin’"], "spaces": [false], "norm_overrides": {"0": "something"}}
+{"text": "That'd've", "words": ["That", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "Thatd", "words": ["That", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "Thats", "words": ["That", "s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "That’ll’ve", "words": ["That", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "There'll", "words": ["There", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "There've", "words": ["There", "'ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Therell", "words": ["There", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Thereve", "words": ["There", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "There’ll’ve", "words": ["There", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "These'd", "words": ["These", "'d"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "These're", "words": ["These", "'re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "Thesell", "words": ["These", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Theseve", "words": ["These", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "These’ll’ve", "words": ["These", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "They'd've", "words": ["They", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "They've", "words": ["They", "'ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "Theyllve", "words": ["They", "ll", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "They’d’ve", "words": ["They", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "They’ve", "words": ["They", "’ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "This'll", "words": ["This", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Thisdve", "words": ["This", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "This’d", "words": ["This", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "This’s", "words": ["This", "’s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Those'll've", "words": ["Those", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "Thosedve", "words": ["Those", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "Thosere", "words": ["Those", "re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "Those’ll", "words": ["Those", "’ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "V.V", "words": ["V.V"], "spaces": [false], "norm_overrides": {}}
+{"text": "Wasn't", "words": ["Was", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "We'd've", "words": ["We", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "We've", "words": ["We", "'ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "Weren't", "words": ["Were", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "Weve", "words": ["We", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "We’ll’ve", "words": ["We", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "What'd've", "words": ["What", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "What's", "words": ["What", "'s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Whatll", "words": ["What", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Whatve", "words": ["What", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "What’ll’ve", "words": ["What", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "What’ve", "words": ["What", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "When'll've", "words": ["When", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "Whend", "words": ["When", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "Whenre", "words": ["When", "re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "When’d’ve", "words": ["When", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "When’s", "words": ["When", "’s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Where'd've", "words": ["Where", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "Where's", "words": ["Where", "'s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Wherell", "words": ["Where", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Whereve", "words": ["Where", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "Where’ll’ve", "words": ["Where", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "Who'd", "words": ["Who", "'d"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Who're", "words": ["Who", "'re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "Whod", "words": ["Who", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "Whos", "words": ["Who", "s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Who’ll", "words": ["Who", "’ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Who’ve", "words": ["Who", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Why'll've", "words": ["Why", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "Whyd", "words": ["Why", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "Whyllve", "words": ["Why", "ll", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "Why’d", "words": ["Why", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "Why’re", "words": ["Why", "’re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "Won't", "words": ["Wo", "n't"], "spaces": [false, false], "norm_overrides": {"0": "will", "1": "not"}}
+{"text": "Won’t", "words": ["Wo", "n’t"], "spaces": [false, false], "norm_overrides": {"0": "will", "1": "not"}}
+{"text": "Wouldn't've", "words": ["Would", "n't", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "Wouldn’t’ve", "words": ["Would", "n’t", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "You'll", "words": ["You", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "Youd", "words": ["You", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "Youre", "words": ["You", "re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "You’ll", "words": ["You", "’ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "[-:", "words": ["[-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "\\n", "words": ["\\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "a.m.", "words": ["a.m."], "spaces": [false], "norm_overrides": {}}
+{"text": "and/or", "words": ["and/or"], "spaces": [false], "norm_overrides": {}}
+{"text": "b.", "words": ["b."], "spaces": [false], "norm_overrides": {}}
+{"text": "can't've", "words": ["ca", "n't", "'ve"], "spaces": [false, false, false], "norm_overrides": {"0": "can", "1": "not", "2": "have"}}
+{"text": "can’t", "words": ["ca", "n’t"], "spaces": [false, false], "norm_overrides": {"0": "can", "1": "not"}}
+{"text": "could've", "words": ["could", "'ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "couldntve", "words": ["could", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "could’ve", "words": ["could", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "darent", "words": ["dare", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "didnt", "words": ["did", "nt"], "spaces": [false, false], "norm_overrides": {"0": "do", "1": "not"}}
+{"text": "doesn't", "words": ["does", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "doesn’t", "words": ["does", "n’t"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "doin'", "words": ["doin'"], "spaces": [false], "norm_overrides": {"0": "doing"}}
+{"text": "dont", "words": ["do", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "e.", "words": ["e."], "spaces": [false], "norm_overrides": {}}
+{"text": "g.", "words": ["g."], "spaces": [false], "norm_overrides": {}}
+{"text": "gonna", "words": ["gon", "na"], "spaces": [false, false], "norm_overrides": {"0": "going", "1": "to"}}
+{"text": "hadn't've", "words": ["had", "n't", "'ve"], "spaces": [false, false, false], "norm_overrides": {"0": "have", "1": "not", "2": "have"}}
+{"text": "hadn’t", "words": ["had", "n’t"], "spaces": [false, false], "norm_overrides": {"0": "have", "1": "not"}}
+{"text": "hasn’t", "words": ["has", "n’t"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "havin", "words": ["havin"], "spaces": [false], "norm_overrides": {"0": "having"}}
+{"text": "he'd've", "words": ["he", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "hed", "words": ["he", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "he’d", "words": ["he", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "he’s", "words": ["he", "’s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "how'd'y", "words": ["how", "'d", "'y"], "spaces": [false, false, false], "norm_overrides": {"2": "you"}}
+{"text": "how's", "words": ["how", "'s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "howll", "words": ["how", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "howve", "words": ["how", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "how’ll", "words": ["how", "’ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "how’ve", "words": ["how", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "i'll've", "words": ["i", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "i've", "words": ["i", "'ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "idve", "words": ["i", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "isn't", "words": ["is", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "it'd've", "words": ["it", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "itd", "words": ["it", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "it’d", "words": ["it", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "it’ll’ve", "words": ["it", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "i’d’ve", "words": ["i", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "i’ma", "words": ["i", "’m", "a"], "spaces": [false, false, false], "norm_overrides": {"1": "am", "2": "gonna"}}
+{"text": "l.", "words": ["l."], "spaces": [false], "norm_overrides": {}}
+{"text": "lovin", "words": ["lovin"], "spaces": [false], "norm_overrides": {"0": "loving"}}
+{"text": "ma'am", "words": ["ma'am"], "spaces": [false], "norm_overrides": {"0": "madam"}}
+{"text": "mayntve", "words": ["may", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "ma’am", "words": ["ma’am"], "spaces": [false], "norm_overrides": {"0": "madam"}}
+{"text": "mightnt", "words": ["might", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "mightve", "words": ["might", "ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "mustn't've", "words": ["must", "n't", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "mustn’t’ve", "words": ["must", "n’t", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "needn't", "words": ["need", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "needntve", "words": ["need", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "nothin", "words": ["nothin"], "spaces": [false], "norm_overrides": {"0": "nothing"}}
+{"text": "not’ve", "words": ["not", "’ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "nuthin’", "words": ["nuthin’"], "spaces": [false], "norm_overrides": {"0": "nothing"}}
+{"text": "o_o", "words": ["o_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "oughtn't", "words": ["ought", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "oughtntve", "words": ["ought", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "not", "2": "have"}}
+{"text": "p.", "words": ["p."], "spaces": [false], "norm_overrides": {}}
+{"text": "s.", "words": ["s."], "spaces": [false], "norm_overrides": {}}
+{"text": "shantve", "words": ["sha", "nt", "ve"], "spaces": [false, false, false], "norm_overrides": {"0": "shall", "1": "not", "2": "have"}}
+{"text": "she'd've", "words": ["she", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "shedve", "words": ["she", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "she’d’ve", "words": ["she", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "she’s", "words": ["she", "’s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "shouldnt", "words": ["should", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "shouldve", "words": ["should", "ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "somethin’", "words": ["somethin’"], "spaces": [false], "norm_overrides": {"0": "something"}}
+{"text": "that'll", "words": ["that", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "thatdve", "words": ["that", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "thats", "words": ["that", "s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "that’ll’ve", "words": ["that", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "there'll", "words": ["there", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "there've", "words": ["there", "'ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "therellve", "words": ["there", "ll", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "there’d", "words": ["there", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "there’re", "words": ["there", "’re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "these'd", "words": ["these", "'d"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "these're", "words": ["these", "'re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "thesell", "words": ["these", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "these’d", "words": ["these", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "these’re", "words": ["these", "’re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "they'll", "words": ["they", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "they've", "words": ["they", "'ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "theyllve", "words": ["they", "ll", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "they’d’ve", "words": ["they", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "they’ve", "words": ["they", "’ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "this'll've", "words": ["this", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "thisll", "words": ["this", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "this’d’ve", "words": ["this", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "this’s", "words": ["this", "’s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "those'll've", "words": ["those", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "thosedve", "words": ["those", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "thoseve", "words": ["those", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "those’ll’ve", "words": ["those", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "v.", "words": ["v."], "spaces": [false], "norm_overrides": {}}
+{"text": "vs.", "words": ["vs."], "spaces": [false], "norm_overrides": {}}
+{"text": "wasn't", "words": ["was", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "we'd've", "words": ["we", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "we've", "words": ["we", "'ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "weren't", "words": ["were", "n't"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "we’d", "words": ["we", "’d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "we’re", "words": ["we", "’re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "what'd've", "words": ["what", "'d", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "what's", "words": ["what", "'s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "whatll", "words": ["what", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "whatve", "words": ["what", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "what’ll’ve", "words": ["what", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "when'd", "words": ["when", "'d"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "when're", "words": ["when", "'re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "whend", "words": ["when", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "whenre", "words": ["when", "re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "when’d’ve", "words": ["when", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "when’s", "words": ["when", "’s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "where'll", "words": ["where", "'ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "where've", "words": ["where", "'ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wherell", "words": ["where", "ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "whereve", "words": ["where", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "where’ll’ve", "words": ["where", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "who'd", "words": ["who", "'d"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "who're", "words": ["who", "'re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "whodve", "words": ["who", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "whove", "words": ["who", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "who’ll", "words": ["who", "’ll"], "spaces": [false, false], "norm_overrides": {"1": "will"}}
+{"text": "who’ve", "words": ["who", "’ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "why'll've", "words": ["why", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "whyd", "words": ["why", "d"], "spaces": [false, false], "norm_overrides": {"1": "'d"}}
+{"text": "whyre", "words": ["why", "re"], "spaces": [false, false], "norm_overrides": {"1": "are"}}
+{"text": "why’d’ve", "words": ["why", "’d", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "why’s", "words": ["why", "’s"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "won't've", "words": ["wo", "n't", "'ve"], "spaces": [false, false, false], "norm_overrides": {"0": "will", "1": "not", "2": "have"}}
+{"text": "won’t’ve", "words": ["wo", "n’t", "’ve"], "spaces": [false, false, false], "norm_overrides": {"0": "will", "1": "not", "2": "have"}}
+{"text": "wouldnt", "words": ["would", "nt"], "spaces": [false, false], "norm_overrides": {"1": "not"}}
+{"text": "wouldve", "words": ["would", "ve"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "xDD", "words": ["xDD"], "spaces": [false], "norm_overrides": {}}
+{"text": "you'd", "words": ["you", "'d"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "you'll've", "words": ["you", "'ll", "'ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "youdve", "words": ["you", "d", "ve"], "spaces": [false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "youve", "words": ["you", "ve"], "spaces": [false, false], "norm_overrides": {"1": "have"}}
+{"text": "you’ll’ve", "words": ["you", "’ll", "’ve"], "spaces": [false, false, false], "norm_overrides": {"1": "will", "2": "have"}}
+{"text": "z.", "words": ["z."], "spaces": [false], "norm_overrides": {}}
+{"text": "°F.", "words": ["°", "F", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "°k.", "words": ["°", "k", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "ü.", "words": ["ü."], "spaces": [false], "norm_overrides": {}}
+{"text": "‘S", "words": ["‘S"], "spaces": [false], "norm_overrides": {"0": "'s"}}
+{"text": "’Cos", "words": ["’Cos"], "spaces": [false], "norm_overrides": {"0": "because"}}
+{"text": "’bout", "words": ["’bout"], "spaces": [false], "norm_overrides": {"0": "about"}}
+{"text": "’cuz", "words": ["’cuz"], "spaces": [false], "norm_overrides": {"0": "because"}}
+{"text": "’nuff", "words": ["’nuff"], "spaces": [false], "norm_overrides": {"0": "enough"}}
+{"text": "'d 'll 'm 're 's 've a", "words": ["'d", "'ll", "'", "m", "'re", "'s", "'", "ve", "a"], "spaces": [true, true, false, true, true, true, false, true, false], "norm_overrides": {"1": "will", "4": "are"}}
+{"text": "about above across after afterwards again against.", "words": ["about", "above", "across", "after", "afterwards", "again", "against", "."], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "all almost alone along already also although!", "words": ["all", "almost", "alone", "along", "already", "also", "although", "!"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "always am among amongst amount an and?", "words": ["always", "am", "among", "amongst", "amount", "an", "and", "?"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "another any anyhow anyone anything anyway anywhere …", "words": ["another", "any", "anyhow", "anyone", "anything", "anyway", "anywhere", "…"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "are around as at back be became «", "words": ["are", "around", "as", "at", "back", "be", "became", "«"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "because become becomes becoming been before beforehand»", "words": ["because", "become", "becomes", "becoming", "been", "before", "beforehand", "»"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "behind being below beside besides between beyond;", "words": ["behind", "being", "below", "beside", "besides", "between", "beyond", ";"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "bazillion eighty forty million octillion", "words": ["bazillion", "eighty", "forty", "million", "octillion"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+billion", "words": ["+", "billion"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "decillion,000", "words": ["decillion,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "eight-fifty-gajillion", "words": ["eight", "-", "fifty", "-", "gajillion"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "eighteen five hundred nonillion septillion", "words": ["eighteen", "five", "hundred", "nonillion", "septillion"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+eighty", "words": ["+", "eighty"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "bazillionth billionth decillionth eighteenth eighth eightieth eleventh fifteenth", "words": ["bazillionth", "billionth", "decillionth", "eighteenth", "eighth", "eightieth", "eleventh", "fifteenth"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "bazillionth, billionth.", "words": ["bazillionth", ",", "billionth", "."], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "that’llD  Why'll've:", "words": ["that’llD", " ", "Why", "'ll", "'ve", ":"], "spaces": [true, false, false, false, false, false], "norm_overrides": {"1": "  ", "3": "will", "4": "have"}}
+{"text": "anyone(  D\n go\ndidn't've.,\tma'am'isn’t\t … ", "words": ["anyone", "(", " ", "D", "\n ", "go", "\n", "did", "n't", "'ve", ".", ",", "\t", "ma'am'isn’t", "\t ", "…"], "spaces": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true], "norm_overrides": {"7": "do", "8": "not", "9": "have"}}
+{"text": "\\.:  、.< , ~D ?)«)", "words": ["\\.", ":", " ", "、", ".", "<", ",", "~D", " ", "?", ")", "«", ")"], "spaces": [false, true, false, false, false, true, true, false, false, false, false, false, false], "norm_overrides": {"2": "  ", "8": "  "}}
+{"text": "':)….  This'll…\nalthough-  as',1", "words": ["'", ":)", "…", ".", " ", "This", "'ll", "…", "\n", "although-", " ", "as',1"], "spaces": [false, false, false, true, false, false, false, false, false, true, false, false], "norm_overrides": {"6": "will"}}
+{"text": ">:(\t…  \n", "words": [">:(", "\t", "…", " \n"], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "'m,“…। they’d’ve(Where'dD@…being1\n.:  ", "words": ["'", "m", ",", "“", "…", "।", " ", "they’d’ve(Where'dD@", "…", "being1", "\n", ".", ":", " "], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {"6": "  "}}
+{"text": "@.'…{(everyonex12p.m.xoughtn't've)\n;:eight\t", "words": ["@.'", "…", "{(everyonex12p.m.xoughtn't've", ")", "\n", ";", ":", "eight", "\t"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "along\nIve\n", "words": ["along", "\n", "I", "ve", "\n"], "spaces": [false, false, false, false, false], "norm_overrides": {"3": "have"}}
+{"text": "further…؟\n…\nan !  1\nwhenllve-", "words": ["further", "…", "؟", "\n", "…", "\n", "an", "!", " ", "1", "\n", "whenllve-"], "spaces": [false, false, false, false, false, false, true, true, false, false, false, false], "norm_overrides": {}}
+{"text": "Wherere\nempty  .", "words": ["Where", "re", "\n", "empty", " ", "."], "spaces": [false, false, false, true, false, false], "norm_overrides": {"1": "are"}}
+{"text": " .herein);) #\tthey’d’ve(>x ?,", "words": [" ", ".herein", ")", ";)", "#", "\t", "they’d’ve(>x", " ", "?", ","], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {"7": "  "}}
+{"text": "\\(did..,.…How’d-.. \t ", "words": ["\\(did", "..", ",.", "…", "How’d-", "..", "\t "], "spaces": [false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "、againxwhatlli’ve(", "words": ["、", "againxwhatlli’ve", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "»…\n'cause( These've.})Wed,x-,Dcannotxalthoughx", "words": ["»", "…", "\n", "'cause", "(", " ", "These've.})Wed", ",", "x-,Dcannotxalthoughx"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {"3": "because", "5": "  "}}
+{"text": "[('causeD've'you've\t。:   from1\n)  ", "words": ["[", "(", "'", "causeD've'you've", "\t", "。", ":", "  ", "from1", "\n", ")", " "], "spaces": [false, false, false, false, false, false, true, false, false, false, true, false], "norm_overrides": {}}
+{"text": "Can’t’ve:beforehand(}(3am:", "words": ["Can’t’ve", ":", "beforehand(}(3am", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "—:,(\nShould'vex", "words": ["—", ":", ",", "(", "\n", "Should'vex"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "O.o.won’t:…", "words": ["O.o.won’t", ":", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "x. #.among\nanyhowD—\tWhenllve   ", "words": ["x.", " ", "#", ".among", "\n", "anyhowD", "—", "\t", "When", "ll", "ve", "  "], "spaces": [false, false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {"1": "  ", "9": "will", "10": "have"}}
+{"text": "…1_…>\tbecomes ", "words": ["…", "1", "_", "…", ">", "\t", "becomes"], "spaces": [false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "。…'.¡x  …'…… theredve({. ", "words": ["。", "…", "'", ".¡x", " ", "…", "'", "……", "there", "d", "ve", "(", "{", ".", " "], "spaces": [false, false, false, true, false, false, false, true, false, false, false, false, false, false, false], "norm_overrides": {"9": "would", "10": "have", "14": "  "}}
+{"text": "x1\n-(him  ", "words": ["x1", "\n", "-(him", " "], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "# , ,:  -) #  (fourx", "words": ["#", ",", ",", ":", " ", "-", ")", "#", " ", "(", "fourx"], "spaces": [true, true, false, true, false, false, true, true, false, false, false], "norm_overrides": {}}
+{"text": "We’re:give,", "words": ["We’re", ":", "give", ","], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "Couldn’t’ve)afterwards,  'by…\n", "words": ["Couldn’t’ve)afterwards", ",", " ", "'", "by", "…", "\n"], "spaces": [false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "…\n   \n:):  :-due,", "words": ["…", "\n   \n", ":", "):", " ", ":", "-due", ","], "spaces": [false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "“am doing.   ", "words": ["“", "am", "doing", ".", "  "], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "'D'm\n  °k., fewbut Ain't1\t", "words": ["'", "D'm", "\n  ", "°", "k", ".", ",", "fewbut", "Ain't1", "\t"], "spaces": [false, false, false, false, false, false, true, true, false, false], "norm_overrides": {}}
+{"text": "°k.  \tbeside- ", "words": ["°", "k", ".", " \t", "beside-"], "spaces": [false, false, true, false, true], "norm_overrides": {}}
+{"text": "x'[-beyondIt'll've  ", "words": ["x'[-beyondIt'll've", " "], "spaces": [true, false], "norm_overrides": {}}
+{"text": "|…”( ", "words": ["|", "…", "”", "("], "spaces": [false, false, false, true], "norm_overrides": {}}
+{"text": "@(\teither'؟x6a.m.\t[:D،  E.g.\ncan't'veD", "words": ["@", "(", "\t", "either'؟x6a.m", ".", "\t", "[", ":D", "،", " ", "E.g.", "\n", "can't'veD"], "spaces": [false, false, false, false, false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "Thatllve'-(", "words": ["Thatllve'-", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "hereupon' -\nthey’d’ve' ", "words": ["hereupon", "'", "-", "\n", "they", "’d", "’ve", "'"], "spaces": [false, true, false, false, false, false, false, true], "norm_overrides": {"5": "would", "6": "have"}}
+{"text": "  Dbeforehand\t ", "words": ["  ", "Dbeforehand", "\t "], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "already…few:\tenough  !'This'llDthey’d’ve:couldD", "words": ["already", "…", "few", ":", "\t", "enough", " ", "!", "'", "This'llDthey’d’ve", ":", "couldD"], "spaces": [false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "always\nhimself1  .)-  ！-from…-:can't've(’:", "words": ["always", "\n", "himself1", " ", ".)-", " ", "！", "-from", "…", "-:can't've", "(", "’", ":"], "spaces": [false, false, true, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "*.-1Messrs.\n^  \t .%,", "words": ["*", ".-1Messrs", ".", "\n", "^", " \t ", ".%", ","], "spaces": [false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "   :beside(", "words": ["   ", ":", "beside", "("], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "five\no.x*(_1\nwhove-\t\nD.,D", "words": ["five", "\n", "o.x*(_1", "\n", "whove-", "\t\n", "D.,D"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "how's1-)—  ", "words": ["how's1-", ")", "—", " "], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "Mustnt1empty before)Ive' (shouldnt\thimself.Should've\t", "words": ["Mustnt1empty", "before)Ive", "'", "(", "should", "nt", "\t", "himself", ".", "Should've", "\t"], "spaces": [true, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"5": "not"}}
+{"text": "Who'd've(whove)  xherein:': ", "words": ["Who'd've(whove", ")", " ", "xherein", ":", "'", ":"], "spaces": [false, true, false, false, false, false, true], "norm_overrides": {}}
+{"text": "…(,\t ”x……x';_;\tyou've\t  :x", "words": ["…", "(", ",", "\t ", "”", "x", "…", "…", "x", "'", ";_;", "\t", "you", "'ve", "\t  ", ":x"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"13": "have"}}
+{"text": "’'These’reD", "words": ["’", "'", "These’reD"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "along'>)\n¡.  amount.)\t'(at\t/10_o\n", "words": ["along", "'", ">", ")", "\n", "¡", ".", " ", "amount", ".", ")", "\t", "'", "(", "at", "\t", "/10_o", "\n"], "spaces": [false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "except,_.\n", "words": ["except", ",", "_", ".", "\n"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "  :Messrs.)had-(¬_¬)\tx.", "words": ["  ", ":", "Messrs.)had-(¬_¬", ")", "\t", "x."], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "_,\tDwherereDher\twed)again…", "words": ["_", ",", "\t", "DwherereDher", "\t", "wed)again", "…"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "not'vehereafter(\n..", "words": ["not'vehereafter", "(", "\n", ".."], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "go) How'll've-Whatllhence.D( ", "words": ["go", ")", "How'll've", "-", "Whatllhence", ".", "D", "("], "spaces": [false, true, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": ">:x…how’d’y1among':xx. \thereupon.during…", "words": [">", ":x", "…", "how’d’y1among':xx", ".", "\t", "hereupon.during", "…"], "spaces": [false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "isn’t those’d’ve…", "words": ["is", "n’t", "those", "’d", "’ve", "…"], "spaces": [false, true, false, false, false, false], "norm_overrides": {"1": "not", "3": "would", "4": "have"}}
+{"text": ",\nxamount  D'become(:.E.g.(anyhowD", "words": [",", "\n", "xamount", " ", "D'become(:.E.g.(anyhowD"], "spaces": [false, false, true, false, false], "norm_overrides": {}}
+{"text": "enough, –((:->1# ", "words": ["enough", ",", "–", "(", "(:", "->1", "#"], "spaces": [false, true, false, false, false, false, true], "norm_overrides": {}}
+{"text": "could)\n»:abovex\tbeside…isn’t)！)", "words": ["could", ")", "\n", "»", ":", "abovex", "\t", "beside", "…", "isn’t", ")", "！", ")"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "… about   |D\n,xAin'tD-  ¿\n…\nWho'd've,", "words": ["…", "about", "  ", "|D", "\n", ",", "xAin'tD-", " ", "¿", "\n", "…", "\n", "Who", "'d", "'ve", ","], "spaces": [true, true, false, false, false, false, true, false, false, false, false, false, false, false, false, false], "norm_overrides": {"13": "would", "14": "have"}}
+{"text": "doesD enough\nDD", "words": ["doesD", "enough", "\n", "DD"], "spaces": [true, false, false, false], "norm_overrides": {}}
+{"text": "These’reWherere.does.D-  whatll(\n。x>(", "words": ["These’reWherere.does", ".", "D-", " ", "what", "ll", "(", "\n", "。", "x", ">", "("], "spaces": [false, false, true, false, false, false, false, false, false, false, false, false], "norm_overrides": {"5": "will"}}
+{"text": "o.D   '1) #.couldntve ", "words": ["o.", "D", "  ", "'", "1", ")", "#", ".couldntve"], "spaces": [false, true, false, false, false, true, false, true], "norm_overrides": {}}
+{"text": "°k.D…D\thavin'',\n enough\nMustnt(:-O'\tx(", "words": ["°", "k", ".", "D", "…", "D", "\t", "havin'", "'", ",", "\n ", "enough", "\n", "Mustnt(:-O", "'", "\t", "x", "("], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"7": "having"}}
+{"text": "x.,\nDoughtn't'vex\t,\t::", "words": ["x.", ",", "\n", "Doughtn't'vex", "\t", ",", "\t", ":", ":"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "call:against-\n1'\tD\tI'll've…Jun.:", "words": ["call", ":", "against-", "\n", "1", "'", "\t", "D", "\t", "I'll've", "…", "Jun.", ":"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"11": "June"}}
+{"text": "!  \tO.o-»\n-DWhy’d\nThosellve:[)|1those'll1  ", "words": ["!", " \t", "O.o-", "»", "\n", "-DWhy’d", "\n", "Thosellve:[)|1those'll1", " "], "spaces": [true, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "where'd, as\t full' ", "words": ["where", "'d", ",", "as", "\t ", "full", "'"], "spaces": [false, false, true, false, false, false, true], "norm_overrides": {}}
+{"text": "few'  1(( furtherD", "words": ["few", "'", " ", "1", "(", "(", "furtherD"], "spaces": [false, true, false, false, false, true, false], "norm_overrides": {}}
+{"text": ")   *(else.।. \n\nIt'll've',…\t.anyonex", "words": [")", "  ", "*", "(", "else", ".", "।", ".", " \n\n", "It", "'ll", "'ve", "'", ",", "…", "\t", ".anyonex"], "spaces": [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"10": "will", "11": "have"}}
+{"text": "canher… ", "words": ["canher", "…", " "], "spaces": [false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "due-:\t/1thesellve.", "words": ["due-", ":", "\t", "/1thesellve", "."], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "This’ll’veD\\)everx\n।\n1along\t\nam.", "words": ["This’ll’veD\\)everx", "\n", "।", "\n", "1along", "\t\n", "am", "."], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "always  < .:’Cos,(\tgive'", "words": ["always", " ", "<", ".:’Cos", ",", "(", "\t", "give", "'"], "spaces": [true, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "thisdve-[…alone'12p.m.  ,\nfew)।-?)", "words": ["thisdve-[", "…", "alone'12p.m", ".", " ", ",", "\n", "few)।-", "?", ")"], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "1\nbefore:1Dalready…those’d’ve-Sen.)  ", "words": ["1", "\n", "before:1Dalready", "…", "those’d’ve", "-", "Sen.", ")", " "], "spaces": [false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "='  =D,  as\n)( ؟\t–xanother\t", "words": ["=", "'", " ", "=D", ",", " ", "as", "\n", ")", "(", "؟", "\t", "–", "xanother", "\t"], "spaces": [false, true, false, false, true, false, false, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "—  Wontve'\"  (  '  ’CosD", "words": ["—", " ", "Wo", "nt", "ve", "'", "\"", " ", "(", " ", "'", " ", "’", "CosD"], "spaces": [true, false, false, false, false, false, true, false, true, false, true, false, false, false], "norm_overrides": {"2": "will", "3": "not", "4": "have"}}
+{"text": "     byD didn't'vex'there’s…Aug.:&\t\n1 doin  \n", "words": ["     ", "byD", " ", "didn't'vex'there’s", "…", "Aug.", ":", "&", "\t\n", "1", "doin", " \n"], "spaces": [false, false, false, false, false, false, false, false, false, true, true, false], "norm_overrides": {"2": "  ", "5": "August", "10": "doing"}}
+{"text": "« How'll've\t(-8…fivex1-\thas:Wontve:", "words": ["«", "How", "'ll", "'ve", "\t", "(-8", "…", "fivex1-", "\t", "has", ":", "Wontve", ":"], "spaces": [true, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"2": "will", "3": "have"}}
+{"text": "…  among:How'll've  ", "words": ["…", " ", "among", ":", "How'll've", " "], "spaces": [true, false, false, false, true, false], "norm_overrides": {"1": "  "}}
+{"text": "\t\nthat’ll-YoullDhers- enough…", "words": ["\t\n", "that’ll", "-", "YoullDhers-", "enough", "…"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": ":.\n-…betweenx?\therein1they'll\tWhy’d  ", "words": [":", ".", "\n", "-", "…", "betweenx", "?", "\t", "herein1they'll", "\t", "Why", "’d", " "], "spaces": [false, false, false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {"11": "'d"}}
+{"text": "& they’d’ve-\\[  She'll1 himself\n", "words": ["&", "they’d’ve-\\", "[", " ", "She'll1", " ", "himself", "\n"], "spaces": [true, false, true, false, false, false, false, false], "norm_overrides": {"5": "  "}}
+{"text": ")  ;_;. :11're(  ", "words": [")", " ", ";_;", ".", ":", "11're", "(", " "], "spaces": [true, false, false, true, false, false, true, false], "norm_overrides": {}}
+{"text": "”xDoin,/\tThere're'alone,they’d’ve'*   forty  、'", "words": ["”", "xDoin,/", "\t", "There're'alone", ",", "they’d’ve", "'", "*", "  ", "forty", " ", "、", "'"], "spaces": [false, false, false, false, false, false, false, true, false, true, false, false, false], "norm_overrides": {}}
+{"text": "( what’ve…x.1Hellve\n", "words": ["(", "what’ve", "…", "x.1Hellve", "\n"], "spaces": [true, false, false, false, false], "norm_overrides": {}}
+{"text": "D does'", "words": ["D", "does", "'"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "can, we’reD    's1-1", "words": ["can", ",", "we’reD", "   ", "'", "s1", "-", "1"], "spaces": [false, true, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":1   ،D… \n\nMustnt   : ¿:", "words": [":1", "  ", "،", "D", "…", "\n\n", "Must", "nt", "  ", ":", "¿", ":"], "spaces": [true, false, false, false, true, false, false, true, false, true, false, false], "norm_overrides": {"7": "not"}}
+{"text": "Doin'\tThere're  )1-,.you've  TheyllveD\n", "words": ["Doin'", "\t", "There", "'re", " ", ")", "1-,.you've", " ", "TheyllveD", "\n"], "spaces": [false, false, false, true, false, false, true, false, false, false], "norm_overrides": {"0": "doing", "3": "are"}}
+{"text": "…: x.(These'veD'd1@( 1…’ll)。D", "words": ["…", ":", "x.(These'veD'd1@", "(", "1", "…", "’ll)。D"], "spaces": [false, true, false, true, false, false, false], "norm_overrides": {}}
+{"text": "everyD  |1\t< (¬_¬)\n", "words": ["everyD", " ", "|1", "\t", "<", "(¬_¬)", "\n"], "spaces": [true, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "/'\tit’d’ve(\n", "words": ["/", "'", "\t", "it", "’d", "’ve", "(", "\n"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {"4": "would", "5": "have"}}
+{"text": "There’d’ve) ain'tDdobecoming11:What’ve\t¡\t\t“)", "words": ["There", "’d", "’ve", ")", "ain'tDdobecoming11", ":", "What’ve", "\t", "¡", "\t\t", "“", ")"], "spaces": [false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"1": "would", "2": "have"}}
+{"text": "behind1\tHellve\t\t", "words": ["behind1", "\t", "He", "ll", "ve", "\t\t"], "spaces": [false, false, false, false, false, false], "norm_overrides": {"3": "will", "4": "have"}}
+{"text": "DDand   ,D- (.«\t", "words": ["DDand", "  ", ",", "D-", "(", ".", "«", "\t"], "spaces": [true, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "be…whenllve),D", "words": ["be", "…", "whenllve),D"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "@   ،.].\televen\thavex@,Theyllve  I'll've->", "words": ["@", "  ", "،", ".", "]", ".", "\t", "eleven", "\t", "havex@,Theyllve", " ", "I'll've-", ">"], "spaces": [true, false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "xalready' -  ,- -( ", "words": ["xalready", "'", "-", " ", ",", "-", "-", "("], "spaces": [false, true, true, false, false, true, false, true], "norm_overrides": {"3": "  "}}
+{"text": "…:！  alone(These’re\tThere’d’ve…'m)", "words": ["…", ":", "！", " ", "alone(These’re", "\t", "There’d’ve", "…", "'m", ")"], "spaces": [false, false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ").( ", "words": [")", ".", "("], "spaces": [false, false, true], "norm_overrides": {}}
+{"text": "Whatll We’re\nevery… ,)\t", "words": ["What", "ll", "We", "’re", "\n", "every", "…", ",", ")", "\t"], "spaces": [false, true, false, false, false, false, true, false, false, false], "norm_overrides": {"1": "will", "3": "are"}}

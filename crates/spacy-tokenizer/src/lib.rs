@@ -43,6 +43,8 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::Path;
 use std::sync::Arc;
 
+pub mod lang;
+
 pub const EN_RULES_JSON: &str = include_str!("data/en_rules.json");
 pub const EN_EXCEPTIONS_JSON: &str = include_str!("data/en_exceptions.json");
 pub const EN_STOP_WORDS_JSON: &str = include_str!("data/en_stop_words.json");
@@ -58,6 +60,12 @@ pub enum Error {
     /// Mirrors spaCy Errors.E997 / E056: exception ORTHs don't concatenate to
     /// the rule text (or Errors.E1005: attrs beyond ORTH/NORM).
     InvalidRule(String),
+    /// Unknown language code in [`lang::try_rules`]; the message lists all
+    /// supported codes.
+    UnknownLanguage(String),
+    /// Mirrors spaCy Errors.E194: destructive segmentation output cannot be
+    /// aligned with the original text (`util.get_words_and_spaces`).
+    Segmentation(String),
 }
 
 impl std::fmt::Display for Error {
@@ -70,6 +78,12 @@ impl std::fmt::Display for Error {
                 write!(f, "regex compile failed for {pattern:?}: {msg}")
             }
             Error::InvalidRule(why) => write!(f, "invalid tokenizer rule: {why}"),
+            Error::UnknownLanguage(code) => write!(
+                f,
+                "unknown language code {code:?}; supported codes: {}",
+                lang::supported_codes().join(", ")
+            ),
+            Error::Segmentation(why) => write!(f, "segmentation error: {why}"),
         }
     }
 }
@@ -199,7 +213,9 @@ fn re_match(re: &fancy_regex::Regex, s: &str) -> bool {
 
 /// Python `str.isspace()` includes U+001C-U+001F (bidirectional B/S classes),
 /// which Rust's `char::is_whitespace` (Unicode White_Space property) does not.
-fn py_isspace(c: char) -> bool {
+/// Public for the tokenizer.explain consumer (crates/spacy): Python
+/// `str.isspace()` semantics including the U+001C-U+001F difference.
+pub fn py_isspace(c: char) -> bool {
     c.is_whitespace() || matches!(c, '\u{1c}'..='\u{1f}')
 }
 
@@ -578,7 +594,8 @@ impl Tokenizer {
 
     /// Port of `_apply_special_cases` (PhraseMatcher stage): find exception
     /// token sequences in the finished doc, filter overlaps longest-first,
-    /// and replace spans whose concatenated text equals the rule text.
+    /// and replace each surviving span by the exception registered under the
+    /// span's own text.
     fn apply_special_cases(
         &self,
         words: &mut Vec<String>,
@@ -589,45 +606,49 @@ impl Tokenizer {
             return;
         }
         // PhraseMatcher.find_matches: all occurrences of every registered
-        // phrase (ORTH sequences, spaces not compared).
-        let mut matches: Vec<(usize, usize, usize)> = Vec::new(); // (start, end, phrase idx)
-        for (pi, (_, phrase)) in self.special_phrases.iter().enumerate() {
+        // phrase (ORTH sequences, spaces not compared). Matches are plain
+        // (start, end) spans — the Cython SpanC carries no rule reference.
+        let mut matches: Vec<(usize, usize)> = Vec::new();
+        for (_, phrase) in &self.special_phrases {
             let n = phrase.len();
             if n == 0 || n > words.len() {
                 continue;
             }
             for i in 0..=words.len() - n {
                 if words[i..i + n].iter().zip(phrase.iter()).all(|(w, p)| w == p) {
-                    matches.push((i, i + n, pi));
+                    matches.push((i, i + n));
                 }
             }
         }
         if matches.is_empty() {
             return;
         }
-        // `_filter_special_spans`: sort by (length asc, start desc), walk in
-        // reverse (longest first, ties leftmost), keep spans whose start and
-        // end-1 token indices are unseen, then re-sort by start. Note the
-        // faithful quirk: seen-token insertion happens for EVERY span, even
-        // dropped ones — a dropped middle span still blocks later overlaps.
+        // `_filter_special_spans`: sort by (length asc, start desc) per
+        // len_start_cmp, walk in reverse (longest first, ties leftmost), keep
+        // spans whose start and end-1 token indices are unseen, then re-sort
+        // by start (start_cmp). Note the faithful quirk: seen-token insertion
+        // happens for EVERY span, even dropped ones — a dropped middle span
+        // still blocks later overlaps. (The Cython std::sort is unstable, but
+        // fully-equal spans are indistinguishable here, so the tie order has
+        // no observable effect.)
         matches.sort_by(|a, b| {
             let la = a.1 - a.0;
             let lb = b.1 - b.0;
             la.cmp(&lb).then_with(|| b.0.cmp(&a.0))
         });
         let mut seen: HashSet<usize> = HashSet::new();
-        let mut filtered: Vec<(usize, usize, usize)> = Vec::new();
-        for &(start, end, pi) in matches.iter().rev() {
+        let mut filtered: Vec<(usize, usize)> = Vec::new();
+        for &(start, end) in matches.iter().rev() {
             let keep = !seen.contains(&start) && !seen.contains(&(end - 1));
             for k in start..end {
                 seen.insert(k);
             }
             if keep {
-                filtered.push((start, end, pi));
+                filtered.push((start, end));
             }
         }
-        filtered.sort_by_key(|m| m.0);
-        let by_start: HashMap<usize, (usize, usize, usize)> =
+        filtered.sort_by_key(|&(s, _e)| s);
+        let by_start: HashMap<usize, (usize, usize)> =
             filtered.into_iter().map(|m| (m.0, m)).collect();
         // `_prepare_special_spans` + `_retokenize_special_spans`.
         let mut out_words = Vec::with_capacity(words.len());
@@ -635,12 +656,15 @@ impl Tokenizer {
         let mut out_norms = Vec::with_capacity(words.len());
         let mut i = 0usize;
         while i < words.len() {
-            if let Some(&(s, e, pi)) = by_start.get(&i) {
-                let key = &self.special_phrases[pi].0;
+            if let Some(&(s, e)) = by_start.get(&i) {
                 // Span.text: text_with_ws minus the last token's trailing
-                // whitespace (see span.pyx). The Cython code looks up
-                // `self._rules[span.text]` and copies the original tokens
-                // when the lookup fails.
+                // whitespace (see span.pyx). The Cython code then looks the
+                // rule up BY SPAN TEXT (`self._rules.get(span.text)` /
+                // `_specials.get(hash_string(span.text))`) and copies the
+                // original tokens when the lookup fails. Looking up by span
+                // text (rather than by which registered phrase matched) is
+                // load-bearing when several exception keys tokenize to the
+                // same token sequence (e.g. es "Ee. Uu." / "Ee.Uu.").
                 let mut span_text = String::new();
                 for j in s..e {
                     span_text.push_str(&words[j]);
@@ -651,23 +675,21 @@ impl Tokenizer {
                 if s < e && spaces[e - 1] {
                     span_text.pop();
                 }
-                if span_text == key.as_str() {
-                    if let Some(exc) = self.exceptions.get(key.as_str()) {
-                        // Replacement tokens come from the fused cached rule:
-                        // ORTH for the word, NORM for the norm override.
-                        for (orth, norm) in exc.orths.iter().zip(exc.norms.iter()) {
-                            out_words.push(orth.clone());
-                            out_spaces.push(false);
-                            out_norms.push(norm.clone());
-                        }
-                        // The last replacement token inherits the span's
-                        // original trailing-space flag (orig_final_spacy).
-                        if let Some(last) = out_spaces.last_mut() {
-                            *last = spaces[e - 1];
-                        }
-                        i = e;
-                        continue;
+                if let Some(exc) = self.exceptions.get(span_text.as_str()) {
+                    // Replacement tokens come from the fused cached rule:
+                    // ORTH for the word, NORM for the norm override.
+                    for (orth, norm) in exc.orths.iter().zip(exc.norms.iter()) {
+                        out_words.push(orth.clone());
+                        out_spaces.push(false);
+                        out_norms.push(norm.clone());
                     }
+                    // The last replacement token inherits the span's
+                    // original trailing-space flag (orig_final_spacy).
+                    if let Some(last) = out_spaces.last_mut() {
+                        *last = spaces[e - 1];
+                    }
+                    i = e;
+                    continue;
                 }
             }
             out_words.push(words[i].clone());

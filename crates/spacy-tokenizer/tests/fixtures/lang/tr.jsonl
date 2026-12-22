@@ -1,0 +1,455 @@
+{"text": "", "words": [], "spaces": [], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "  ", "words": ["  "], "spaces": [false], "norm_overrides": {}}
+{"text": "\n", "words": ["\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\t", "words": ["\t"], "spaces": [false], "norm_overrides": {}}
+{"text": " \n\t ", "words": [" \n\t "], "spaces": [false], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "　", "words": ["　"], "spaces": [false], "norm_overrides": {}}
+{"text": "a  b", "words": ["a", " ", "b"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "a\t\tb", "words": ["a", "\t\t", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a b", "words": ["a", " ", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "  tight space", "words": ["  ", "tight", " ", "space"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "a\nb c\n\nd", "words": ["a", "\n", "b", "c", "\n\n", "d"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "line1\r\nline2", "words": ["line1", "\r\n", "line2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "trailing space ", "words": ["trailing", "space"], "spaces": [true, true], "norm_overrides": {}}
+{"text": " leading space", "words": [" ", "leading", "space"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "both  ends  ", "words": ["both", " ", "ends", " "], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": " \t\n mixed ws ", "words": [" \t\n ", "mixed", "ws"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "a\u001cb", "words": ["a", "\u001c", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\u001c\u001d\u001e\u001f", "words": ["\u001c\u001d\u001e\u001f"], "spaces": [false], "norm_overrides": {}}
+{"text": "ab", "words": ["a", "", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a​b", "words": ["a​b"], "spaces": [false], "norm_overrides": {}}
+{"text": "3.14", "words": ["3.14"], "spaces": [false], "norm_overrides": {}}
+{"text": "3,000", "words": ["3,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "1.2.3.4", "words": ["1.2.3.4"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30", "words": ["10:30"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30:45", "words": ["10:30:45"], "spaces": [false], "norm_overrides": {}}
+{"text": "1/2", "words": ["1/2"], "spaces": [false], "norm_overrides": {}}
+{"text": "3/4 cup", "words": ["3/4", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "½ cup", "words": ["½", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "±5", "words": ["±5"], "spaces": [false], "norm_overrides": {}}
+{"text": "~10", "words": ["~10"], "spaces": [false], "norm_overrides": {}}
+{"text": "+42", "words": ["+42"], "spaces": [false], "norm_overrides": {}}
+{"text": "-17", "words": ["-17"], "spaces": [false], "norm_overrides": {}}
+{"text": "3+4=7", "words": ["3", "+", "4=7"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "1990s", "words": ["1990s"], "spaces": [false], "norm_overrides": {}}
+{"text": "0x1F", "words": ["0x1F"], "spaces": [false], "norm_overrides": {}}
+{"text": "5km", "words": ["5", "km"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "100%", "words": ["100", "%"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "$100", "words": ["$", "100"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "€50", "words": ["€", "50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "£3.50", "words": ["£", "3.50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¥2000", "words": ["¥", "2000"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₹500", "words": ["₹", "500"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₽400", "words": ["₽", "400"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5$6", "words": ["5$6"], "spaces": [false], "norm_overrides": {}}
+{"text": "$3.50,$4.20", "words": ["$", "3.50,$4.20"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "+1 (555) 123-4567", "words": ["+1", "(", "555", ")", "123", "-", "4567"], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "555-123-4567", "words": ["555", "-", "123", "-", "4567"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "(212) 555-0123", "words": ["(", "212", ")", "555", "-", "0123"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "https://www.example.com", "words": ["https://www.example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "http://example.com/path?q=1&r=2", "words": ["http://example.com/path?q=1&r=2"], "spaces": [false], "norm_overrides": {}}
+{"text": "https://example.com:8080/a/b?c=d#frag", "words": ["https://example.com:8080/a/b?c=d#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com", "words": ["example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.co", "words": ["example.co"], "spaces": [false], "norm_overrides": {}}
+{"text": "Example.COM", "words": ["Example", ".", "COM"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo-bar.example.co.uk", "words": ["foo-bar.example.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "www.example.com.", "words": ["www.example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Visit https://example.com today", "words": ["Visit", "https://example.com", "today"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "http://user:pass@example.com:8080/x", "words": ["http://user:pass@example.com:8080/x"], "spaces": [false], "norm_overrides": {}}
+{"text": "ftp://files.example.org", "words": ["ftp://files.example.org"], "spaces": [false], "norm_overrides": {}}
+{"text": "mailto:someone@example.com", "words": ["mailto:someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "someone@example.com", "words": ["someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo@bar.co.uk", "words": ["foo@bar.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com/path#frag", "words": ["example.com/path#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com.", "words": ["example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "example.com,", "words": ["example.com", ","], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a.io", "words": ["a.io"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.c", "words": ["example.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "see http://x.com.", "words": ["see", "http://x.com", "."], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "localhost:5000", "words": ["localhost:5000"], "spaces": [false], "norm_overrides": {}}
+{"text": "127.0.0.1:8080", "words": ["127.0.0.1:8080"], "spaces": [false], "norm_overrides": {}}
+{"text": "email me at foo.bar@example.com please", "words": ["email", "me", "at", "foo.bar@example.com", "please"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "FOO@BAR.COM", "words": ["FOO@BAR.COM"], "spaces": [false], "norm_overrides": {}}
+{"text": "a@b.c", "words": ["a@b.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "/usr/local/bin/python3", "words": ["/usr", "/", "local", "/", "bin", "/", "python3"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "C:\\Program Files\\App", "words": ["C:\\Program", "Files\\App"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "~/Documents/file.txt", "words": ["~/Documents", "/", "file.txt"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "path/to/file.py:42", "words": ["path", "/", "to", "/", "file.py:42"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "@user", "words": ["@user"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user_name", "words": ["@user_name"], "spaces": [false], "norm_overrides": {}}
+{"text": "hi @you!", "words": ["hi", "@you", "!"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "#blessed", "words": ["#", "blessed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "#NYC2024", "words": ["#", "NYC2024"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "@user.#mix", "words": ["@user.#mix"], "spaces": [false], "norm_overrides": {}}
+{"text": "real-time", "words": ["real", "-", "time"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "e-mail", "words": ["e", "-", "mail"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "mother-in-law", "words": ["mother", "-", "in", "-", "law"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "a--b", "words": ["a", "--", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a---b", "words": ["a", "---", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a-b-c-d", "words": ["a", "-", "b", "-", "c", "-", "d"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-start", "words": ["-start"], "spaces": [false], "norm_overrides": {}}
+{"text": "end-", "words": ["end-"], "spaces": [false], "norm_overrides": {}}
+{"text": "--", "words": ["--"], "spaces": [false], "norm_overrides": {}}
+{"text": "a - b", "words": ["a", "-", "b"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello—world", "words": ["hello", "—", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello — world", "words": ["hello", "—", "world"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello–world", "words": ["hello", "–", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "x—", "words": ["x", "—"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "—x", "words": ["—", "x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "———", "words": ["—", "—", "—"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "wait…", "words": ["wait", "…"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "so……", "words": ["so", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "………", "words": ["…", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a…b", "words": ["a", "…", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "…a", "words": ["…", "a"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".....", "words": ["....."], "spaces": [false], "norm_overrides": {}}
+{"text": "..", "words": [".."], "spaces": [false], "norm_overrides": {}}
+{"text": "a..b", "words": ["a", "..", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a...b", "words": ["a", "...", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "end.", "words": ["end", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".start", "words": [".start"], "spaces": [false], "norm_overrides": {}}
+{"text": "He said \"hi\" there", "words": ["He", "said", "\"", "hi", "\"", "there"], "spaces": [true, true, false, false, true, false], "norm_overrides": {}}
+{"text": "It's 'so' \"quoted\"", "words": ["It", "'s", "'", "so", "'", "\"", "quoted", "\""], "spaces": [false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "''", "words": ["'", "'"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "\"'\"", "words": ["\"", "'", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "''x''", "words": ["'", "'", "x", "'", "'"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "\"a\"b\"c\"", "words": ["\"", "a\"b\"c", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "“curly”", "words": ["“", "curly", "”"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "„low“", "words": ["„", "low", "“"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«guillemet»", "words": ["«", "guillemet", "»"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "《corner》", "words": ["《", "corner", "》"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "「kagi」", "words": ["「", "kagi", "」"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(parenthetical)", "words": ["(", "parenthetical", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "[bracket]", "words": ["[", "bracket", "]"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "{brace}", "words": ["{", "brace", "}"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<angle>", "words": ["<", "angle", ">"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "f(x)", "words": ["f(x", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "array[0]", "words": ["array[0", "]"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "([]){}", "words": ["(", "[", "]", ")", "{", "}"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")(", "words": [")", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "}{", "words": ["}", "{"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "(unclosed", "words": ["(", "unclosed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "unclosed)", "words": ["unclosed", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "!!!", "words": ["!", "!", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "?!", "words": ["?", "!"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…?!", "words": ["…", "?", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«»", "words": ["«", "»"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~~~", "words": ["~~~"], "spaces": [false], "norm_overrides": {}}
+{"text": "-", "words": ["-"], "spaces": [false], "norm_overrides": {}}
+{"text": "___", "words": ["_", "_", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "###", "words": ["#", "#", "#"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(((", "words": ["(", "(", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",.;:", "words": [",", ".", ";", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "!?…", "words": ["!", "?", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "؟؟", "words": ["؟", "؟"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¡¿", "words": ["¡", "¿"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wait, what?!", "words": ["wait", ",", "what", "?", "!"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Stop!!! Now?", "words": ["Stop", "!", "!", "!", "Now", "?"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "(like this).", "words": ["(", "like", "this", ")", "."], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "a, b, c", "words": ["a", ",", "b", ",", "c"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one; two; three", "words": ["one", ";", "two", ";", "three"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one: two", "words": ["one", ":", "two"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "Hello?World", "words": ["Hello?World"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar", "words": ["foo", ",", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo;bar", "words": ["foo;bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo:bar", "words": ["foo", ":", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo!bar", "words": ["foo!bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo.bar", "words": ["foo.bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar,baz", "words": ["foo", ",", "bar", ",", "baz"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "A,B", "words": ["A", ",", "B"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":)", "words": [":", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ":-)", "words": [":", "-", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":( :)", "words": [":", "(", ":", ")"], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "xD", "words": ["xD"], "spaces": [false], "norm_overrides": {}}
+{"text": "XD", "words": ["XD"], "spaces": [false], "norm_overrides": {}}
+{"text": "<3", "words": ["<", "3"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "^_^", "words": ["^_^"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.O", "words": ["o", ".", "O"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "O.o", "words": ["O.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.0", "words": ["0.0"], "spaces": [false], "norm_overrides": {}}
+{"text": ";)", "words": [";", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "=D", "words": ["=", "D"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¯\\_(ツ)_/¯", "words": ["¯\\_(ツ)_/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.v", "words": ["v.v"], "spaces": [false], "norm_overrides": {}}
+{"text": "👋", "words": ["👋"], "spaces": [false], "norm_overrides": {}}
+{"text": "😀😀", "words": ["😀", "😀"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "❤️", "words": ["❤", "️"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "👨‍👩‍👧", "words": ["👨", "‍", "👩", "‍", "👧"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "你好世界", "words": ["你好世界"], "spaces": [false], "norm_overrides": {}}
+{"text": "中文和English混合", "words": ["中文和English混合"], "spaces": [false], "norm_overrides": {}}
+{"text": "這是測試。", "words": ["這是測試", "。"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "カタカナひらがな", "words": ["カタカナひらがな"], "spaces": [false], "norm_overrides": {}}
+{"text": "mixed中文text", "words": ["mixed中文text"], "spaces": [false], "norm_overrides": {}}
+{"text": "مرحبا بالعالم", "words": ["مرحبا", "بالعالم"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "العربية ٣ ٤", "words": ["العربية", "٣", "٤"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "עברית", "words": ["עברית"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ελληνικά", "words": ["Ελληνικά"], "spaces": [false], "norm_overrides": {}}
+{"text": "Русский текст", "words": ["Русский", "текст"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "_forum_user", "words": ["_", "forum_user"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "_spam_", "words": ["_", "spam", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "words": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "spaces": [false], "norm_overrides": {}}
+{"text": "xxxxxxxxxx…yyyyyyyyyy", "words": ["xxxxxxxxxx", "…", "yyyyyyyyyy"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂🙂🙂", "words": ["🙂", "🙂", "🙂"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello🙂world", "words": ["hello", "🙂", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂", "words": ["🙂"], "spaces": [false], "norm_overrides": {}}
+{"text": "A.B.D.", "words": ["A.B.D."], "spaces": [false], "norm_overrides": {"0": "Amerika"}}
+{"text": "AB", "words": ["AB"], "spaces": [false], "norm_overrides": {"0": "Avrupa Birliği"}}
+{"text": "ABD", "words": ["ABD"], "spaces": [false], "norm_overrides": {"0": "Amerika"}}
+{"text": "ABS", "words": ["ABS"], "spaces": [false], "norm_overrides": {"0": "fren"}}
+{"text": "AOÇ", "words": ["AOÇ"], "spaces": [false], "norm_overrides": {}}
+{"text": "ASKİ", "words": ["ASKİ"], "spaces": [false], "norm_overrides": {}}
+{"text": "Alb.", "words": ["Alb."], "spaces": [false], "norm_overrides": {"0": "albay"}}
+{"text": "Ank.", "words": ["Ank."], "spaces": [false], "norm_overrides": {"0": "Ankara"}}
+{"text": "Apt.", "words": ["Apt."], "spaces": [false], "norm_overrides": {"0": "apartmanı"}}
+{"text": "Ar.Gör.", "words": ["Ar.Gör."], "spaces": [false], "norm_overrides": {}}
+{"text": "Arş.Gör.", "words": ["Arş.Gör."], "spaces": [false], "norm_overrides": {}}
+{"text": "As.İz.", "words": ["As.İz."], "spaces": [false], "norm_overrides": {}}
+{"text": "Asb.", "words": ["Asb."], "spaces": [false], "norm_overrides": {"0": "astsubay"}}
+{"text": "Astsb.", "words": ["Astsb."], "spaces": [false], "norm_overrides": {"0": "astsubay"}}
+{"text": "Atğm", "words": ["Atğm"], "spaces": [false], "norm_overrides": {"0": "asteğmen"}}
+{"text": "Av.", "words": ["Av."], "spaces": [false], "norm_overrides": {"0": "avukat"}}
+{"text": "BDDK", "words": ["BDDK"], "spaces": [false], "norm_overrides": {}}
+{"text": "BJK", "words": ["BJK"], "spaces": [false], "norm_overrides": {"0": "Beşiktaş"}}
+{"text": "Bağ-kur", "words": ["Bağ-kur"], "spaces": [false], "norm_overrides": {"0": "Bağkur"}}
+{"text": "Bnb.", "words": ["Bnb."], "spaces": [false], "norm_overrides": {"0": "binbaşı"}}
+{"text": "Bul.", "words": ["Bul."], "spaces": [false], "norm_overrides": {"0": "bulvarı"}}
+{"text": "Bçvş.", "words": ["Bçvş."], "spaces": [false], "norm_overrides": {"0": "başçavuş"}}
+{"text": "Böl.", "words": ["Böl."], "spaces": [false], "norm_overrides": {"0": "bölümü"}}
+{"text": "Bşk.", "words": ["Bşk."], "spaces": [false], "norm_overrides": {"0": "başkanlığı"}}
+{"text": "Bştbp.", "words": ["Bştbp."], "spaces": [false], "norm_overrides": {"0": "baştabip"}}
+{"text": "Cad.", "words": ["Cad."], "spaces": [false], "norm_overrides": {"0": "caddesi"}}
+{"text": "Doç.", "words": ["Doç."], "spaces": [false], "norm_overrides": {"0": "doçent"}}
+{"text": "Dr.", "words": ["Dr."], "spaces": [false], "norm_overrides": {"0": "doktor"}}
+{"text": "Dz.", "words": ["Dz."], "spaces": [false], "norm_overrides": {"0": "deniz"}}
+{"text": "Dz.K.K.lığı", "words": ["Dz.K.K.lığı"], "spaces": [false], "norm_overrides": {}}
+{"text": "Dz.Kuv.", "words": ["Dz.Kuv."], "spaces": [false], "norm_overrides": {}}
+{"text": "Dz.Kuv.K.", "words": ["Dz.Kuv.K."], "spaces": [false], "norm_overrides": {}}
+{"text": "ESA", "words": ["ESA"], "spaces": [false], "norm_overrides": {"0": "Avrupa uzay ajansı"}}
+{"text": "Ecz.", "words": ["Ecz."], "spaces": [false], "norm_overrides": {"0": "eczanesi"}}
+{"text": "FB", "words": ["FB"], "spaces": [false], "norm_overrides": {"0": "Fenerbahçe"}}
+{"text": "Fak.", "words": ["Fak."], "spaces": [false], "norm_overrides": {"0": "fakültesi"}}
+{"text": "GATA", "words": ["GATA"], "spaces": [false], "norm_overrides": {}}
+{"text": "GS", "words": ["GS"], "spaces": [false], "norm_overrides": {"0": "Galatasaray"}}
+{"text": "Gn.", "words": ["Gn."], "spaces": [false], "norm_overrides": {"0": "genel"}}
+{"text": "Gn.Kur.", "words": ["Gn.Kur."], "spaces": [false], "norm_overrides": {"0": "Genelkurmay"}}
+{"text": "Gnkur.", "words": ["Gnkur."], "spaces": [false], "norm_overrides": {"0": "Genelkurmay"}}
+{"text": "Hs.Uzm.", "words": ["Hs.Uzm."], "spaces": [false], "norm_overrides": {}}
+{"text": "Hst.", "words": ["Hst."], "spaces": [false], "norm_overrides": {"0": "hastanesi"}}
+{"text": "Hv.", "words": ["Hv."], "spaces": [false], "norm_overrides": {"0": "hava"}}
+{"text": "Hv.K.K.lığı", "words": ["Hv.K.K.lığı"], "spaces": [false], "norm_overrides": {}}
+{"text": "Hv.Kuv.", "words": ["Hv.Kuv."], "spaces": [false], "norm_overrides": {}}
+{"text": "Hv.Kuv.K.", "words": ["Hv.Kuv.K."], "spaces": [false], "norm_overrides": {}}
+{"text": "Hz.", "words": ["Hz."], "spaces": [false], "norm_overrides": {"0": "hazreti"}}
+{"text": "Hz.Öz.", "words": ["Hz.Öz."], "spaces": [false], "norm_overrides": {}}
+{"text": "Jeol.", "words": ["Jeol."], "spaces": [false], "norm_overrides": {"0": "jeoloji"}}
+{"text": "KBB", "words": ["KBB"], "spaces": [false], "norm_overrides": {}}
+{"text": "Korg.", "words": ["Korg."], "spaces": [false], "norm_overrides": {"0": "korgeneral"}}
+{"text": "Kur.", "words": ["Kur."], "spaces": [false], "norm_overrides": {"0": "kurmay"}}
+{"text": "Kur.Bşk.", "words": ["Kur.Bşk."], "spaces": [false], "norm_overrides": {}}
+{"text": "Kuv.", "words": ["Kuv."], "spaces": [false], "norm_overrides": {"0": "kuvvetleri"}}
+{"text": "Ltd.", "words": ["Ltd."], "spaces": [false], "norm_overrides": {"0": "limited"}}
+{"text": "M.S.", "words": ["M.S."], "spaces": [false], "norm_overrides": {}}
+{"text": "M.Ö.", "words": ["M.Ö."], "spaces": [false], "norm_overrides": {}}
+{"text": "Mah.", "words": ["Mah."], "spaces": [false], "norm_overrides": {"0": "mahallesi"}}
+{"text": "Müh.", "words": ["Müh."], "spaces": [false], "norm_overrides": {"0": "mühendisliği"}}
+{"text": "Onb.", "words": ["Onb."], "spaces": [false], "norm_overrides": {"0": "onbaşı"}}
+{"text": "Ord.", "words": ["Ord."], "spaces": [false], "norm_overrides": {"0": "ordinaryüs"}}
+{"text": "Org.", "words": ["Org."], "spaces": [false], "norm_overrides": {"0": "orgeneral"}}
+{"text": "Ped.", "words": ["Ped."], "spaces": [false], "norm_overrides": {"0": "pedagoji"}}
+{"text": "Prof.", "words": ["Prof."], "spaces": [false], "norm_overrides": {"0": "profesör"}}
+{"text": "RTÜK", "words": ["RTÜK"], "spaces": [false], "norm_overrides": {"0": "radyo ve televizyon üst kurulu"}}
+{"text": "Sb.", "words": ["Sb."], "spaces": [false], "norm_overrides": {"0": "subay"}}
+{"text": "Sn.", "words": ["Sn."], "spaces": [false], "norm_overrides": {"0": "sayın"}}
+{"text": "Sok.", "words": ["Sok."], "spaces": [false], "norm_overrides": {"0": "sokak"}}
+{"text": "T.C.", "words": ["T.C."], "spaces": [false], "norm_overrides": {}}
+{"text": "TBMM", "words": ["TBMM"], "spaces": [false], "norm_overrides": {}}
+{"text": "TC", "words": ["TC"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tbp.", "words": ["Tbp."], "spaces": [false], "norm_overrides": {"0": "tabip"}}
+{"text": "Tel.", "words": ["Tel."], "spaces": [false], "norm_overrides": {"0": "telefon"}}
+{"text": "Tug.", "words": ["Tug."], "spaces": [false], "norm_overrides": {"0": "tugay"}}
+{"text": "Tuğg.", "words": ["Tuğg."], "spaces": [false], "norm_overrides": {"0": "tuğgeneral"}}
+{"text": "TÜİK", "words": ["TÜİK"], "spaces": [false], "norm_overrides": {"0": "Türkiye istatistik kurumu"}}
+{"text": "Tümg.", "words": ["Tümg."], "spaces": [false], "norm_overrides": {"0": "tümgeneral"}}
+{"text": "Tğm.", "words": ["Tğm."], "spaces": [false], "norm_overrides": {"0": "teğmen"}}
+{"text": "Uzm.", "words": ["Uzm."], "spaces": [false], "norm_overrides": {"0": "uzman"}}
+{"text": "Y.Mim.", "words": ["Y.Mim."], "spaces": [false], "norm_overrides": {}}
+{"text": "Y.Müh.", "words": ["Y.Müh."], "spaces": [false], "norm_overrides": {}}
+{"text": "Yar.", "words": ["Yar."], "spaces": [false], "norm_overrides": {"0": "yardımcı"}}
+{"text": "Yar.Doç.", "words": ["Yar.Doç."], "spaces": [false], "norm_overrides": {}}
+{"text": "Yard.", "words": ["Yard."], "spaces": [false], "norm_overrides": {"0": "yardımcı"}}
+{"text": "Yard.Doç.", "words": ["Yard.Doç."], "spaces": [false], "norm_overrides": {}}
+{"text": "Yb.", "words": ["Yb."], "spaces": [false], "norm_overrides": {"0": "yarbay"}}
+{"text": "Yd.Sb.", "words": ["Yd.Sb."], "spaces": [false], "norm_overrides": {}}
+{"text": "Yrd.", "words": ["Yrd."], "spaces": [false], "norm_overrides": {"0": "yardımcı"}}
+{"text": "Yrd.Doç.", "words": ["Yrd.Doç."], "spaces": [false], "norm_overrides": {}}
+{"text": "YÖK", "words": ["YÖK"], "spaces": [false], "norm_overrides": {}}
+{"text": "apt.", "words": ["apt."], "spaces": [false], "norm_overrides": {"0": "apartmanı"}}
+{"text": "as.iz.", "words": ["as.iz."], "spaces": [false], "norm_overrides": {}}
+{"text": "bk.", "words": ["bk."], "spaces": [false], "norm_overrides": {"0": "bakınız"}}
+{"text": "bknz.", "words": ["bknz."], "spaces": [false], "norm_overrides": {"0": "bakınız"}}
+{"text": "bnb.", "words": ["bnb."], "spaces": [false], "norm_overrides": {"0": "binbaşı"}}
+{"text": "bul.", "words": ["bul."], "spaces": [false], "norm_overrides": {"0": "bulvarı"}}
+{"text": "bçvş.", "words": ["bçvş."], "spaces": [false], "norm_overrides": {"0": "başçavuş"}}
+{"text": "böl.", "words": ["böl."], "spaces": [false], "norm_overrides": {"0": "bölümü"}}
+{"text": "bşk.", "words": ["bşk."], "spaces": [false], "norm_overrides": {"0": "başkanlığı"}}
+{"text": "bştbp.", "words": ["bştbp."], "spaces": [false], "norm_overrides": {"0": "baştabip"}}
+{"text": "cad.", "words": ["cad."], "spaces": [false], "norm_overrides": {"0": "caddesi"}}
+{"text": "dak.", "words": ["dak."], "spaces": [false], "norm_overrides": {"0": "dakika"}}
+{"text": "dk.", "words": ["dk."], "spaces": [false], "norm_overrides": {"0": "dakika"}}
+{"text": "doğ.", "words": ["doğ."], "spaces": [false], "norm_overrides": {}}
+{"text": "dr.", "words": ["dr."], "spaces": [false], "norm_overrides": {"0": "doktor"}}
+{"text": "drl.", "words": ["drl."], "spaces": [false], "norm_overrides": {"0": "derleyen"}}
+{"text": "dzl.", "words": ["dzl."], "spaces": [false], "norm_overrides": {"0": "düzenleyen"}}
+{"text": "ecz.", "words": ["ecz."], "spaces": [false], "norm_overrides": {"0": "eczanesi"}}
+{"text": "ekon.", "words": ["ekon."], "spaces": [false], "norm_overrides": {"0": "ekonomi"}}
+{"text": "gr.", "words": ["gr."], "spaces": [false], "norm_overrides": {"0": "gram"}}
+{"text": "hst.", "words": ["hst."], "spaces": [false], "norm_overrides": {"0": "hastanesi"}}
+{"text": "huk.", "words": ["huk."], "spaces": [false], "norm_overrides": {"0": "hukuk"}}
+{"text": "jeol.", "words": ["jeol."], "spaces": [false], "norm_overrides": {"0": "jeoloji"}}
+{"text": "ltd.", "words": ["ltd."], "spaces": [false], "norm_overrides": {"0": "limited"}}
+{"text": "mah.", "words": ["mah."], "spaces": [false], "norm_overrides": {"0": "mahallesi"}}
+{"text": "max.", "words": ["max."], "spaces": [false], "norm_overrides": {"0": "maksimum"}}
+{"text": "min.", "words": ["min."], "spaces": [false], "norm_overrides": {"0": "minimum"}}
+{"text": "müh.", "words": ["müh."], "spaces": [false], "norm_overrides": {"0": "mühendisliği"}}
+{"text": "prof.", "words": ["prof."], "spaces": [false], "norm_overrides": {"0": "profesör"}}
+{"text": "sn.", "words": ["sn."], "spaces": [false], "norm_overrides": {"0": "saniye"}}
+{"text": "sok.", "words": ["sok."], "spaces": [false], "norm_overrides": {"0": "sokak"}}
+{"text": "tbp.", "words": ["tbp."], "spaces": [false], "norm_overrides": {"0": "tabip"}}
+{"text": "tel.", "words": ["tel."], "spaces": [false], "norm_overrides": {"0": "telefon"}}
+{"text": "telg.", "words": ["telg."], "spaces": [false], "norm_overrides": {"0": "telgraf"}}
+{"text": "tic.", "words": ["tic."], "spaces": [false], "norm_overrides": {"0": "ticaret"}}
+{"text": "tğm.", "words": ["tğm."], "spaces": [false], "norm_overrides": {"0": "teğmen"}}
+{"text": "vb.", "words": ["vb."], "spaces": [false], "norm_overrides": {}}
+{"text": "vs.", "words": ["vs."], "spaces": [false], "norm_overrides": {"0": "vesaire"}}
+{"text": "yy.", "words": ["yy."], "spaces": [false], "norm_overrides": {"0": "yüzyıl"}}
+{"text": "Çvş.", "words": ["Çvş."], "spaces": [false], "norm_overrides": {"0": "çavuş"}}
+{"text": "Üni.", "words": ["Üni."], "spaces": [false], "norm_overrides": {"0": "üniversitesi"}}
+{"text": "Ütğm.", "words": ["Ütğm."], "spaces": [false], "norm_overrides": {"0": "üsteğmen"}}
+{"text": "Üçvş.", "words": ["Üçvş."], "spaces": [false], "norm_overrides": {"0": "üstçavuş"}}
+{"text": "çev.", "words": ["çev."], "spaces": [false], "norm_overrides": {"0": "çeviren"}}
+{"text": "çvş.", "words": ["çvş."], "spaces": [false], "norm_overrides": {"0": "çavuş"}}
+{"text": "İSKİ", "words": ["İSKİ"], "spaces": [false], "norm_overrides": {}}
+{"text": "İng.", "words": ["İng."], "spaces": [false], "norm_overrides": {"0": "ingilizce"}}
+{"text": "İst.", "words": ["İst."], "spaces": [false], "norm_overrides": {"0": "İstanbul"}}
+{"text": "Şb.", "words": ["Şb."], "spaces": [false], "norm_overrides": {"0": "şube"}}
+{"text": "Şti.", "words": ["Şti."], "spaces": [false], "norm_overrides": {"0": "şirketi"}}
+{"text": "şb.", "words": ["şb."], "spaces": [false], "norm_overrides": {"0": "şube"}}
+{"text": "şti.", "words": ["şti."], "spaces": [false], "norm_overrides": {"0": "şirketi"}}
+{"text": "acaba acep adamakıllı adeta ait ama amma", "words": ["acaba", "acep", "adamakıllı", "adeta", "ait", "ama", "amma"], "spaces": [true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "anca ancak arada artık aslında aynen ayrıca.", "words": ["anca", "ancak", "arada", "artık", "aslında", "aynen", "ayrıca", "."], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "az açıkça açıkçası bana bari bazen bazı!", "words": ["az", "açıkça", "açıkçası", "bana", "bari", "bazen", "bazı", "!"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "bazısı bazısına bazısında bazısından bazısını bazısının başka?", "words": ["bazısı", "bazısına", "bazısında", "bazısından", "bazısını", "bazısının", "başka", "?"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "başkası başkasına başkasında başkasından başkasını başkasının belki …", "words": ["başkası", "başkasına", "başkasında", "başkasından", "başkasını", "başkasının", "belki", "…"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "ben bende benden beni benim beri beriki «", "words": ["ben", "bende", "benden", "beni", "benim", "beri", "beriki", "«"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "berikinin berikiyi berisi bilcümle bile binaen binaenaleyh»", "words": ["berikinin", "berikiyi", "berisi", "bilcümle", "bile", "binaen", "binaenaleyh", "»"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "biraz birazdan birbiri birbirinde birbirinden birbirine birbirini;", "words": ["biraz", "birazdan", "birbiri", "birbirinde", "birbirinden", "birbirine", "birbirini", ";"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "altmış doksan katrilyon on yedi", "words": ["altmış", "doksan", "katrilyon", "on", "yedi"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+altı", "words": ["+", "altı"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "beş,000", "words": ["beş,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "bin-elli-milyar", "words": ["bin", "-", "elli", "-", "milyar"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "bir iki milyon trilyon üç", "words": ["bir", "iki", "milyon", "trilyon", "üç"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+doksan", "words": ["+", "doksan"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "altmışıncı altıncı beşinci bininci birinci doksanıncı dokuzuncu dördüncü", "words": ["altmışıncı", "altıncı", "beşinci", "bininci", "birinci", "doksanıncı", "dokuzuncu", "dördüncü"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "altmışıncı, altıncı.", "words": ["altmışıncı", ",", "altıncı", "."], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "birkaçınıhuk.':x\t", "words": ["birkaçınıhuk", ".", "':x", "\t"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "|\nOrd.… >-  bazısı birileriDYd.Sb.\n", "words": ["|", "\n", "Ord.", "…", " ", ">", "-", " ", "bazısı", "birileriDYd", ".", "Sb.", "\n"], "spaces": [false, false, false, false, false, false, true, false, true, false, false, false, false], "norm_overrides": {"2": "ordinaryüs", "11": "subay"}}
+{"text": "'(bul.\n\n", "words": ["'", "(", "bul.", "\n\n"], "spaces": [false, false, false, false], "norm_overrides": {"2": "bulvarı"}}
+{"text": " \n*(—1\n» \tben:", "words": [" \n", "*", "(", "—", "1", "\n", "»", "\t", "ben", ":"], "spaces": [false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "KBB'-xmax.:", "words": ["KBB'-xmax", ".", ":"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",1birisini\n>' …ait\nçvş.  ", "words": [",", "1birisini", "\n", ">", "'", "…", "ait", "\n", "çvş.", " "], "spaces": [false, false, false, false, true, false, false, false, true, false], "norm_overrides": {"8": "çavuş"}}
+{"text": "]\n',#'açıkçası(  - _\t [. ", "words": ["]", "\n", "'", ",", "#", "'açıkçası", "(", " ", "-", "_", "\t ", "[", "."], "spaces": [false, false, false, false, false, false, true, false, true, false, false, false, true], "norm_overrides": {}}
+{"text": "Tel.D birkaçında  ", "words": ["Tel.", "D", "birkaçında", " "], "spaces": [false, true, true, false], "norm_overrides": {"0": "telefon"}}
+{"text": "1vs.'", "words": ["1vs", ".", "'"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\"…%'birkaç1birşeyi,  1vs.DAB -(", "words": ["\"", "…", "%", "'", "birkaç1birşeyi", ",", " ", "1vs", ".", "DAB", "-", "("], "spaces": [false, false, false, false, false, true, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "{(şti.x", "words": ["{", "(", "şti.x"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "   } –-bazen\nx\n", "words": ["   ", "}", "–", "-bazen", "\n", "x", "\n"], "spaces": [false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": ">) binaen\t。 ~:D…bile… bazısının' ", "words": [">", ")", " ", "binaen", "\t", "。", "~:D", "…", "bile", "…", "bazısının", "'"], "spaces": [false, false, false, false, false, true, false, false, false, true, false, true], "norm_overrides": {}}
+{"text": "-x؟\n« (x", "words": ["-x", "؟", "\n", "«", "(", "x"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "Onb. bazı… ", "words": ["Onb.", "bazı", "…"], "spaces": [true, false, true], "norm_overrides": {"0": "onbaşı"}}
+{"text": "D1birçoğunun'bile)", "words": ["D1birçoğunun'bile", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…(、\t\tbirice' ama  Onb.:", "words": ["…", "(", "、", "\t\t", "birice", "'", "ama", " ", "Onb.", ":"], "spaces": [false, false, false, false, false, true, true, false, false, false], "norm_overrides": {"8": "onbaşı"}}
+{"text": "bize' ،(", "words": ["bize", "'", " ", "،", "("], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "'11", "words": ["'", "11"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "prof.Dx1؟\t,) Dz.K.K.lığı  }\t\n", "words": ["prof.", "Dx1", "؟", "\t", ",", ")", "Dz.K.K.lığı", " ", "}", "\t\n"], "spaces": [false, false, false, false, false, true, true, false, false, false], "norm_overrides": {"0": "profesör"}}
+{"text": "@:biteviye) -'(1beni  :.birkaçını1\n‘D", "words": ["@:biteviye", ")", " ", "-'(1beni", " ", ":", ".birkaçını1", "\n", "‘", "D"], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "(… —,As.İz.)sok.- ", "words": ["(", "…", "—", ",", "As", ".", "İz.)sok.-"], "spaces": [false, true, false, false, false, false, true], "norm_overrides": {}}
+{"text": "،!xAs.İz.x ", "words": ["،", "!", "xAs", ".", "İz.x"], "spaces": [false, false, false, false, true], "norm_overrides": {}}
+{"text": "Ecz.\nekon.' bazısını)(   Hv.Kuv.1biri \n", "words": ["Ecz.", "\n", "ekon.", "'", " ", "bazısını", ")", "(", "  ", "Hv.", "Kuv.1biri", "\n"], "spaces": [false, false, false, false, false, false, false, true, false, false, true, false], "norm_overrides": {"0": "eczanesi", "2": "ekonomi", "9": "hava"}}
+{"text": "Prof.:Alb.… bende'(, bnb.\tYar.Doç..\n", "words": ["Prof.:Alb", ".", "…", " ", "bende", "'", "(", ",", "bnb.", "\t", "Yar.", "Doç", "..", "\n"], "spaces": [false, false, false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {"8": "binbaşı", "10": "yardımcı"}}
+{"text": "telg.  >:~(1  &. ”  ,…", "words": ["telg.", " ", ">", ":", "~(1", " ", "&", ".", "”", " ", ",", "…"], "spaces": [true, false, false, false, true, false, false, true, true, false, false, false], "norm_overrides": {"0": "telgraf"}}
+{"text": ":,Sb.D başkası:", "words": [":", ",", "Sb.", "D", "başkası", ":"], "spaces": [false, false, false, true, false, false], "norm_overrides": {"2": "subay"}}
+{"text": ":x\nbazısı( 、:birdenbire'((beri  ),…\t  buna'", "words": [":", "x", "\n", "bazısı", "(", " ", "、", ":", "birdenbire'((beri", " ", ")", ",", "…", "\t  ", "buna", "'"], "spaces": [false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-D (bazı( .xYar.1 !-cad.1  ", "words": ["-D", "(", "bazı", "(", ".xYar.1", " ", "!", "-cad.1", " "], "spaces": [true, false, false, true, false, false, false, true, false], "norm_overrides": {}}
+{"text": "–)<(\tbiri…adeta\n", "words": ["–", ")", "<", "(", "\t", "biri", "…", "adeta", "\n"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "bizzat,bu  Dz.K.K.lığı-1D、 )xamma1", "words": ["bizzat", ",", "bu", " ", "Dz.", "K.K.lığı-1D", "、", ")", "xamma1"], "spaces": [false, false, true, false, false, false, true, false, false], "norm_overrides": {"4": "deniz"}}
+{"text": "…binaen BDDK-«\n", "words": ["…", "binaen", "BDDK-", "«", "\n"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "^\t',", "words": ["^", "\t", "'", ","], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": ".&…az-<\nSb.-birkaçına-", "words": [".&", "…", "az-", "<", "\n", "Sb.-birkaçına-"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "}x\\.KBB bknz.:drl.", "words": ["}", "x\\.KBB", "bknz.:drl", "."], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "*)।)'.birkaçında birbiri(！, birçoğuna\n/.", "words": ["*", ")", "।", ")", "'", ".birkaçında", "birbiri", "(", "！", ",", " ", "birçoğuna", "\n", "/."], "spaces": [false, false, false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "arada- ،Dtbp.-'.x\t Onb.  Gnkur.…", "words": ["arada-", " ", "،", "Dtbp.-'.x", "\t ", "Onb.", " ", "Gnkur.", "…"], "spaces": [false, false, false, false, false, true, false, false, false], "norm_overrides": {"5": "onbaşı", "7": "Genelkurmay"}}
+{"text": "।] \tdrl.,\tbirbiri …:", "words": ["।", "]", "\t", "drl.", ",", "\t", "birbiri", "…", ":"], "spaces": [false, true, false, false, false, false, true, false, false], "norm_overrides": {"3": "derleyen"}}
+{"text": "..birçok:Hst.\nbirdenbire\nprof.\tait-–  …", "words": ["..", "birçok", ":", "Hst.", "\n", "birdenbire", "\n", "prof.", "\t", "ait-", "–", " ", "…"], "spaces": [false, false, false, false, false, false, false, false, false, false, true, false, false], "norm_overrides": {"3": "hastanesi", "7": "profesör"}}
+{"text": ".:başkasında.\tx#\nKBB(", "words": [".:başkasında", ".", "\t", "x", "#", "\n", "KBB", "("], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "boşuna(birçoğunun:bk.\t ,gr. birçoğunu1.(", "words": ["boşuna(birçoğunun", ":", "bk.", "\t ", ",", "gr.", "birçoğunu1", ".", "("], "spaces": [false, false, false, false, false, true, false, false, false], "norm_overrides": {"2": "bakınız", "5": "gram"}}
+{"text": "'x\tbeniDbinaen'—\t@xbirice.birkaçına1>\t,\n", "words": ["'x", "\t", "beniDbinaen", "'", "—", "\t", "@xbirice.birkaçına1", ">", "\t", ",", "\n"], "spaces": [false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-tğm.'  —'birisinden)", "words": ["-tğm", ".", "'", " ", "—", "'birisinden", ")"], "spaces": [false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "('…1", "words": ["(", "'", "…", "1"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "tğm.)\nDoç.-)-,…", "words": ["tğm.", ")", "\n", "Doç.-)-", ",", "…"], "spaces": [false, false, false, false, false, false], "norm_overrides": {"0": "teğmen"}}
+{"text": "ABD\tHz.)  … birilerindenx", "words": ["ABD", "\t", "Hz.", ")", " ", "…", "birilerindenx"], "spaces": [false, false, false, true, false, true, false], "norm_overrides": {"0": "Amerika", "2": "hazreti"}}
+{"text": "Yrd.Doç. birşeyi' doğ.  }\t-", "words": ["Yrd.Doç.", "birşeyi", "'", "doğ.", " ", "}", "\t", "-"], "spaces": [true, false, true, true, false, false, false, false], "norm_overrides": {}}
+{"text": "T.C. Y.Mim.,binaen( böl.:>…’…<   tel.\nbirkaçına   ", "words": ["T.C.", "Y.Mim.", ",binaen", "(", "böl.", ":", ">", "…", "’", "…", "<", "  ", "tel.", "\n", "birkaçına", "  "], "spaces": [true, false, false, true, false, false, false, false, false, false, true, false, false, false, true, false], "norm_overrides": {"4": "bölümü", "12": "telefon"}}
+{"text": "…)  bazı:başkasındax\n\n\t:)x 、:", "words": ["…", ")", " ", "bazı", ":", "başkasındax", "\n\n\t", ":", ")", "x", " ", "、", ":"], "spaces": [false, true, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "başkasının)\nbirilerini  ABS'\tÇvş.Dşti.1,(", "words": ["başkasının", ")", "\n", "birilerini", " ", "ABS", "'", "\t", "Çvş.", "Dşti.1", ",", "("], "spaces": [false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"5": "fren", "8": "çavuş"}}
+{"text": ",. ¿x\tbirçoğundan(Cad.1\t^birşey:", "words": [",", ".", "¿", "x", "\t", "birçoğundan(Cad.1", "\t", "^birşey", ":"], "spaces": [false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":'«-Sb.1başkasını birilerineD", "words": [":", "'", "«", "-Sb.1başkasını", "birilerineD"], "spaces": [false, false, false, true, false], "norm_overrides": {}}
+{"text": "Apt.\t\t? Ütğm.x“1]:?:berikinin\n#x", "words": ["Apt.", "\t\t", "?", "Ütğm.x“1]:?:berikinin", "\n", "#", "x"], "spaces": [false, false, true, false, false, false, false], "norm_overrides": {"0": "apartmanı"}}
+{"text": "birbirinde   bizim\\(xxHz.D", "words": ["birbirinde", "  ", "bizim\\(xxHz", ".", "D"], "spaces": [true, false, false, false, false], "norm_overrides": {}}
+{"text": "x'dk.\nbaşkasını  ", "words": ["x'dk", ".", "\n", "başkasını", " "], "spaces": [false, false, false, true, false], "norm_overrides": {}}
+{"text": ")-\tbnb.(", "words": [")", "-", "\t", "bnb.", "("], "spaces": [false, false, false, false, false], "norm_overrides": {"3": "binbaşı"}}
+{"text": "birazdanx )'\tmax.:Yrd.(\n", "words": ["birazdanx", ")", "'", "\t", "max.:Yrd", ".", "(", "\n"], "spaces": [true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "başkasını)benden('  birisine:birilerini  . bunları-", "words": ["başkasını)benden", "(", "'", " ", "birisine", ":", "birilerini", " ", ".", "bunları-"], "spaces": [false, false, true, false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "gr.) /)İst.D", "words": ["gr.", ")", "/)İst", ".", "D"], "spaces": [false, true, false, false, false], "norm_overrides": {"0": "gram"}}
+{"text": "-,Korg.\t >-birçoğunux", "words": ["-,Korg", ".", "\t ", ">", "-birçoğunux"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": ".'sn.\tOrd.:|… ", "words": [".'sn", ".", "\t", "Ord.:|", "…"], "spaces": [false, false, false, false, true], "norm_overrides": {}}
+{"text": "Hz.Öz.) ;,{  ", "words": ["Hz.Öz.", ")", ";", ",", "{", " "], "spaces": [false, true, false, false, true, false], "norm_overrides": {}}
+{"text": "…)bçvş.\n*.Gnkur.1。'bitevi \tbirçoğunun.\n", "words": ["…", ")", "bçvş.", "\n", "*", ".Gnkur.1。'bitevi", "\t", "birçoğunun", ".", "\n"], "spaces": [false, false, false, false, false, true, false, false, false, false], "norm_overrides": {"2": "başçavuş"}}
+{"text": "bizdenx—,:)xx-: D 1  )x", "words": ["bizdenx—,:)xx-", ":", "D", "1", " ", ")", "x"], "spaces": [false, true, true, true, false, false, false], "norm_overrides": {}}
+{"text": "Kur.,\n( birisiD,—birinin)\t“DDz.Kuv..", "words": ["Kur.", ",", "\n", "(", "birisiD,—birinin", ")", "\t", "“", "DDz", ".", "Kuv", ".."], "spaces": [false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"0": "kurmay"}}
+{"text": "Sok.,。1Y.Müh.-bizi\t \nx Çvş.(", "words": ["Sok.", ",。1Y.Müh.-bizi", "\t \n", "x", "Çvş.", "("], "spaces": [false, false, false, true, false, false], "norm_overrides": {"0": "sokak", "4": "çavuş"}}
+{"text": "'. bçvş.  \t)'huk.) bizimki-|\t -\tMüh.x ", "words": ["'", ".", "bçvş.", " \t", ")", "'", "huk.", ")", "bizimki-|", "\t ", "-", "\t", "Müh.x"], "spaces": [false, true, true, false, false, false, false, true, false, false, false, false, true], "norm_overrides": {"2": "başçavuş", "6": "hukuk"}}
+{"text": "&(/\tSb.D", "words": ["&", "(", "/", "\t", "Sb.", "D"], "spaces": [false, false, false, false, false, false], "norm_overrides": {"4": "subay"}}
+{"text": "،\nD  1bşk.(~  İng.\nbunların ", "words": ["،", "\n", "D", " ", "1bşk.(~", " ", "İng.", "\n", "bunların"], "spaces": [false, false, true, false, true, false, false, false, true], "norm_overrides": {"6": "ingilizce"}}
+{"text": "Bştbp.)::bnb.Dberiki'artık.beriki-Ar.Gör.(\t-.»-", "words": ["Bştbp.)::bnb", ".", "Dberiki'artık.beriki", "-", "Ar.Gör.", "(", "\t", "-.»-"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Ecz. \t-) (\"”,.1\nbirçoğundan\n", "words": ["Ecz.", "\t", "-", ")", "(", "\"", "”", ",", ".1", "\n", "birçoğundan", "\n"], "spaces": [true, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"0": "eczanesi"}}
+{"text": "BJK1birkaçına\nberikininD dak.)Şti.)\n)؟-", "words": ["BJK1birkaçına", "\n", "berikininD", "dak.)Şti", ".", ")", "\n", ")", "؟", "-"], "spaces": [false, false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "adeta(İng.\t\t", "words": ["adeta(İng", ".", "\t\t"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "–\nx)。,bari'*1", "words": ["–", "\n", "x)。", ",", "bari'*1"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "beri \t…)birilerini DD bk.xbiri\t\n  ,,: ’)", "words": ["beri", "\t", "…", ")", "birilerini", "DD", "bk.xbiri", "\t\n  ", ",", ",", ":", "’", ")"], "spaces": [true, false, false, false, true, true, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": ".Dtbp.1\n)}:D1 :   x\t", "words": [".Dtbp.1", "\n", ")", "}", ":", "D1", ":", "  ", "x", "\t"], "spaces": [false, false, false, false, false, true, true, false, false, false], "norm_overrides": {}}
+{"text": "tel.(Ltd.x\tTümg. ABD@, —…Kur.\n", "words": ["tel.(Ltd.x", "\t", "Tümg.", "ABD@", ",", " ", "—", "…", "Kur.", "\n"], "spaces": [false, false, true, false, false, false, false, false, false, false], "norm_overrides": {"2": "tümgeneral", "8": "kurmay"}}
+{"text": "\t1\n¿.  '", "words": ["\t", "1", "\n", "¿", ".", " ", "'"], "spaces": [false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "Arş.Gör.bunlarınDamasok. {  ABDxSb.Dbirşey(", "words": ["Arş", ".", "Gör.bunlarınDamasok", ".", "{", " ", "ABDxSb", ".", "Dbirşey", "("], "spaces": [false, false, false, true, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "”)«x~)  'bunlar(", "words": ["”", ")", "«", "x~", ")", " ", "'", "bunlar", "("], "spaces": [false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "Ped.1,1Bşk.:Tbp.\tayrıca: Kuv..\nbazı' Hs.Uzm.) ", "words": ["Ped.1,1Bşk.:Tbp", ".", "\t", "ayrıca", ":", "Kuv", "..", "\n", "bazı", "'", "Hs.Uzm.", ")"], "spaces": [false, false, false, false, true, false, false, false, false, true, false, true], "norm_overrides": {}}
+{"text": "(… '…FB-", "words": ["(", "…", " ", "'", "…", "FB-"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ",' \n…bunun\\\nM.Ö.…  bari  ", "words": [",", "'", "\n", "…", "bunun\\", "\n", "M.Ö.", "…", " ", "bari", " "], "spaces": [false, true, false, false, false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "¿FB…Tbp. ;\nbk.- ", "words": ["¿", "FB", "…", "Tbp.", " ", ";", "\n", "bk.-"], "spaces": [false, false, false, false, false, false, false, true], "norm_overrides": {"3": "tabip"}}
+{"text": "؟:Dxbirisini- birisinin\tait,+  aslında-binaenaleyh", "words": ["؟", ":", "Dxbirisini-", " ", "birisinin", "\t", "ait,+", " ", "aslında", "-", "binaenaleyh"], "spaces": [false, false, false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": ".x'  (\t\nbirileri   ", "words": [".x", "'", " ", "(", "\t\n", "birileri", "  "], "spaces": [false, true, false, false, false, true, false], "norm_overrides": {}}
+{"text": "bizcileyinD.1)  birisinin:=Dbirşeyiböl.birinde…", "words": ["bizcileyinD.1", ")", " ", "birisinin:=Dbirşeyiböl.birinde", "…"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Hz. \nbirbirinden,", "words": ["Hz.", "\n", "birbirinden", ","], "spaces": [true, false, false, false], "norm_overrides": {"0": "hazreti"}}
+{"text": "Sb..D", "words": ["Sb", "..", "D"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "Çvş., 1 ", "words": ["Çvş.", ",", "1"], "spaces": [false, true, true], "norm_overrides": {"0": "çavuş"}}
+{"text": "Dz.K.K.lığı:,:", "words": ["Dz.K.K.lığı", ":", ",", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "bizimki-؟-   birkaçınıx(:!1!'  Hv.Kuv.K..、D", "words": ["bizimki-؟-", "  ", "birkaçınıx(:!1", "!", "'", " ", "Hv.Kuv.", "K", "..", "、D"], "spaces": [true, false, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "x,gr.- Üni.-bitevi ", "words": ["x", ",", "gr.-", " ", "Üni.-bitevi"], "spaces": [false, false, false, false, true], "norm_overrides": {}}
+{"text": "bilcümle  ',\n؟,", "words": ["bilcümle", " ", "'", ",", "\n", "؟", ","], "spaces": [true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "bazı:~x ]Dx)Kuv.\n\tbirkaçını:", "words": ["bazı:~x", "]", "Dx)Kuv", ".", "\n\t", "birkaçını", ":"], "spaces": [true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "birileri  -Dtbp.… ',adamakıllıx ,+.--", "words": ["birileri", " ", "-Dtbp", ".", "…", "'", ",", "adamakıllıx", ",", "+", ".--"], "spaces": [true, false, false, false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "…'Doç..!:  birbiri\nDz.-benim)\nJeol.   bize…", "words": ["…", "'", "Doç", "..", "!", ":", " ", "birbiri", "\n", "Dz.-benim", ")", "\n", "Jeol.", "  ", "bize", "…"], "spaces": [false, false, false, false, false, true, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {"12": "jeoloji"}}
+{"text": "…\t！…birilerinixBçvş.:,-", "words": ["…", "\t", "！", "…", "birilerinixBçvş.:,-"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "gr.-     \n bunlar'D)ABD", "words": ["gr.-", "    \n ", "bunlar'D)ABD"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "”-Dz.K.K.lığı'Yd.Sb.\n.x", "words": ["”", "-Dz", ".", "K.K.lığı'Yd", ".", "Sb.", "\n", ".x"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {"5": "subay"}}

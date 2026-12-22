@@ -1,0 +1,638 @@
+{"text": "", "words": [], "spaces": [], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "  ", "words": ["  "], "spaces": [false], "norm_overrides": {}}
+{"text": "\n", "words": ["\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\t", "words": ["\t"], "spaces": [false], "norm_overrides": {}}
+{"text": " \n\t ", "words": [" \n\t "], "spaces": [false], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {"0": "  "}}
+{"text": "　", "words": ["　"], "spaces": [false], "norm_overrides": {}}
+{"text": "a  b", "words": ["a", " ", "b"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "a\t\tb", "words": ["a", "\t\t", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a b", "words": ["a", " ", "b"], "spaces": [false, false, false], "norm_overrides": {"1": "  "}}
+{"text": "  tight space", "words": ["  ", "tight", " ", "space"], "spaces": [false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "a\nb c\n\nd", "words": ["a", "\n", "b", "c", "\n\n", "d"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "line1\r\nline2", "words": ["line1", "\r\n", "line2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "trailing space ", "words": ["trailing", "space"], "spaces": [true, true], "norm_overrides": {}}
+{"text": " leading space", "words": [" ", "leading", "space"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "both  ends  ", "words": ["both", " ", "ends", " "], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": " \t\n mixed ws ", "words": [" \t\n ", "mixed", "ws"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "a\u001cb", "words": ["a", "\u001c", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\u001c\u001d\u001e\u001f", "words": ["\u001c\u001d\u001e\u001f"], "spaces": [false], "norm_overrides": {}}
+{"text": "ab", "words": ["a", "", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a​b", "words": ["a​b"], "spaces": [false], "norm_overrides": {}}
+{"text": "3.14", "words": ["3.14"], "spaces": [false], "norm_overrides": {}}
+{"text": "3,000", "words": ["3,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "1.2.3.4", "words": ["1.2.3.4"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30", "words": ["10:30"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30:45", "words": ["10:30:45"], "spaces": [false], "norm_overrides": {}}
+{"text": "1/2", "words": ["1/2"], "spaces": [false], "norm_overrides": {}}
+{"text": "3/4 cup", "words": ["3/4", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "½ cup", "words": ["½", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "±5", "words": ["±5"], "spaces": [false], "norm_overrides": {}}
+{"text": "~10", "words": ["~10"], "spaces": [false], "norm_overrides": {}}
+{"text": "+42", "words": ["+42"], "spaces": [false], "norm_overrides": {}}
+{"text": "-17", "words": ["-17"], "spaces": [false], "norm_overrides": {}}
+{"text": "3+4=7", "words": ["3+4=7"], "spaces": [false], "norm_overrides": {}}
+{"text": "1990s", "words": ["1990s"], "spaces": [false], "norm_overrides": {}}
+{"text": "0x1F", "words": ["0x1F"], "spaces": [false], "norm_overrides": {}}
+{"text": "5km", "words": ["5", "km"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "100%", "words": ["100", "%"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "$100", "words": ["$", "100"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "€50", "words": ["€", "50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "£3.50", "words": ["£", "3.50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¥2000", "words": ["¥", "2000"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₹500", "words": ["₹", "500"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₽400", "words": ["₽", "400"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5$6", "words": ["5$6"], "spaces": [false], "norm_overrides": {}}
+{"text": "$3.50,$4.20", "words": ["$", "3.50,$4.20"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "+1 (555) 123-4567", "words": ["+1", "(", "555", ")", "123-4567"], "spaces": [true, false, false, true, false], "norm_overrides": {}}
+{"text": "555-123-4567", "words": ["555-123-4567"], "spaces": [false], "norm_overrides": {}}
+{"text": "(212) 555-0123", "words": ["(", "212", ")", "555-0123"], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "https://www.example.com", "words": ["https://www.example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "http://example.com/path?q=1&r=2", "words": ["http://example.com/path?q=1&r=2"], "spaces": [false], "norm_overrides": {}}
+{"text": "https://example.com:8080/a/b?c=d#frag", "words": ["https://example.com:8080/a/b?c=d#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com", "words": ["example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.co", "words": ["example.co"], "spaces": [false], "norm_overrides": {}}
+{"text": "Example.COM", "words": ["Example", ".", "COM"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo-bar.example.co.uk", "words": ["foo-bar.example.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "www.example.com.", "words": ["www.example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Visit https://example.com today", "words": ["Visit", "https://example.com", "today"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "http://user:pass@example.com:8080/x", "words": ["http://user:pass@example.com:8080/x"], "spaces": [false], "norm_overrides": {}}
+{"text": "ftp://files.example.org", "words": ["ftp://files.example.org"], "spaces": [false], "norm_overrides": {}}
+{"text": "mailto:someone@example.com", "words": ["mailto:someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "someone@example.com", "words": ["someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo@bar.co.uk", "words": ["foo@bar.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com/path#frag", "words": ["example.com/path#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com.", "words": ["example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "example.com,", "words": ["example.com", ","], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a.io", "words": ["a.io"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.c", "words": ["example.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "see http://x.com.", "words": ["see", "http://x.com", "."], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "localhost:5000", "words": ["localhost:5000"], "spaces": [false], "norm_overrides": {}}
+{"text": "127.0.0.1:8080", "words": ["127.0.0.1:8080"], "spaces": [false], "norm_overrides": {}}
+{"text": "email me at foo.bar@example.com please", "words": ["email", "me", "at", "foo.bar@example.com", "please"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "FOO@BAR.COM", "words": ["FOO@BAR.COM"], "spaces": [false], "norm_overrides": {}}
+{"text": "a@b.c", "words": ["a@b.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "/usr/local/bin/python3", "words": ["/usr", "/", "local", "/", "bin", "/", "python3"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "C:\\Program Files\\App", "words": ["C:\\Program", "Files\\App"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "~/Documents/file.txt", "words": ["~/Documents", "/", "file.txt"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "path/to/file.py:42", "words": ["path", "/", "to", "/", "file.py:42"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "@user", "words": ["@user"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user_name", "words": ["@user_name"], "spaces": [false], "norm_overrides": {}}
+{"text": "hi @you!", "words": ["hi", "@you", "!"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "#blessed", "words": ["#blessed"], "spaces": [false], "norm_overrides": {}}
+{"text": "#NYC2024", "words": ["#NYC2024"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user.#mix", "words": ["@user.#mix"], "spaces": [false], "norm_overrides": {}}
+{"text": "real-time", "words": ["real-time"], "spaces": [false], "norm_overrides": {}}
+{"text": "e-mail", "words": ["e-mail"], "spaces": [false], "norm_overrides": {}}
+{"text": "mother-in-law", "words": ["mother-in-law"], "spaces": [false], "norm_overrides": {}}
+{"text": "a--b", "words": ["a", "--", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a---b", "words": ["a---b"], "spaces": [false], "norm_overrides": {}}
+{"text": "a-b-c-d", "words": ["a-b-c-d"], "spaces": [false], "norm_overrides": {}}
+{"text": "-start", "words": ["-start"], "spaces": [false], "norm_overrides": {}}
+{"text": "end-", "words": ["end-"], "spaces": [false], "norm_overrides": {}}
+{"text": "--", "words": ["--"], "spaces": [false], "norm_overrides": {}}
+{"text": "a - b", "words": ["a", "-", "b"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello—world", "words": ["hello—world"], "spaces": [false], "norm_overrides": {}}
+{"text": "hello — world", "words": ["hello", "—", "world"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello–world", "words": ["hello–world"], "spaces": [false], "norm_overrides": {}}
+{"text": "x—", "words": ["x", "—"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "—x", "words": ["—", "x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "———", "words": ["—", "—", "—"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "wait…", "words": ["wait", "…"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "so……", "words": ["so", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "………", "words": ["…", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a…b", "words": ["a", "…", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "…a", "words": ["…", "a"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".....", "words": ["....."], "spaces": [false], "norm_overrides": {}}
+{"text": "..", "words": [".."], "spaces": [false], "norm_overrides": {}}
+{"text": "a..b", "words": ["a", "..", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a...b", "words": ["a", "...", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "end.", "words": ["end", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".start", "words": [".start"], "spaces": [false], "norm_overrides": {}}
+{"text": "He said \"hi\" there", "words": ["He", "said", "\"", "hi", "\"", "there"], "spaces": [true, true, false, false, true, false], "norm_overrides": {}}
+{"text": "It's 'so' \"quoted\"", "words": ["It's", "'", "so", "'", "\"", "quoted", "\""], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "''", "words": ["''"], "spaces": [false], "norm_overrides": {}}
+{"text": "\"'\"", "words": ["\"", "'", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "''x''", "words": ["''", "x'", "'"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\"a\"b\"c\"", "words": ["\"", "a", "\"", "b", "\"", "c", "\""], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "“curly”", "words": ["“", "curly", "”"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "„low“", "words": ["„", "low", "“"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«guillemet»", "words": ["«", "guillemet", "»"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "《corner》", "words": ["《", "corner", "》"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "「kagi」", "words": ["「", "kagi", "」"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(parenthetical)", "words": ["(", "parenthetical", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "[bracket]", "words": ["[", "bracket", "]"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "{brace}", "words": ["{", "brace", "}"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<angle>", "words": ["<", "angle", ">"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "f(x)", "words": ["f", "(", "x", ")"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "array[0]", "words": ["array[0", "]"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "([]){}", "words": ["(", "[", "]", ")", "{", "}"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")(", "words": [")", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "}{", "words": ["}", "{"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "(unclosed", "words": ["(", "unclosed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "unclosed)", "words": ["unclosed", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "!!!", "words": ["!", "!", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "?!", "words": ["?", "!"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…?!", "words": ["…", "?", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«»", "words": ["«", "»"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~~~", "words": ["~~~"], "spaces": [false], "norm_overrides": {}}
+{"text": "-", "words": ["-"], "spaces": [false], "norm_overrides": {}}
+{"text": "___", "words": ["_", "_", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "###", "words": ["#", "#", "#"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(((", "words": ["(", "(", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",.;:", "words": [",", ".", ";", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "!?…", "words": ["!", "?", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "؟؟", "words": ["؟", "؟"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¡¿", "words": ["¡", "¿"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wait, what?!", "words": ["wait", ",", "what", "?", "!"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Stop!!! Now?", "words": ["Stop", "!", "!", "!", "Now", "?"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "(like this).", "words": ["(", "like", "this", ")", "."], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "a, b, c", "words": ["a", ",", "b", ",", "c"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one; two; three", "words": ["one", ";", "two", ";", "three"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one: two", "words": ["one", ":", "two"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "Hello?World", "words": ["Hello", "?", "World"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo,bar", "words": ["foo", ",", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo;bar", "words": ["foo;bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo:bar", "words": ["foo", ":", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo!bar", "words": ["foo", "!", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo.bar", "words": ["foo.bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar,baz", "words": ["foo", ",", "bar", ",", "baz"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "A,B", "words": ["A", ",", "B"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":)", "words": [":)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-)", "words": [":-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":( :)", "words": [":(", ":)"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "xD", "words": ["xD"], "spaces": [false], "norm_overrides": {}}
+{"text": "XD", "words": ["XD"], "spaces": [false], "norm_overrides": {}}
+{"text": "<3", "words": ["<3"], "spaces": [false], "norm_overrides": {}}
+{"text": "^_^", "words": ["^_^"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.O", "words": ["o.O"], "spaces": [false], "norm_overrides": {}}
+{"text": "O.o", "words": ["O.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.0", "words": ["0.0"], "spaces": [false], "norm_overrides": {}}
+{"text": ";)", "words": [";)"], "spaces": [false], "norm_overrides": {}}
+{"text": "=D", "words": ["=D"], "spaces": [false], "norm_overrides": {}}
+{"text": "¯\\_(ツ)_/¯", "words": ["¯\\_(ツ)_/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.v", "words": ["v.v"], "spaces": [false], "norm_overrides": {}}
+{"text": "👋", "words": ["👋"], "spaces": [false], "norm_overrides": {}}
+{"text": "😀😀", "words": ["😀", "😀"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "❤️", "words": ["❤", "️"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "👨‍👩‍👧", "words": ["👨", "‍", "👩", "‍", "👧"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "你好世界", "words": ["你好世界"], "spaces": [false], "norm_overrides": {}}
+{"text": "中文和English混合", "words": ["中文和English混合"], "spaces": [false], "norm_overrides": {}}
+{"text": "這是測試。", "words": ["這是測試", "。"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "カタカナひらがな", "words": ["カタカナひらがな"], "spaces": [false], "norm_overrides": {}}
+{"text": "mixed中文text", "words": ["mixed中文text"], "spaces": [false], "norm_overrides": {}}
+{"text": "مرحبا بالعالم", "words": ["مرحبا", "بالعالم"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "العربية ٣ ٤", "words": ["العربية", "٣", "٤"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "עברית", "words": ["עברית"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ελληνικά", "words": ["Ελληνικά"], "spaces": [false], "norm_overrides": {}}
+{"text": "Русский текст", "words": ["Русский", "текст"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "_forum_user", "words": ["_", "forum_user"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "_spam_", "words": ["_", "spam", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "words": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "spaces": [false], "norm_overrides": {}}
+{"text": "xxxxxxxxxx…yyyyyyyyyy", "words": ["xxxxxxxxxx", "…", "yyyyyyyyyy"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂🙂🙂", "words": ["🙂", "🙂", "🙂"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello🙂world", "words": ["hello", "🙂", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂", "words": ["🙂"], "spaces": [false], "norm_overrides": {}}
+{"text": "'", "words": ["'"], "spaces": [false], "norm_overrides": {}}
+{"text": "(*_*)", "words": ["(*_*)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(-8", "words": ["(-8"], "spaces": [false], "norm_overrides": {}}
+{"text": "(-:", "words": ["(-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "(-;", "words": ["(-;"], "spaces": [false], "norm_overrides": {}}
+{"text": "(-_-)", "words": ["(-_-)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(._.)", "words": ["(._.)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(:", "words": ["(:"], "spaces": [false], "norm_overrides": {}}
+{"text": "(;", "words": ["(;"], "spaces": [false], "norm_overrides": {}}
+{"text": "(=", "words": ["(="], "spaces": [false], "norm_overrides": {}}
+{"text": "(>_<)", "words": ["(>_<)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(o:", "words": ["(o:"], "spaces": [false], "norm_overrides": {}}
+{"text": "(¬_¬)", "words": ["(¬_¬)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(ಠ_ಠ)", "words": ["(ಠ_ಠ)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(╯°□°）╯︵┻━┻", "words": ["(╯°□°）╯︵┻━┻"], "spaces": [false], "norm_overrides": {}}
+{"text": ")-:", "words": [")-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "):", "words": ["):"], "spaces": [false], "norm_overrides": {}}
+{"text": "-_-", "words": ["-_-"], "spaces": [false], "norm_overrides": {}}
+{"text": "-__-", "words": ["-__-"], "spaces": [false], "norm_overrides": {}}
+{"text": "._.", "words": ["._."], "spaces": [false], "norm_overrides": {}}
+{"text": "0.o", "words": ["0.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0_0", "words": ["0_0"], "spaces": [false], "norm_overrides": {}}
+{"text": "0_o", "words": ["0_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "8)", "words": ["8)"], "spaces": [false], "norm_overrides": {}}
+{"text": "8-)", "words": ["8-)"], "spaces": [false], "norm_overrides": {}}
+{"text": "8D", "words": ["8D"], "spaces": [false], "norm_overrides": {}}
+{"text": ":'(", "words": [":'("], "spaces": [false], "norm_overrides": {}}
+{"text": ":')", "words": [":')"], "spaces": [false], "norm_overrides": {}}
+{"text": ":'-(", "words": [":'-("], "spaces": [false], "norm_overrides": {}}
+{"text": ":'-)", "words": [":'-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":(", "words": [":("], "spaces": [false], "norm_overrides": {}}
+{"text": ":((", "words": [":(("], "spaces": [false], "norm_overrides": {}}
+{"text": ":(((", "words": [":((("], "spaces": [false], "norm_overrides": {}}
+{"text": ":()", "words": [":()"], "spaces": [false], "norm_overrides": {}}
+{"text": ":))", "words": [":))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":)))", "words": [":)))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":*", "words": [":*"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-(", "words": [":-("], "spaces": [false], "norm_overrides": {}}
+{"text": ":-(((", "words": [":-((("], "spaces": [false], "norm_overrides": {}}
+{"text": ":-))", "words": [":-))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-)))", "words": [":-)))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-*", "words": [":-*"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-/", "words": [":-/"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-0", "words": [":-0"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-3", "words": [":-3"], "spaces": [false], "norm_overrides": {}}
+{"text": ":->", "words": [":->"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-D", "words": [":-D"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-O", "words": [":-O"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-P", "words": [":-P"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-X", "words": [":-X"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-]", "words": [":-]"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-o", "words": [":-o"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-x", "words": [":-x"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-|", "words": [":-|"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-}", "words": [":-}"], "spaces": [false], "norm_overrides": {}}
+{"text": ":/", "words": [":/"], "spaces": [false], "norm_overrides": {}}
+{"text": ":0", "words": [":0"], "spaces": [false], "norm_overrides": {}}
+{"text": ":1", "words": [":1"], "spaces": [false], "norm_overrides": {}}
+{"text": ":3", "words": [":3"], "spaces": [false], "norm_overrides": {}}
+{"text": ":>", "words": [":>"], "spaces": [false], "norm_overrides": {}}
+{"text": ":D", "words": [":D"], "spaces": [false], "norm_overrides": {}}
+{"text": ":O", "words": [":O"], "spaces": [false], "norm_overrides": {}}
+{"text": ":P", "words": [":P"], "spaces": [false], "norm_overrides": {}}
+{"text": ":X", "words": [":X"], "spaces": [false], "norm_overrides": {}}
+{"text": ":]", "words": [":]"], "spaces": [false], "norm_overrides": {}}
+{"text": ":o", "words": [":o"], "spaces": [false], "norm_overrides": {}}
+{"text": ":p", "words": [":p"], "spaces": [false], "norm_overrides": {}}
+{"text": ":x", "words": [":x"], "spaces": [false], "norm_overrides": {}}
+{"text": ":|", "words": [":|"], "spaces": [false], "norm_overrides": {}}
+{"text": ":}", "words": [":}"], "spaces": [false], "norm_overrides": {}}
+{"text": ":’(", "words": [":’("], "spaces": [false], "norm_overrides": {}}
+{"text": ":’)", "words": [":’)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":’-(", "words": [":’-("], "spaces": [false], "norm_overrides": {}}
+{"text": ":’-)", "words": [":’-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ";-)", "words": [";-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ";-D", "words": [";-D"], "spaces": [false], "norm_overrides": {}}
+{"text": ";D", "words": [";D"], "spaces": [false], "norm_overrides": {}}
+{"text": ";_;", "words": [";_;"], "spaces": [false], "norm_overrides": {}}
+{"text": "<.<", "words": ["<.<"], "spaces": [false], "norm_overrides": {}}
+{"text": "</3", "words": ["</3"], "spaces": [false], "norm_overrides": {}}
+{"text": "<33", "words": ["<33"], "spaces": [false], "norm_overrides": {}}
+{"text": "<333", "words": ["<333"], "spaces": [false], "norm_overrides": {}}
+{"text": "<space>", "words": ["<space>"], "spaces": [false], "norm_overrides": {}}
+{"text": "=(", "words": ["=("], "spaces": [false], "norm_overrides": {}}
+{"text": "=)", "words": ["=)"], "spaces": [false], "norm_overrides": {}}
+{"text": "=/", "words": ["=/"], "spaces": [false], "norm_overrides": {}}
+{"text": "=3", "words": ["=3"], "spaces": [false], "norm_overrides": {}}
+{"text": "=[", "words": ["=["], "spaces": [false], "norm_overrides": {}}
+{"text": "=]", "words": ["=]"], "spaces": [false], "norm_overrides": {}}
+{"text": "=|", "words": ["=|"], "spaces": [false], "norm_overrides": {}}
+{"text": ">.<", "words": [">.<"], "spaces": [false], "norm_overrides": {}}
+{"text": ">.>", "words": [">.>"], "spaces": [false], "norm_overrides": {}}
+{"text": ">:(", "words": [">:("], "spaces": [false], "norm_overrides": {}}
+{"text": ">:o", "words": [">:o"], "spaces": [false], "norm_overrides": {}}
+{"text": "@_@", "words": ["@_@"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ap.", "words": ["Ap."], "spaces": [false], "norm_overrides": {}}
+{"text": "Aq.", "words": ["Aq."], "spaces": [false], "norm_overrides": {}}
+{"text": "C++", "words": ["C++"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ca.", "words": ["Ca."], "spaces": [false], "norm_overrides": {}}
+{"text": "Chr.", "words": ["Chr."], "spaces": [false], "norm_overrides": {}}
+{"text": "Co.", "words": ["Co."], "spaces": [false], "norm_overrides": {}}
+{"text": "Dr.", "words": ["Dr."], "spaces": [false], "norm_overrides": {}}
+{"text": "F.eks.", "words": ["F.eks."], "spaces": [false], "norm_overrides": {}}
+{"text": "Fr.p.", "words": ["Fr.p."], "spaces": [false], "norm_overrides": {}}
+{"text": "Frp.", "words": ["Frp."], "spaces": [false], "norm_overrides": {}}
+{"text": "Grl.", "words": ["Grl."], "spaces": [false], "norm_overrides": {}}
+{"text": "Kr.", "words": ["Kr."], "spaces": [false], "norm_overrides": {}}
+{"text": "Kr.F.", "words": ["Kr.F."], "spaces": [false], "norm_overrides": {}}
+{"text": "Mr.", "words": ["Mr."], "spaces": [false], "norm_overrides": {}}
+{"text": "Mrs.", "words": ["Mrs."], "spaces": [false], "norm_overrides": {}}
+{"text": "O.O", "words": ["O.O"], "spaces": [false], "norm_overrides": {}}
+{"text": "O_O", "words": ["O_O"], "spaces": [false], "norm_overrides": {}}
+{"text": "O_o", "words": ["O_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "Pb.", "words": ["Pb."], "spaces": [false], "norm_overrides": {}}
+{"text": "Pr.", "words": ["Pr."], "spaces": [false], "norm_overrides": {}}
+{"text": "Sp.", "words": ["Sp."], "spaces": [false], "norm_overrides": {}}
+{"text": "St.", "words": ["St."], "spaces": [false], "norm_overrides": {}}
+{"text": "V.V", "words": ["V.V"], "spaces": [false], "norm_overrides": {}}
+{"text": "V_V", "words": ["V_V"], "spaces": [false], "norm_overrides": {}}
+{"text": "XDD", "words": ["XDD"], "spaces": [false], "norm_overrides": {}}
+{"text": "[-:", "words": ["[-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "[=", "words": ["[="], "spaces": [false], "norm_overrides": {}}
+{"text": "\\\")", "words": ["\\\")"], "spaces": [false], "norm_overrides": {}}
+{"text": "\\n", "words": ["\\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\\t", "words": ["\\t"], "spaces": [false], "norm_overrides": {}}
+{"text": "]=", "words": ["]="], "spaces": [false], "norm_overrides": {}}
+{"text": "^__^", "words": ["^__^"], "spaces": [false], "norm_overrides": {}}
+{"text": "^___^", "words": ["^___^"], "spaces": [false], "norm_overrides": {}}
+{"text": "a.", "words": ["a."], "spaces": [false], "norm_overrides": {}}
+{"text": "a.m.", "words": ["a.m."], "spaces": [false], "norm_overrides": {}}
+{"text": "ad.", "words": ["ad."], "spaces": [false], "norm_overrides": {}}
+{"text": "adm.dir.", "words": ["adm.dir."], "spaces": [false], "norm_overrides": {}}
+{"text": "andelsnr", "words": ["andelsnr"], "spaces": [false], "norm_overrides": {}}
+{"text": "apr.", "words": ["apr."], "spaces": [false], "norm_overrides": {"0": "april"}}
+{"text": "b.", "words": ["b."], "spaces": [false], "norm_overrides": {}}
+{"text": "b.c.", "words": ["b.c."], "spaces": [false], "norm_overrides": {}}
+{"text": "bl.a.", "words": ["bl.a."], "spaces": [false], "norm_overrides": {}}
+{"text": "bla.", "words": ["bla."], "spaces": [false], "norm_overrides": {}}
+{"text": "bm.", "words": ["bm."], "spaces": [false], "norm_overrides": {}}
+{"text": "bnr.", "words": ["bnr."], "spaces": [false], "norm_overrides": {}}
+{"text": "bto.", "words": ["bto."], "spaces": [false], "norm_overrides": {}}
+{"text": "c.", "words": ["c."], "spaces": [false], "norm_overrides": {}}
+{"text": "c.c.", "words": ["c.c."], "spaces": [false], "norm_overrides": {}}
+{"text": "ca.", "words": ["ca."], "spaces": [false], "norm_overrides": {}}
+{"text": "cand.mag.", "words": ["cand.mag."], "spaces": [false], "norm_overrides": {}}
+{"text": "co.", "words": ["co."], "spaces": [false], "norm_overrides": {}}
+{"text": "d.", "words": ["d."], "spaces": [false], "norm_overrides": {}}
+{"text": "d.d.", "words": ["d.d."], "spaces": [false], "norm_overrides": {}}
+{"text": "d.m.", "words": ["d.m."], "spaces": [false], "norm_overrides": {}}
+{"text": "dept.", "words": ["dept."], "spaces": [false], "norm_overrides": {}}
+{"text": "des.", "words": ["des."], "spaces": [false], "norm_overrides": {"0": "desember"}}
+{"text": "dr.", "words": ["dr."], "spaces": [false], "norm_overrides": {}}
+{"text": "dr.med.", "words": ["dr.med."], "spaces": [false], "norm_overrides": {}}
+{"text": "dr.philos.", "words": ["dr.philos."], "spaces": [false], "norm_overrides": {}}
+{"text": "dr.psychol.", "words": ["dr.psychol."], "spaces": [false], "norm_overrides": {}}
+{"text": "dvs.", "words": ["dvs."], "spaces": [false], "norm_overrides": {}}
+{"text": "e.", "words": ["e."], "spaces": [false], "norm_overrides": {}}
+{"text": "e.Kr.", "words": ["e.Kr."], "spaces": [false], "norm_overrides": {}}
+{"text": "e.l.", "words": ["e.l."], "spaces": [false], "norm_overrides": {}}
+{"text": "eg.", "words": ["eg."], "spaces": [false], "norm_overrides": {}}
+{"text": "ekskl.", "words": ["ekskl."], "spaces": [false], "norm_overrides": {}}
+{"text": "el.", "words": ["el."], "spaces": [false], "norm_overrides": {}}
+{"text": "et.", "words": ["et."], "spaces": [false], "norm_overrides": {}}
+{"text": "etg.", "words": ["etg."], "spaces": [false], "norm_overrides": {}}
+{"text": "ev.", "words": ["ev."], "spaces": [false], "norm_overrides": {}}
+{"text": "evt.", "words": ["evt."], "spaces": [false], "norm_overrides": {}}
+{"text": "f.", "words": ["f."], "spaces": [false], "norm_overrides": {}}
+{"text": "f.Kr.", "words": ["f.Kr."], "spaces": [false], "norm_overrides": {}}
+{"text": "f.eks.", "words": ["f.eks."], "spaces": [false], "norm_overrides": {}}
+{"text": "f.o.m.", "words": ["f.o.m."], "spaces": [false], "norm_overrides": {}}
+{"text": "feb.", "words": ["feb."], "spaces": [false], "norm_overrides": {"0": "februar"}}
+{"text": "fhv.", "words": ["fhv."], "spaces": [false], "norm_overrides": {}}
+{"text": "fk.", "words": ["fk."], "spaces": [false], "norm_overrides": {}}
+{"text": "foreg.", "words": ["foreg."], "spaces": [false], "norm_overrides": {}}
+{"text": "fork.", "words": ["fork."], "spaces": [false], "norm_overrides": {}}
+{"text": "fv.", "words": ["fv."], "spaces": [false], "norm_overrides": {}}
+{"text": "fvt.", "words": ["fvt."], "spaces": [false], "norm_overrides": {}}
+{"text": "g.", "words": ["g."], "spaces": [false], "norm_overrides": {}}
+{"text": "gno.", "words": ["gno."], "spaces": [false], "norm_overrides": {}}
+{"text": "gnr.", "words": ["gnr."], "spaces": [false], "norm_overrides": {}}
+{"text": "grl.", "words": ["grl."], "spaces": [false], "norm_overrides": {}}
+{"text": "gt.", "words": ["gt."], "spaces": [false], "norm_overrides": {}}
+{"text": "h.", "words": ["h."], "spaces": [false], "norm_overrides": {}}
+{"text": "h.r.adv.", "words": ["h.r.adv."], "spaces": [false], "norm_overrides": {}}
+{"text": "hhv.", "words": ["hhv."], "spaces": [false], "norm_overrides": {}}
+{"text": "hoh.", "words": ["hoh."], "spaces": [false], "norm_overrides": {}}
+{"text": "hr.", "words": ["hr."], "spaces": [false], "norm_overrides": {}}
+{"text": "i.", "words": ["i."], "spaces": [false], "norm_overrides": {}}
+{"text": "ifb.", "words": ["ifb."], "spaces": [false], "norm_overrides": {}}
+{"text": "ifm.", "words": ["ifm."], "spaces": [false], "norm_overrides": {}}
+{"text": "iht.", "words": ["iht."], "spaces": [false], "norm_overrides": {}}
+{"text": "inkl.", "words": ["inkl."], "spaces": [false], "norm_overrides": {}}
+{"text": "istf.", "words": ["istf."], "spaces": [false], "norm_overrides": {}}
+{"text": "jan.", "words": ["jan."], "spaces": [false], "norm_overrides": {"0": "januar"}}
+{"text": "jf.", "words": ["jf."], "spaces": [false], "norm_overrides": {}}
+{"text": "jr.", "words": ["jr."], "spaces": [false], "norm_overrides": {}}
+{"text": "jul.", "words": ["jul."], "spaces": [false], "norm_overrides": {"0": "juli"}}
+{"text": "jun.", "words": ["jun."], "spaces": [false], "norm_overrides": {}}
+{"text": "juris.", "words": ["juris."], "spaces": [false], "norm_overrides": {}}
+{"text": "k.", "words": ["k."], "spaces": [false], "norm_overrides": {}}
+{"text": "kfr.", "words": ["kfr."], "spaces": [false], "norm_overrides": {}}
+{"text": "kgl.", "words": ["kgl."], "spaces": [false], "norm_overrides": {}}
+{"text": "kgl.res.", "words": ["kgl.res."], "spaces": [false], "norm_overrides": {}}
+{"text": "kl.", "words": ["kl."], "spaces": [false], "norm_overrides": {}}
+{"text": "komm.", "words": ["komm."], "spaces": [false], "norm_overrides": {}}
+{"text": "kr.", "words": ["kr."], "spaces": [false], "norm_overrides": {}}
+{"text": "kst.", "words": ["kst."], "spaces": [false], "norm_overrides": {}}
+{"text": "lat.", "words": ["lat."], "spaces": [false], "norm_overrides": {}}
+{"text": "lø.", "words": ["lø."], "spaces": [false], "norm_overrides": {}}
+{"text": "m.", "words": ["m."], "spaces": [false], "norm_overrides": {}}
+{"text": "m.a.o.", "words": ["m.a.o."], "spaces": [false], "norm_overrides": {}}
+{"text": "m.fl.", "words": ["m.fl."], "spaces": [false], "norm_overrides": {}}
+{"text": "m.m.", "words": ["m.m."], "spaces": [false], "norm_overrides": {}}
+{"text": "m.v.", "words": ["m.v."], "spaces": [false], "norm_overrides": {}}
+{"text": "ma.", "words": ["ma."], "spaces": [false], "norm_overrides": {}}
+{"text": "mag.art.", "words": ["mag.art."], "spaces": [false], "norm_overrides": {}}
+{"text": "mar.", "words": ["mar."], "spaces": [false], "norm_overrides": {"0": "mars"}}
+{"text": "md.", "words": ["md."], "spaces": [false], "norm_overrides": {}}
+{"text": "mfl.", "words": ["mfl."], "spaces": [false], "norm_overrides": {}}
+{"text": "mht.", "words": ["mht."], "spaces": [false], "norm_overrides": {}}
+{"text": "mill.", "words": ["mill."], "spaces": [false], "norm_overrides": {}}
+{"text": "min.", "words": ["min."], "spaces": [false], "norm_overrides": {}}
+{"text": "moh.", "words": ["moh."], "spaces": [false], "norm_overrides": {}}
+{"text": "mrd.", "words": ["mrd."], "spaces": [false], "norm_overrides": {}}
+{"text": "muh.", "words": ["muh."], "spaces": [false], "norm_overrides": {}}
+{"text": "mv.", "words": ["mv."], "spaces": [false], "norm_overrides": {}}
+{"text": "mva.", "words": ["mva."], "spaces": [false], "norm_overrides": {}}
+{"text": "n.", "words": ["n."], "spaces": [false], "norm_overrides": {}}
+{"text": "n.å.", "words": ["n.å."], "spaces": [false], "norm_overrides": {}}
+{"text": "ndf.", "words": ["ndf."], "spaces": [false], "norm_overrides": {}}
+{"text": "no.", "words": ["no."], "spaces": [false], "norm_overrides": {}}
+{"text": "nov.", "words": ["nov."], "spaces": [false], "norm_overrides": {}}
+{"text": "nr.", "words": ["nr."], "spaces": [false], "norm_overrides": {}}
+{"text": "nto.", "words": ["nto."], "spaces": [false], "norm_overrides": {}}
+{"text": "nyno.", "words": ["nyno."], "spaces": [false], "norm_overrides": {}}
+{"text": "o.", "words": ["o."], "spaces": [false], "norm_overrides": {}}
+{"text": "o.a.", "words": ["o.a."], "spaces": [false], "norm_overrides": {}}
+{"text": "o.l.", "words": ["o.l."], "spaces": [false], "norm_overrides": {}}
+{"text": "o.o", "words": ["o.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "o_0", "words": ["o_0"], "spaces": [false], "norm_overrides": {}}
+{"text": "o_O", "words": ["o_O"], "spaces": [false], "norm_overrides": {}}
+{"text": "o_o", "words": ["o_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "off.", "words": ["off."], "spaces": [false], "norm_overrides": {}}
+{"text": "ofl.", "words": ["ofl."], "spaces": [false], "norm_overrides": {}}
+{"text": "okt.", "words": ["okt."], "spaces": [false], "norm_overrides": {}}
+{"text": "on.", "words": ["on."], "spaces": [false], "norm_overrides": {}}
+{"text": "op.", "words": ["op."], "spaces": [false], "norm_overrides": {}}
+{"text": "org.", "words": ["org."], "spaces": [false], "norm_overrides": {}}
+{"text": "osv.", "words": ["osv."], "spaces": [false], "norm_overrides": {}}
+{"text": "ovf.", "words": ["ovf."], "spaces": [false], "norm_overrides": {}}
+{"text": "p.a.", "words": ["p.a."], "spaces": [false], "norm_overrides": {}}
+{"text": "p.g.a.", "words": ["p.g.a."], "spaces": [false], "norm_overrides": {}}
+{"text": "p.m.", "words": ["p.m."], "spaces": [false], "norm_overrides": {}}
+{"text": "p.t.", "words": ["p.t."], "spaces": [false], "norm_overrides": {}}
+{"text": "pga.", "words": ["pga."], "spaces": [false], "norm_overrides": {}}
+{"text": "ph.d.", "words": ["ph.d."], "spaces": [false], "norm_overrides": {}}
+{"text": "pkt.", "words": ["pkt."], "spaces": [false], "norm_overrides": {}}
+{"text": "pr.", "words": ["pr."], "spaces": [false], "norm_overrides": {}}
+{"text": "pst.", "words": ["pst."], "spaces": [false], "norm_overrides": {}}
+{"text": "pt.", "words": ["pt."], "spaces": [false], "norm_overrides": {}}
+{"text": "q.", "words": ["q."], "spaces": [false], "norm_overrides": {}}
+{"text": "r.", "words": ["r."], "spaces": [false], "norm_overrides": {}}
+{"text": "red.anm.", "words": ["red.anm."], "spaces": [false], "norm_overrides": {}}
+{"text": "ref.", "words": ["ref."], "spaces": [false], "norm_overrides": {}}
+{"text": "res.", "words": ["res."], "spaces": [false], "norm_overrides": {}}
+{"text": "resp.", "words": ["resp."], "spaces": [false], "norm_overrides": {}}
+{"text": "rv.", "words": ["rv."], "spaces": [false], "norm_overrides": {}}
+{"text": "s.", "words": ["s."], "spaces": [false], "norm_overrides": {}}
+{"text": "s.d.", "words": ["s.d."], "spaces": [false], "norm_overrides": {}}
+{"text": "s.k.", "words": ["s.k."], "spaces": [false], "norm_overrides": {}}
+{"text": "s.u.", "words": ["s.u."], "spaces": [false], "norm_overrides": {}}
+{"text": "s.å.", "words": ["s.å."], "spaces": [false], "norm_overrides": {}}
+{"text": "sen.", "words": ["sen."], "spaces": [false], "norm_overrides": {}}
+{"text": "sep.", "words": ["sep."], "spaces": [false], "norm_overrides": {}}
+{"text": "siviling.", "words": ["siviling."], "spaces": [false], "norm_overrides": {}}
+{"text": "sms.", "words": ["sms."], "spaces": [false], "norm_overrides": {}}
+{"text": "snr.", "words": ["snr."], "spaces": [false], "norm_overrides": {}}
+{"text": "spm.", "words": ["spm."], "spaces": [false], "norm_overrides": {}}
+{"text": "sr.", "words": ["sr."], "spaces": [false], "norm_overrides": {}}
+{"text": "st.", "words": ["st."], "spaces": [false], "norm_overrides": {}}
+{"text": "st.meld.", "words": ["st.meld."], "spaces": [false], "norm_overrides": {}}
+{"text": "st.prp.", "words": ["st.prp."], "spaces": [false], "norm_overrides": {}}
+{"text": "stip.", "words": ["stip."], "spaces": [false], "norm_overrides": {}}
+{"text": "stk.", "words": ["stk."], "spaces": [false], "norm_overrides": {}}
+{"text": "stud.", "words": ["stud."], "spaces": [false], "norm_overrides": {}}
+{"text": "sv.", "words": ["sv."], "spaces": [false], "norm_overrides": {}}
+{"text": "såk.", "words": ["såk."], "spaces": [false], "norm_overrides": {}}
+{"text": "sø.", "words": ["sø."], "spaces": [false], "norm_overrides": {}}
+{"text": "t.", "words": ["t."], "spaces": [false], "norm_overrides": {}}
+{"text": "t.h.", "words": ["t.h."], "spaces": [false], "norm_overrides": {}}
+{"text": "t.o.m.", "words": ["t.o.m."], "spaces": [false], "norm_overrides": {}}
+{"text": "t.v.", "words": ["t.v."], "spaces": [false], "norm_overrides": {}}
+{"text": "temp.", "words": ["temp."], "spaces": [false], "norm_overrides": {}}
+{"text": "ti.", "words": ["ti."], "spaces": [false], "norm_overrides": {}}
+{"text": "tilsv.", "words": ["tilsv."], "spaces": [false], "norm_overrides": {}}
+{"text": "tl;dr", "words": ["tl;dr"], "spaces": [false], "norm_overrides": {}}
+{"text": "tlf.", "words": ["tlf."], "spaces": [false], "norm_overrides": {}}
+{"text": "to.", "words": ["to."], "spaces": [false], "norm_overrides": {}}
+{"text": "u.", "words": ["u."], "spaces": [false], "norm_overrides": {}}
+{"text": "ult.", "words": ["ult."], "spaces": [false], "norm_overrides": {}}
+{"text": "utg.", "words": ["utg."], "spaces": [false], "norm_overrides": {}}
+{"text": "v.", "words": ["v."], "spaces": [false], "norm_overrides": {}}
+{"text": "v_v", "words": ["v_v"], "spaces": [false], "norm_overrides": {}}
+{"text": "vedk.", "words": ["vedk."], "spaces": [false], "norm_overrides": {}}
+{"text": "vedr.", "words": ["vedr."], "spaces": [false], "norm_overrides": {}}
+{"text": "vg.", "words": ["vg."], "spaces": [false], "norm_overrides": {}}
+{"text": "vgs.", "words": ["vgs."], "spaces": [false], "norm_overrides": {}}
+{"text": "vit.ass.", "words": ["vit.ass."], "spaces": [false], "norm_overrides": {}}
+{"text": "vn.", "words": ["vn."], "spaces": [false], "norm_overrides": {}}
+{"text": "vol.", "words": ["vol."], "spaces": [false], "norm_overrides": {}}
+{"text": "vs.", "words": ["vs."], "spaces": [false], "norm_overrides": {}}
+{"text": "vsa.", "words": ["vsa."], "spaces": [false], "norm_overrides": {}}
+{"text": "w.", "words": ["w."], "spaces": [false], "norm_overrides": {}}
+{"text": "x.", "words": ["x."], "spaces": [false], "norm_overrides": {}}
+{"text": "xDD", "words": ["xDD"], "spaces": [false], "norm_overrides": {}}
+{"text": "y.", "words": ["y."], "spaces": [false], "norm_overrides": {}}
+{"text": "z.", "words": ["z."], "spaces": [false], "norm_overrides": {}}
+{"text": "§§", "words": ["§§"], "spaces": [false], "norm_overrides": {}}
+{"text": "©NTB", "words": ["©NTB"], "spaces": [false], "norm_overrides": {}}
+{"text": "¯\\(ツ)/¯", "words": ["¯\\(ツ)/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "°F.", "words": ["°", "F", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "°K.", "words": ["°", "K", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "°c.", "words": ["°", "c", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "°f.", "words": ["°", "f", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "°k.", "words": ["°", "k", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "ä.", "words": ["ä."], "spaces": [false], "norm_overrides": {}}
+{"text": "årg.", "words": ["årg."], "spaces": [false], "norm_overrides": {}}
+{"text": "årh.", "words": ["årh."], "spaces": [false], "norm_overrides": {}}
+{"text": "ö.", "words": ["ö."], "spaces": [false], "norm_overrides": {}}
+{"text": "ü.", "words": ["ü."], "spaces": [false], "norm_overrides": {}}
+{"text": "ಠ_ಠ", "words": ["ಠ_ಠ"], "spaces": [false], "norm_overrides": {}}
+{"text": "ಠ︵ಠ", "words": ["ಠ︵ಠ"], "spaces": [false], "norm_overrides": {}}
+{"text": "—", "words": ["—"], "spaces": [false], "norm_overrides": {}}
+{"text": "’", "words": ["’"], "spaces": [false], "norm_overrides": {}}
+{"text": "alle allerede alt and andre annen annet", "words": ["alle", "allerede", "alt", "and", "andre", "annen", "annet"], "spaces": [true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "at av bak bare bedre beste blant.", "words": ["at", "av", "bak", "bare", "bedre", "beste", "blant", "."], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "ble bli blir blitt bris by både!", "words": ["ble", "bli", "blir", "blitt", "bris", "by", "både", "!"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "da dag de del dem den denne?", "words": ["da", "dag", "de", "del", "dem", "den", "denne", "?"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "der dermed det dette disse du eller …", "words": ["der", "dermed", "det", "dette", "disse", "du", "eller", "…"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "en enn er et ett etter fem «", "words": ["en", "enn", "er", "et", "ett", "etter", "fem", "«"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "fikk fire fjor flere folk for fortsatt»", "words": ["fikk", "fire", "fjor", "flere", "folk", "for", "fortsatt", "»"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "fra fram funnet få får fått før;", "words": ["fra", "fram", "funnet", "få", "får", "fått", "før", ";"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "(-8(o.0D[=)ref.", "words": ["(", "-8(o.0D[=)ref", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ";Dbak)  w.  - ::¡  )x", "words": [";", "Dbak", ")", " ", "w.", " ", "-", ":", ":", "¡", " ", ")", "x"], "spaces": [false, false, true, false, true, false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "},=1", "words": ["}", ",", "=", "1"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "dette(’    .\t-( (", "words": ["dette", "(", "’", "   ", ".", "\t", "-", "(", "("], "spaces": [false, false, true, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "x'  ]))langt ،DD.\n", "words": ["x'", " ", "]", ")", ")", "langt", "،", "DD", ".", "\n"], "spaces": [true, false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "-'har…gang' (^_^) dr.-", "words": ["-'har", "…", "gang", "'", " ", "(^_^)", "dr.-"], "spaces": [false, false, false, false, false, true, false], "norm_overrides": {"4": "  "}}
+{"text": " …\nx,(':like altd..…\tbto.…", "words": [" ", "…", "\n", "x,(':like", "altd", "..", "…", "\t", "bto.", "…"], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "=['!-alt(h.'op.D\n“…", "words": ["=[", "'", "!", "-alt", "(", "h.'op", ".", "D", "\n", "“", "…"], "spaces": [false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ",'førsteD.-¡\n henne(.  mange\nMrs..", "words": [",", "'", "førsteD.-", "¡", "\n ", "henne", "(", ".", " ", "mange", "\n", "Mrs", ".."], "spaces": [false, false, false, false, false, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "D1:-O\n('", "words": ["D1:-O", "\n", "(", "'"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "hoh.(,x  Ap.,(;.(^_^)-D,…\n", "words": ["hoh.(,x", " ", "Ap.,(;.(^_^)-D", ",", "…", "\n"], "spaces": [true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "han ?x fhv.:(((\t  -igjen  .   ’… med ", "words": ["han", "?", "x", "fhv.", ":(((", "\t  ", "-igjen", " ", ".", "  ", "’", "…", "med"], "spaces": [true, false, true, false, false, false, true, false, true, false, false, true, true], "norm_overrides": {}}
+{"text": "\tD ham.–- evt.  resp.( ", "words": ["\t", "D", " ", "ham.–-", "evt.", " ", "resp.", "(", " "], "spaces": [false, false, false, true, true, false, false, false, false], "norm_overrides": {"2": "  ", "8": "  "}}
+{"text": "1\t-xkort1  ::fhv.:.\n\nflere(", "words": ["1", "\t", "-xkort1", " ", ":", ":", "fhv.", ":", ".", "\n\n", "flere", "("], "spaces": [false, false, true, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Dr.1-:del\nfram1 dermed\n ", "words": ["Dr.1-:del", "\n", "fram1", " ", "dermed", "\n "], "spaces": [false, false, false, false, false, false], "norm_overrides": {"3": "  "}}
+{"text": "Mrs.x1'\\xD।Denn)\t", "words": ["Mrs.x1'\\xD।Denn", ")", "\t"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<D\tsv.…: <1:x\n\\.disse(\n)  ", "words": ["<", "D", "\t", "sv.", "…", ":", "<", "1:x", "\n", "\\.disse", "(", "\n", ")", " "], "spaces": [false, false, false, false, false, true, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "-. for(ekskl.x", "words": ["-", ".", "for", "(", "ekskl.x"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "bto.D)…men…", "words": ["bto.", "D)", "…", "men", "…"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "-\t\ner){ …-*  -1op.) folkD", "words": ["-", "\t\n", "er", ")", "{", "…", "-", "*", " ", "-1op", ".", ")", " ", "folkD"], "spaces": [false, false, false, false, true, false, false, true, false, false, false, false, false, false], "norm_overrides": {"12": "  "}}
+{"text": ">, dr.  \n.:\t।  \"  ¡)]) *\n—-", "words": [">", ",", "dr.", " \n", ".", ":", "\t", "।", " ", "\"", " ", "¡", ")", "]", ")", "*", "\n", "—", "-"], "spaces": [false, true, true, false, false, false, false, true, false, true, false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "!x\n'.x—1 *-xx resp.\tsiviling.x", "words": ["!", "x", "\n", "'", ".x—1", "*", "-xx", " ", "resp.", "\t", "siviling.x"], "spaces": [false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {"7": "  "}}
+{"text": "evt.)grunn  (:henneD ]  \t:/  ", "words": ["evt.)grunn", " ", "(:", "henneD", "]", " \t", ":/", " "], "spaces": [true, false, false, true, true, false, true, false], "norm_overrides": {}}
+{"text": "d.)\n-  :}(‘(igjen-", "words": ["d.", ")", "\n", "-", " ", ":}", "(", "‘", "(", "igjen-"], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "1x  :(((1ett…[.\t,-", "words": ["1x", " ", ":(((", "1ett", "…", "[", ".", "\t", ",", "-"], "spaces": [true, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")  \t”:,,{,- <(\n", "words": [")", " \t", "”", ":", ",", ",", "{", ",", "-", "<", "(", "\n"], "spaces": [true, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": ",D’: s.d.1\t(\\\n\t' ,(bla.   annet-", "words": [",", "D", "’", ":", "s.d.1", "\t", "(", "\\", "\n\t", "'", ",", "(", "bla.", "  ", "annet-"], "spaces": [false, false, false, true, false, false, false, false, false, true, false, false, true, false, false], "norm_overrides": {}}
+{"text": "&)V.VD ", "words": ["&", ")", "V.VD"], "spaces": [false, false, true], "norm_overrides": {}}
+{"text": "{…:iDfjorD‘\n()en.,.", "words": ["{", "…", ":", "iDfjorD", "‘", "\n", "(", ")", "en", ".", ",", "."], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-\n  \t-", "words": ["-", "\n  \t", "-"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "-11\t— -.gjennom.¯\\(ツ)/¯-", "words": ["-11", "\t", "—", "-.gjennom.¯\\(ツ)/¯-"], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "%' )  \n vol.… (1':-]D", "words": ["%", "'", ")", " \n ", "vol.", "…", "(", "1':-]D"], "spaces": [false, true, true, false, false, true, false, false], "norm_overrides": {}}
+{"text": "hun-inn'denne-+(\t(:]D._.'،'", "words": ["hun-inn'denne-+", "(", "\t", "(:", "]", "D.", "_", ".", "'", "،", "'"], "spaces": [false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "\n)t.v.\t{:ja:d.    …\tx     pr.D ", "words": ["\n", ")", "t.v.", "\t", "{", ":", "ja", ":", "d.", "   ", "…", "\t", "x", "    ", "pr.", "D"], "spaces": [false, false, false, false, false, false, false, false, true, false, false, false, true, false, false, true], "norm_overrides": {}}
+{"text": "tlf.'\t    '1)-", "words": ["tlf.", "'", "\t    ", "'", "1)-"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "a.m.-ca.x jul.\n Kr.F.'p.g.a.: gåx  meg'", "words": ["a.m.-ca.x", " ", "jul.", "\n ", "Kr.", "F.'p.g.a", ".", ":", " ", "gåx", " ", "meg", "'"], "spaces": [false, false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {"1": "  ", "2": "juli", "8": "  "}}
+{"text": "Mrs.D-) han'kan\n\tfår:kroner\nb.\t।…", "words": ["Mrs.", "D-", ")", "han'kan", "\n\t", "får", ":", "kroner", "\n", "b.", "\t", "।", "…"], "spaces": [false, false, true, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":-kgl.res.Den-\n", "words": [":", "-kgl.res", ".", "Den-", "\n"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "q.  \n—(", "words": ["q.", " \n", "—", "("], "spaces": [true, false, false, false], "norm_overrides": {}}
+{"text": "kr.DXDD'st.:  :\t1   både,1", "words": ["kr.", "DXDD'st", ".", ":", " ", ":", "\t", "1", "  ", "både,1"], "spaces": [false, false, false, true, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "muh.(\t   leder\n),:vol.. ", "words": ["muh.", "(", "\t   ", "leder", "\n", ")", ",", ":", "vol", ".."], "spaces": [false, false, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "nto.…o.0  ¿)].fhv.: 1-", "words": ["nto.", "…", "o.0", " ", "¿", ")", "]", ".fhv", ".", ":", "1-"], "spaces": [false, false, true, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "igjenDgjorde.-'\"\nårh.(,)av \nalt »\n", "words": ["igjenDgjorde.-", "'", "\"", "\n", "årh.(,)av", "\n", "alt", "»", "\n"], "spaces": [false, false, false, false, true, false, true, false, false], "norm_overrides": {}}
+{"text": ":(((Dpga..,)ref.…da  bto.\tinnkroner1", "words": [":(((", "Dpga", "..", ",)ref.", "…", "da", " ", "bto.", "\t", "innkroner1"], "spaces": [false, false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "x:*x  1)  ¿D", "words": ["x:*x", " ", "1", ")", " ", "¿", "D"], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "dette  )\t)får,(pr.1D\tgjort…", "words": ["dette", " ", ")", "\t", ")", "får,(pr.1D", "\t", "gjort", "…"], "spaces": [true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "(-_-)D ;1 ", "words": ["(", "-_-)D", ";", "1"], "spaces": [false, true, false, true], "norm_overrides": {}}
+{"text": "da  »(dermed\tkontakt,\n+-\neller:like  ¡x", "words": ["da", " ", "»", "(", "dermed", "\t", "kontakt", ",", "\n", "+", "-", "\n", "eller", ":", "like", " ", "¡", "x"], "spaces": [true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "o.0D er1xDD…Kr.F.  :-*…:-(- ", "words": ["o.0D", "er1xDD", "…", "Kr.F.", " ", ":", "-*", "…", ":-(-"], "spaces": [true, false, false, true, false, false, false, false, true], "norm_overrides": {}}
+{"text": "siviling. kamp.“\t<space>'/\n(-8\n\td.:@:", "words": ["siviling.", "kamp", ".", "“", "\t", "<", "space>'/", "\n", "(-8", "\n\t", "d.:@", ":"], "spaces": [true, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "…(beste:@\n._.  ¡.", "words": ["…", "(", "beste:@", "\n", "._.", " ", "¡", "."], "spaces": [false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "'-inn1 resp.)?- |  1( D :'(\t", "words": ["'", "-inn1", "resp.)?-", "|", " ", "1", "(", "D", ":'(", "\t"], "spaces": [false, true, true, true, false, false, true, true, false, false], "norm_overrides": {}}
+{"text": "ref.' p.g.a.1henne-", "words": ["ref.", "'", "p.g.a.1henne-"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "ca.( .…\ntils.x[ meg'  ", "words": ["ca.", "(", " ", ".", "…", "\n", "tils.x", "[", "meg", "'", " "], "spaces": [false, false, false, false, false, false, false, true, false, true, false], "norm_overrides": {"2": "  "}}
+{"text": "ble:andre1  igjen\t\t,-klart- god)¯\\(ツ)/¯ ", "words": ["ble", ":", "andre1", " ", "igjen", "\t\t", ",", "-klart-", " ", "god)¯\\(ツ)/¯"], "spaces": [false, false, true, false, false, false, false, false, false, true], "norm_overrides": {"8": "  "}}
+{"text": "ca.\nV.V…('11 —  ", "words": ["ca.", "\n", "V.V", "…", "('11", "—", " "], "spaces": [false, false, false, false, true, true, false], "norm_overrides": {}}
+{"text": "(){,\t~'", "words": ["(", ")", "{", ",", "\t", "~", "'"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Ca.xen… ekskl.)mht.… o.0.", "words": ["Ca.xen", "…", "ekskl.)mht", ".", "…", "o.0."], "spaces": [false, true, false, false, true, false], "norm_overrides": {}}
+{"text": "land-første\n]\n\n… ult.'", "words": ["land-første", "\n", "]", "\n\n", "…", " ", "ult.", "'"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {"5": "  "}}
+{"text": "andre)) \t-:bla.: ।\n\tenn\n disse   ", "words": ["andre", ")", ")", "\t", "-:bla", ".", ":", "।", "\n\t", "enn", "\n ", "disse", "  "], "spaces": [false, false, true, false, false, false, true, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "er']-…( gjennomD-ha( ", "words": ["er']-", "…", "(", "gjennomD-ha", "("], "spaces": [false, false, true, false, true], "norm_overrides": {}}
+{"text": "megD’ !  beste\n ^, )…x\t-x", "words": ["megD", "’", "!", " ", "beste", "\n ", "^", ",", " ", ")", "…", "x", "\t", "-x"], "spaces": [false, true, true, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"8": "  "}}
+{"text": "gnr., \t \nbli\t bto.  hele \t,=D ", "words": ["gnr.", ",", "\t \n", "bli", "\t ", "bto.", " ", "hele", "\t", ",", "=D"], "spaces": [false, true, false, false, false, true, false, true, false, false, true], "norm_overrides": {}}
+{"text": "fortsattx\t)xq.  kom  ", "words": ["fortsattx", "\t", ")", "xq", ".", " ", "kom", " "], "spaces": [false, false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "fra  henne", "words": ["fra", " ", "henne"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "klart\t':-) ؟,o.l.,\thun) ", "words": ["klart", "\t", "'", ":-)", "؟", ",", "o.l.", ",", "\t", "hun", ")"], "spaces": [false, false, false, true, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "  -kom)litt-}1(1", "words": ["  ", "-kom", ")", "litt-}1(1"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "x( |1\n@\t…\\tDbak.denne'nto..", "words": ["x", "(", "|1", "\n", "@", "\t", "…", "\\tDbak.denne'nto", ".."], "spaces": [false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "går(:/.'=(！  lat.,land  \t。-  ", "words": ["går(:/.'=", "(", "！", " ", "lat.,land", " \t", "。", "-", " "], "spaces": [false, false, true, false, true, false, false, true, false], "norm_overrides": {}}
+{"text": "fått\t.,", "words": ["fått", "\t", ".", ","], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "(:、 ", "words": ["(:", "、", " "], "spaces": [false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "((_\t ،D …\n\\ gikk.spm.'", "words": ["(", "(", "_", "\t ", "،", "D", " ", "…", "\n", "\\", " ", "gikk.spm", ".", "'"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {"6": "  ", "10": "  "}}
+{"text": "'and.", "words": ["'", "and", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "।(\t\n\n-;_;'blittDalleD —1+(:(((:", "words": ["।", "(", "\t\n\n", "-;_;'blittDalleD", "—", "1", "+", "(", ":(((", ":"], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "'\n ]1<)", "words": ["'", "\n ", "]", "1", "<", ")"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ".(;:fortsatt'  st.D  -、)v.v,dermed- x", "words": [".(;:fortsatt", "'", " ", "st.", "D", " ", "-、", ")", "v.v", ",", "dermed-", "x"], "spaces": [false, true, false, false, true, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "lat.xd.…", "words": ["lat.xd", ".", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\n\n\\1 xfikk(-,¡ :)):x)", "words": ["\n\n", "\\1", "xfikk(-", ",", "¡", ":))", ":x", ")"], "spaces": [false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "°k.D.'eller:»(", "words": ["°", "k", ".", "D.'eller", ":", "»", "("], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "…x),", "words": ["…", "x", ")", ","], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "mar.(\n :(((( ", "words": ["mar.", "(", "\n ", ":(((", "("], "spaces": [false, false, false, false, true], "norm_overrides": {"0": "mars"}}
+{"text": "fjor…\t\t1 bli,(.fortsattx+(:  ", "words": ["fjor", "…", "\t\t", "1", "bli,(.fortsattx+", "(:", " "], "spaces": [false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "«\n\n \n. \t –1 lat.xkamp\nmed'hun1 ", "words": ["«", "\n\n \n", ".", "\t ", "–", "1", " ", "lat.xkamp", "\n", "med'hun1"], "spaces": [false, false, true, false, false, false, false, false, false, true], "norm_overrides": {"6": "  "}}
+{"text": "^:,'(ಠ_ಠ)((- ", "words": ["^:,'(ಠ_ಠ)((-"], "spaces": [true], "norm_overrides": {}}
+{"text": "  Ap.Mrs.  eller1h.:|\n¡\n ", "words": ["  ", "Ap.", "Mrs.", " ", "eller1h.:|", "\n", "¡", "\n "], "spaces": [false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": ":-O  hans\nland1»-、   ", "words": [":-O", " ", "hans", "\n", "land1»-", "、", "  "], "spaces": [true, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "  .nto.'bris,:-x\t:O(", "words": ["  ", ".nto.'bris,:-x", "\t", ":O", "("], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "&\n»,(.…)¡1siviling.(  .  ", "words": ["&", "\n", "»", ",", "(", ".", "…", ")¡1siviling", ".", "(", " ", ".", " "], "spaces": [false, false, false, false, false, false, false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "duland'/\t\t  ", "words": ["duland'/", "\t\t  "], "spaces": [false, false], "norm_overrides": {}}
+{"text": "\"D\n?x  /- o.0Dett-^…sv.…", "words": ["\"", "D", "\n", "?", "x", " ", "/-", "o.0Dett-^", "…", "sv.", "…"], "spaces": [false, false, false, false, true, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "Kr.F.)x'\n}1;D\tdr.,\n(\tjeg'meg…", "words": ["Kr.", "F.)x'", "\n", "}", "1;D", "\t", "dr.", ",", "\n", "(", "\t", "jeg'meg", "…"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "\t\t\tf.eks.'", "words": ["\t\t\t", "f.eks.", "'"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "det'،xmht.\n،'V.V:del)\t\\'°k.'！D", "words": ["det'،xmht", ".", "\n", "،", "'", "V.V", ":", "del", ")", "\t", "\\'°k.'！D"], "spaces": [false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "xxgjør' …(", "words": ["xxgjør", "'", " ", "…", "("], "spaces": [false, false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "x) ca.')  ।  muh.\npr.D\n:  +…:3.", "words": ["x", ")", "ca.", "'", ")", " ", "।", " ", "muh.", "\n", "pr.", "D", "\n", ":", " ", "+", "…", ":", "3."], "spaces": [false, true, false, false, true, false, true, false, false, false, false, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "fått,stip.\tgod').\tdemDland\n>:o   .-", "words": ["fått", ",", "stip.", "\t", "god", "'", ")", ".", "\t", "demDland", "\n", ">:o", "  ", ".-"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "  D\nx\n", "words": ["  ", "D", "\n", "x", "\n"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": ":-*)  laget…", "words": [":-*", ")", " ", "laget", "…"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "x   1v.v  <space>.>,", "words": ["x", "  ", "1v.v", " ", "<space>", ".", ">", ","], "spaces": [true, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "(…\tD)", "words": ["(", "…", "\t", "D", ")"], "spaces": [false, false, false, false, false], "norm_overrides": {}}

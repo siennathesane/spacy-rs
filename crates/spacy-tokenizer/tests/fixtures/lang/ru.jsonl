@@ -1,0 +1,696 @@
+{"text": "", "words": [], "spaces": [], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "  ", "words": ["  "], "spaces": [false], "norm_overrides": {}}
+{"text": "\n", "words": ["\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\t", "words": ["\t"], "spaces": [false], "norm_overrides": {}}
+{"text": " \n\t ", "words": [" \n\t "], "spaces": [false], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {"0": "  "}}
+{"text": "　", "words": ["　"], "spaces": [false], "norm_overrides": {}}
+{"text": "a  b", "words": ["a", " ", "b"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "a\t\tb", "words": ["a", "\t\t", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a b", "words": ["a", " ", "b"], "spaces": [false, false, false], "norm_overrides": {"1": "  "}}
+{"text": "  tight space", "words": ["  ", "tight", " ", "space"], "spaces": [false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "a\nb c\n\nd", "words": ["a", "\n", "b", "c", "\n\n", "d"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "line1\r\nline2", "words": ["line1", "\r\n", "line2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "trailing space ", "words": ["trailing", "space"], "spaces": [true, true], "norm_overrides": {}}
+{"text": " leading space", "words": [" ", "leading", "space"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "both  ends  ", "words": ["both", " ", "ends", " "], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": " \t\n mixed ws ", "words": [" \t\n ", "mixed", "ws"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "a\u001cb", "words": ["a", "\u001c", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\u001c\u001d\u001e\u001f", "words": ["\u001c\u001d\u001e\u001f"], "spaces": [false], "norm_overrides": {}}
+{"text": "ab", "words": ["a", "", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a​b", "words": ["a​b"], "spaces": [false], "norm_overrides": {}}
+{"text": "3.14", "words": ["3.14"], "spaces": [false], "norm_overrides": {}}
+{"text": "3,000", "words": ["3,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "1.2.3.4", "words": ["1.2.3.4"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30", "words": ["10:30"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30:45", "words": ["10:30:45"], "spaces": [false], "norm_overrides": {}}
+{"text": "1/2", "words": ["1/2"], "spaces": [false], "norm_overrides": {}}
+{"text": "3/4 cup", "words": ["3/4", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "½ cup", "words": ["½", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "±5", "words": ["±5"], "spaces": [false], "norm_overrides": {}}
+{"text": "~10", "words": ["~10"], "spaces": [false], "norm_overrides": {}}
+{"text": "+42", "words": ["+42"], "spaces": [false], "norm_overrides": {}}
+{"text": "-17", "words": ["-17"], "spaces": [false], "norm_overrides": {}}
+{"text": "3+4=7", "words": ["3", "+", "4=7"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "1990s", "words": ["1990s"], "spaces": [false], "norm_overrides": {}}
+{"text": "0x1F", "words": ["0x1F"], "spaces": [false], "norm_overrides": {}}
+{"text": "5km", "words": ["5", "km"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "100%", "words": ["100", "%"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "$100", "words": ["$", "100"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "€50", "words": ["€", "50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "£3.50", "words": ["£", "3.50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¥2000", "words": ["¥", "2000"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₹500", "words": ["₹", "500"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₽400", "words": ["₽", "400"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5$6", "words": ["5$6"], "spaces": [false], "norm_overrides": {}}
+{"text": "$3.50,$4.20", "words": ["$", "3.50,$4.20"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "+1 (555) 123-4567", "words": ["+1", "(", "555", ")", "123", "-", "4567"], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "555-123-4567", "words": ["555", "-", "123", "-", "4567"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "(212) 555-0123", "words": ["(", "212", ")", "555", "-", "0123"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "https://www.example.com", "words": ["https://www.example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "http://example.com/path?q=1&r=2", "words": ["http://example.com/path?q=1&r=2"], "spaces": [false], "norm_overrides": {}}
+{"text": "https://example.com:8080/a/b?c=d#frag", "words": ["https://example.com:8080/a/b?c=d#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com", "words": ["example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.co", "words": ["example.co"], "spaces": [false], "norm_overrides": {}}
+{"text": "Example.COM", "words": ["Example", ".", "COM"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo-bar.example.co.uk", "words": ["foo-bar.example.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "www.example.com.", "words": ["www.example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Visit https://example.com today", "words": ["Visit", "https://example.com", "today"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "http://user:pass@example.com:8080/x", "words": ["http://user:pass@example.com:8080/x"], "spaces": [false], "norm_overrides": {}}
+{"text": "ftp://files.example.org", "words": ["ftp://files.example.org"], "spaces": [false], "norm_overrides": {}}
+{"text": "mailto:someone@example.com", "words": ["mailto:someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "someone@example.com", "words": ["someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo@bar.co.uk", "words": ["foo@bar.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com/path#frag", "words": ["example.com/path#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com.", "words": ["example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "example.com,", "words": ["example.com", ","], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a.io", "words": ["a.io"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.c", "words": ["example.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "see http://x.com.", "words": ["see", "http://x.com", "."], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "localhost:5000", "words": ["localhost:5000"], "spaces": [false], "norm_overrides": {}}
+{"text": "127.0.0.1:8080", "words": ["127.0.0.1:8080"], "spaces": [false], "norm_overrides": {}}
+{"text": "email me at foo.bar@example.com please", "words": ["email", "me", "at", "foo.bar@example.com", "please"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "FOO@BAR.COM", "words": ["FOO@BAR.COM"], "spaces": [false], "norm_overrides": {}}
+{"text": "a@b.c", "words": ["a@b.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "/usr/local/bin/python3", "words": ["/usr", "/", "local", "/", "bin", "/", "python3"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "C:\\Program Files\\App", "words": ["C:\\Program", "Files\\App"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "~/Documents/file.txt", "words": ["~/Documents", "/", "file.txt"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "path/to/file.py:42", "words": ["path", "/", "to", "/", "file.py:42"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "@user", "words": ["@user"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user_name", "words": ["@user_name"], "spaces": [false], "norm_overrides": {}}
+{"text": "hi @you!", "words": ["hi", "@you", "!"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "#blessed", "words": ["#", "blessed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "#NYC2024", "words": ["#", "NYC2024"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "@user.#mix", "words": ["@user.#mix"], "spaces": [false], "norm_overrides": {}}
+{"text": "real-time", "words": ["real", "-", "time"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "e-mail", "words": ["e", "-", "mail"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "mother-in-law", "words": ["mother", "-", "in", "-", "law"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "a--b", "words": ["a", "--", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a---b", "words": ["a", "---", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a-b-c-d", "words": ["a", "-", "b", "-", "c", "-", "d"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-start", "words": ["-start"], "spaces": [false], "norm_overrides": {}}
+{"text": "end-", "words": ["end-"], "spaces": [false], "norm_overrides": {}}
+{"text": "--", "words": ["--"], "spaces": [false], "norm_overrides": {}}
+{"text": "a - b", "words": ["a", "-", "b"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello—world", "words": ["hello", "—", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello — world", "words": ["hello", "—", "world"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello–world", "words": ["hello", "–", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "x—", "words": ["x", "—"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "—x", "words": ["—", "x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "———", "words": ["—", "—", "—"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "wait…", "words": ["wait", "…"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "so……", "words": ["so", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "………", "words": ["…", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a…b", "words": ["a", "…", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "…a", "words": ["…", "a"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".....", "words": ["....."], "spaces": [false], "norm_overrides": {}}
+{"text": "..", "words": [".."], "spaces": [false], "norm_overrides": {}}
+{"text": "a..b", "words": ["a", "..", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a...b", "words": ["a", "...", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "end.", "words": ["end", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".start", "words": [".start"], "spaces": [false], "norm_overrides": {}}
+{"text": "He said \"hi\" there", "words": ["He", "said", "\"", "hi", "\"", "there"], "spaces": [true, true, false, false, true, false], "norm_overrides": {}}
+{"text": "It's 'so' \"quoted\"", "words": ["It", "'s", "'", "so", "'", "\"", "quoted", "\""], "spaces": [false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "''", "words": ["''"], "spaces": [false], "norm_overrides": {}}
+{"text": "\"'\"", "words": ["\"", "'", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "''x''", "words": ["''", "x", "''"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\"a\"b\"c\"", "words": ["\"", "a\"b\"c", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "“curly”", "words": ["“", "curly", "”"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "„low“", "words": ["„", "low", "“"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«guillemet»", "words": ["«", "guillemet", "»"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "《corner》", "words": ["《", "corner", "》"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "「kagi」", "words": ["「", "kagi", "」"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(parenthetical)", "words": ["(", "parenthetical", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "[bracket]", "words": ["[", "bracket", "]"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "{brace}", "words": ["{", "brace", "}"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<angle>", "words": ["<", "angle", ">"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "f(x)", "words": ["f(x", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "array[0]", "words": ["array[0", "]"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "([]){}", "words": ["(", "[", "]", ")", "{", "}"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")(", "words": [")", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "}{", "words": ["}", "{"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "(unclosed", "words": ["(", "unclosed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "unclosed)", "words": ["unclosed", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "!!!", "words": ["!", "!", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "?!", "words": ["?", "!"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…?!", "words": ["…", "?", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«»", "words": ["«", "»"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~~~", "words": ["~~~"], "spaces": [false], "norm_overrides": {}}
+{"text": "-", "words": ["-"], "spaces": [false], "norm_overrides": {}}
+{"text": "___", "words": ["_", "_", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "###", "words": ["#", "#", "#"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(((", "words": ["(", "(", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",.;:", "words": [",", ".", ";", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "!?…", "words": ["!", "?", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "؟؟", "words": ["؟", "؟"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¡¿", "words": ["¡", "¿"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wait, what?!", "words": ["wait", ",", "what", "?", "!"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Stop!!! Now?", "words": ["Stop", "!", "!", "!", "Now", "?"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "(like this).", "words": ["(", "like", "this", ")", "."], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "a, b, c", "words": ["a", ",", "b", ",", "c"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one; two; three", "words": ["one", ";", "two", ";", "three"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one: two", "words": ["one", ":", "two"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "Hello?World", "words": ["Hello?World"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar", "words": ["foo", ",", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo;bar", "words": ["foo;bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo:bar", "words": ["foo", ":", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo!bar", "words": ["foo!bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo.bar", "words": ["foo.bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar,baz", "words": ["foo", ",", "bar", ",", "baz"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "A,B", "words": ["A", ",", "B"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":)", "words": [":)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-)", "words": [":-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":( :)", "words": [":(", ":)"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "xD", "words": ["xD"], "spaces": [false], "norm_overrides": {}}
+{"text": "XD", "words": ["XD"], "spaces": [false], "norm_overrides": {}}
+{"text": "<3", "words": ["<3"], "spaces": [false], "norm_overrides": {}}
+{"text": "^_^", "words": ["^_^"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.O", "words": ["o.O"], "spaces": [false], "norm_overrides": {}}
+{"text": "O.o", "words": ["O.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.0", "words": ["0.0"], "spaces": [false], "norm_overrides": {}}
+{"text": ";)", "words": [";)"], "spaces": [false], "norm_overrides": {}}
+{"text": "=D", "words": ["=D"], "spaces": [false], "norm_overrides": {}}
+{"text": "¯\\_(ツ)_/¯", "words": ["¯\\_(ツ)_/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.v", "words": ["v.v"], "spaces": [false], "norm_overrides": {}}
+{"text": "👋", "words": ["👋"], "spaces": [false], "norm_overrides": {}}
+{"text": "😀😀", "words": ["😀", "😀"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "❤️", "words": ["❤", "️"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "👨‍👩‍👧", "words": ["👨", "‍", "👩", "‍", "👧"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "你好世界", "words": ["你好世界"], "spaces": [false], "norm_overrides": {}}
+{"text": "中文和English混合", "words": ["中文和English混合"], "spaces": [false], "norm_overrides": {}}
+{"text": "這是測試。", "words": ["這是測試", "。"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "カタカナひらがな", "words": ["カタカナひらがな"], "spaces": [false], "norm_overrides": {}}
+{"text": "mixed中文text", "words": ["mixed中文text"], "spaces": [false], "norm_overrides": {}}
+{"text": "مرحبا بالعالم", "words": ["مرحبا", "بالعالم"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "العربية ٣ ٤", "words": ["العربية", "٣", "٤"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "עברית", "words": ["עברית"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ελληνικά", "words": ["Ελληνικά"], "spaces": [false], "norm_overrides": {}}
+{"text": "Русский текст", "words": ["Русский", "текст"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "_forum_user", "words": ["_", "forum_user"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "_spam_", "words": ["_", "spam", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "words": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "spaces": [false], "norm_overrides": {}}
+{"text": "xxxxxxxxxx…yyyyyyyyyy", "words": ["xxxxxxxxxx", "…", "yyyyyyyyyy"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂🙂🙂", "words": ["🙂", "🙂", "🙂"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello🙂world", "words": ["hello", "🙂", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂", "words": ["🙂"], "spaces": [false], "norm_overrides": {}}
+{"text": "'", "words": ["'"], "spaces": [false], "norm_overrides": {}}
+{"text": "(*_*)", "words": ["(*_*)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(-:", "words": ["(-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "(-_-)", "words": ["(-_-)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(:", "words": ["(:"], "spaces": [false], "norm_overrides": {}}
+{"text": "(=", "words": ["(="], "spaces": [false], "norm_overrides": {}}
+{"text": "(>_<)", "words": ["(>_<)"], "spaces": [false], "norm_overrides": {}}
+{"text": "(o:", "words": ["(o:"], "spaces": [false], "norm_overrides": {}}
+{"text": "(ಠ_ಠ)", "words": ["(ಠ_ಠ)"], "spaces": [false], "norm_overrides": {}}
+{"text": ")-:", "words": [")-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "-_-", "words": ["-_-"], "spaces": [false], "norm_overrides": {}}
+{"text": "._.", "words": ["._."], "spaces": [false], "norm_overrides": {}}
+{"text": "0.o", "words": ["0.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0_o", "words": ["0_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "2к15", "words": ["2к15"], "spaces": [false], "norm_overrides": {"0": "2015"}}
+{"text": "2к17", "words": ["2к17"], "spaces": [false], "norm_overrides": {"0": "2017"}}
+{"text": "2к19", "words": ["2к19"], "spaces": [false], "norm_overrides": {"0": "2019"}}
+{"text": "2к21", "words": ["2к21"], "spaces": [false], "norm_overrides": {"0": "2021"}}
+{"text": "2к23", "words": ["2к23"], "spaces": [false], "norm_overrides": {"0": "2023"}}
+{"text": "2к25", "words": ["2к25"], "spaces": [false], "norm_overrides": {"0": "2025"}}
+{"text": "2к27", "words": ["2к27"], "spaces": [false], "norm_overrides": {"0": "2027"}}
+{"text": "2к29", "words": ["2к29"], "spaces": [false], "norm_overrides": {"0": "2029"}}
+{"text": "2к30", "words": ["2к30"], "spaces": [false], "norm_overrides": {"0": "2030"}}
+{"text": "8-)", "words": ["8-)"], "spaces": [false], "norm_overrides": {}}
+{"text": "8D", "words": ["8D"], "spaces": [false], "norm_overrides": {}}
+{"text": ":')", "words": [":')"], "spaces": [false], "norm_overrides": {}}
+{"text": ":'-)", "words": [":'-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":((", "words": [":(("], "spaces": [false], "norm_overrides": {}}
+{"text": ":()", "words": [":()"], "spaces": [false], "norm_overrides": {}}
+{"text": ":))", "words": [":))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":)))", "words": [":)))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-(", "words": [":-("], "spaces": [false], "norm_overrides": {}}
+{"text": ":-(((", "words": [":-((("], "spaces": [false], "norm_overrides": {}}
+{"text": ":-))", "words": [":-))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-*", "words": [":-*"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-0", "words": [":-0"], "spaces": [false], "norm_overrides": {}}
+{"text": ":->", "words": [":->"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-O", "words": [":-O"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-P", "words": [":-P"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-]", "words": [":-]"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-p", "words": [":-p"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-|", "words": [":-|"], "spaces": [false], "norm_overrides": {}}
+{"text": ":/", "words": [":/"], "spaces": [false], "norm_overrides": {}}
+{"text": ":1", "words": [":1"], "spaces": [false], "norm_overrides": {}}
+{"text": ":>", "words": [":>"], "spaces": [false], "norm_overrides": {}}
+{"text": ":O", "words": [":O"], "spaces": [false], "norm_overrides": {}}
+{"text": ":P", "words": [":P"], "spaces": [false], "norm_overrides": {}}
+{"text": ":]", "words": [":]"], "spaces": [false], "norm_overrides": {}}
+{"text": ":o)", "words": [":o)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":x", "words": [":x"], "spaces": [false], "norm_overrides": {}}
+{"text": ":}", "words": [":}"], "spaces": [false], "norm_overrides": {}}
+{"text": ":’)", "words": [":’)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":’-)", "words": [":’-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ";-)", "words": [";-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ";-D", "words": [";-D"], "spaces": [false], "norm_overrides": {}}
+{"text": ";_;", "words": [";_;"], "spaces": [false], "norm_overrides": {}}
+{"text": "</3", "words": ["</3"], "spaces": [false], "norm_overrides": {}}
+{"text": "<33", "words": ["<33"], "spaces": [false], "norm_overrides": {}}
+{"text": "<space>", "words": ["<space>"], "spaces": [false], "norm_overrides": {}}
+{"text": "=)", "words": ["=)"], "spaces": [false], "norm_overrides": {}}
+{"text": "=3", "words": ["=3"], "spaces": [false], "norm_overrides": {}}
+{"text": "=[", "words": ["=["], "spaces": [false], "norm_overrides": {}}
+{"text": "=]", "words": ["=]"], "spaces": [false], "norm_overrides": {}}
+{"text": ">.<", "words": [">.<"], "spaces": [false], "norm_overrides": {}}
+{"text": ">:(", "words": [">:("], "spaces": [false], "norm_overrides": {}}
+{"text": "><(((*>", "words": ["><(((*>"], "spaces": [false], "norm_overrides": {}}
+{"text": "C++", "words": ["C++"], "spaces": [false], "norm_overrides": {}}
+{"text": "O_o", "words": ["O_o"], "spaces": [false], "norm_overrides": {}}
+{"text": "V_V", "words": ["V_V"], "spaces": [false], "norm_overrides": {}}
+{"text": "[-:", "words": ["[-:"], "spaces": [false], "norm_overrides": {}}
+{"text": "[=", "words": ["[="], "spaces": [false], "norm_overrides": {}}
+{"text": "\\n", "words": ["\\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "]=", "words": ["]="], "spaces": [false], "norm_overrides": {}}
+{"text": "^__^", "words": ["^__^"], "spaces": [false], "norm_overrides": {}}
+{"text": "a.", "words": ["a."], "spaces": [false], "norm_overrides": {}}
+{"text": "c.", "words": ["c."], "spaces": [false], "norm_overrides": {}}
+{"text": "coop.", "words": ["coop."], "spaces": [false], "norm_overrides": {"0": "сооружение"}}
+{"text": "e.", "words": ["e."], "spaces": [false], "norm_overrides": {}}
+{"text": "g.", "words": ["g."], "spaces": [false], "norm_overrides": {}}
+{"text": "i.", "words": ["i."], "spaces": [false], "norm_overrides": {}}
+{"text": "k.", "words": ["k."], "spaces": [false], "norm_overrides": {}}
+{"text": "m.", "words": ["m."], "spaces": [false], "norm_overrides": {}}
+{"text": "o.", "words": ["o."], "spaces": [false], "norm_overrides": {}}
+{"text": "o.o", "words": ["o.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "o_O", "words": ["o_O"], "spaces": [false], "norm_overrides": {}}
+{"text": "p.", "words": ["p."], "spaces": [false], "norm_overrides": {}}
+{"text": "r.", "words": ["r."], "spaces": [false], "norm_overrides": {}}
+{"text": "t.", "words": ["t."], "spaces": [false], "norm_overrides": {}}
+{"text": "v.", "words": ["v."], "spaces": [false], "norm_overrides": {}}
+{"text": "v_v", "words": ["v_v"], "spaces": [false], "norm_overrides": {}}
+{"text": "x.", "words": ["x."], "spaces": [false], "norm_overrides": {}}
+{"text": "y.", "words": ["y."], "spaces": [false], "norm_overrides": {}}
+{"text": "°C.", "words": ["°", "C", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "°K.", "words": ["°", "K", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "°f.", "words": ["°", "f", "."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "ä.", "words": ["ä."], "spaces": [false], "norm_overrides": {}}
+{"text": "ü.", "words": ["ü."], "spaces": [false], "norm_overrides": {}}
+{"text": "АВГ", "words": ["АВГ"], "spaces": [false], "norm_overrides": {"0": "август"}}
+{"text": "АПР", "words": ["АПР"], "spaces": [false], "norm_overrides": {"0": "апрель"}}
+{"text": "Авг", "words": ["Авг"], "spaces": [false], "norm_overrides": {"0": "август"}}
+{"text": "Апр", "words": ["Апр"], "spaces": [false], "norm_overrides": {"0": "апрель"}}
+{"text": "ВОСКР", "words": ["ВОСКР"], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "ВС", "words": ["ВС"], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "ВСКР", "words": ["ВСКР"], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "ВТ", "words": ["ВТ"], "spaces": [false], "norm_overrides": {"0": "вторник"}}
+{"text": "ВТ.", "words": ["ВТ."], "spaces": [false], "norm_overrides": {"0": "вторник"}}
+{"text": "Воскр.", "words": ["Воскр."], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "Вс.", "words": ["Вс."], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "Вскр.", "words": ["Вскр."], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "Вт.", "words": ["Вт."], "spaces": [false], "norm_overrides": {"0": "вторник"}}
+{"text": "ДЕК.", "words": ["ДЕК."], "spaces": [false], "norm_overrides": {"0": "декабрь"}}
+{"text": "Дек.", "words": ["Дек."], "spaces": [false], "norm_overrides": {"0": "декабрь"}}
+{"text": "ИЮЛ.", "words": ["ИЮЛ."], "spaces": [false], "norm_overrides": {"0": "июль"}}
+{"text": "ИЮН", "words": ["ИЮН"], "spaces": [false], "norm_overrides": {"0": "июнь"}}
+{"text": "Июл", "words": ["Июл"], "spaces": [false], "norm_overrides": {"0": "июль"}}
+{"text": "Июн", "words": ["Июн"], "spaces": [false], "norm_overrides": {"0": "июнь"}}
+{"text": "МАР", "words": ["МАР"], "spaces": [false], "norm_overrides": {"0": "март"}}
+{"text": "МРТ", "words": ["МРТ"], "spaces": [false], "norm_overrides": {"0": "март"}}
+{"text": "Мар", "words": ["Мар"], "spaces": [false], "norm_overrides": {"0": "март"}}
+{"text": "Мрт", "words": ["Мрт"], "spaces": [false], "norm_overrides": {"0": "март"}}
+{"text": "НБР", "words": ["НБР"], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "НБР.", "words": ["НБР."], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "НОЯ.", "words": ["НОЯ."], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "НОЯБ.", "words": ["НОЯБ."], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "Нбр.", "words": ["Нбр."], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "Ноя.", "words": ["Ноя."], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "Нояб.", "words": ["Нояб."], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "ОКТ.", "words": ["ОКТ."], "spaces": [false], "norm_overrides": {"0": "октябрь"}}
+{"text": "ОКТБ.", "words": ["ОКТБ."], "spaces": [false], "norm_overrides": {"0": "октябрь"}}
+{"text": "ОНС", "words": ["ОНС"], "spaces": [false], "norm_overrides": {"0": "объект незавершенного строительства"}}
+{"text": "Окт.", "words": ["Окт."], "spaces": [false], "norm_overrides": {"0": "октябрь"}}
+{"text": "Октб.", "words": ["Октб."], "spaces": [false], "norm_overrides": {"0": "октябрь"}}
+{"text": "ПН.", "words": ["ПН."], "spaces": [false], "norm_overrides": {"0": "понедельник"}}
+{"text": "ПТ.", "words": ["ПТ."], "spaces": [false], "norm_overrides": {"0": "пятница"}}
+{"text": "Пн.", "words": ["Пн."], "spaces": [false], "norm_overrides": {"0": "понедельник"}}
+{"text": "Пт.", "words": ["Пт."], "spaces": [false], "norm_overrides": {"0": "пятница"}}
+{"text": "СБ.", "words": ["СБ."], "spaces": [false], "norm_overrides": {"0": "суббота"}}
+{"text": "СБТ", "words": ["СБТ"], "spaces": [false], "norm_overrides": {"0": "суббота"}}
+{"text": "СЕН", "words": ["СЕН"], "spaces": [false], "norm_overrides": {"0": "сентябрь"}}
+{"text": "СЕНТ", "words": ["СЕНТ"], "spaces": [false], "norm_overrides": {"0": "сентябрь"}}
+{"text": "СР", "words": ["СР"], "spaces": [false], "norm_overrides": {"0": "среда"}}
+{"text": "Сб", "words": ["Сб"], "spaces": [false], "norm_overrides": {"0": "суббота"}}
+{"text": "Сбт", "words": ["Сбт"], "spaces": [false], "norm_overrides": {"0": "суббота"}}
+{"text": "Сен", "words": ["Сен"], "spaces": [false], "norm_overrides": {"0": "сентябрь"}}
+{"text": "Сент", "words": ["Сент"], "spaces": [false], "norm_overrides": {"0": "сентябрь"}}
+{"text": "Сент.", "words": ["Сент."], "spaces": [false], "norm_overrides": {"0": "сентябрь"}}
+{"text": "Ср.", "words": ["Ср."], "spaces": [false], "norm_overrides": {"0": "среда"}}
+{"text": "ФЕВ.", "words": ["ФЕВ."], "spaces": [false], "norm_overrides": {"0": "февраль"}}
+{"text": "ФЕВР.", "words": ["ФЕВР."], "spaces": [false], "norm_overrides": {"0": "февраль"}}
+{"text": "Фев.", "words": ["Фев."], "spaces": [false], "norm_overrides": {"0": "февраль"}}
+{"text": "Февр.", "words": ["Февр."], "spaces": [false], "norm_overrides": {"0": "февраль"}}
+{"text": "ЧТ.", "words": ["ЧТ."], "spaces": [false], "norm_overrides": {"0": "четверг"}}
+{"text": "ЧТВ.", "words": ["ЧТВ."], "spaces": [false], "norm_overrides": {"0": "четверг"}}
+{"text": "Чт", "words": ["Чт"], "spaces": [false], "norm_overrides": {"0": "четверг"}}
+{"text": "Чтв", "words": ["Чтв"], "spaces": [false], "norm_overrides": {"0": "четверг"}}
+{"text": "ЯНВ", "words": ["ЯНВ"], "spaces": [false], "norm_overrides": {"0": "январь"}}
+{"text": "Янв", "words": ["Янв"], "spaces": [false], "norm_overrides": {"0": "январь"}}
+{"text": "а.обл.", "words": ["а.обл."], "spaces": [false], "norm_overrides": {"0": "автономная область"}}
+{"text": "а/п", "words": ["а/п"], "spaces": [false], "norm_overrides": {"0": "аэропорт"}}
+{"text": "авг.", "words": ["авг."], "spaces": [false], "norm_overrides": {"0": "август"}}
+{"text": "акад.", "words": ["акад."], "spaces": [false], "norm_overrides": {"0": "академик"}}
+{"text": "ал.", "words": ["ал."], "spaces": [false], "norm_overrides": {"0": "аллея"}}
+{"text": "апр.", "words": ["апр."], "spaces": [false], "norm_overrides": {"0": "апрель"}}
+{"text": "б-г", "words": ["б-г"], "spaces": [false], "norm_overrides": {"0": "берег"}}
+{"text": "б.п.", "words": ["б.п."], "spaces": [false], "norm_overrides": {"0": "базисный пункт"}}
+{"text": "в н.в.", "words": ["в н.в."], "spaces": [false], "norm_overrides": {"0": "в настоящее время"}}
+{"text": "в-ки", "words": ["в-ки"], "spaces": [false], "norm_overrides": {"0": "выселки"}}
+{"text": "вед. науч. сотр.", "words": ["вед. науч. сотр."], "spaces": [false], "norm_overrides": {"0": "ведущий научный сотрудник"}}
+{"text": "взд.", "words": ["взд."], "spaces": [false], "norm_overrides": {"0": "въезд"}}
+{"text": "влд.", "words": ["влд."], "spaces": [false], "norm_overrides": {"0": "владение"}}
+{"text": "вн.тер.г.", "words": ["вн.тер.г."], "spaces": [false], "norm_overrides": {"0": "внутригородская территория города"}}
+{"text": "воскр.", "words": ["воскр."], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "вс.", "words": ["вс."], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "вскр.", "words": ["вскр."], "spaces": [false], "norm_overrides": {"0": "воскресенье"}}
+{"text": "вт.", "words": ["вт."], "spaces": [false], "norm_overrides": {"0": "вторник"}}
+{"text": "г-ж", "words": ["г-ж"], "spaces": [false], "norm_overrides": {"0": "гараж"}}
+{"text": "г-жа", "words": ["г-жа"], "spaces": [false], "norm_overrides": {"0": "госпожа"}}
+{"text": "г-н", "words": ["г-н"], "spaces": [false], "norm_overrides": {"0": "господин"}}
+{"text": "г.г.", "words": ["г.г."], "spaces": [false], "norm_overrides": {"0": "годы"}}
+{"text": "г.п.", "words": ["г.п."], "spaces": [false], "norm_overrides": {"0": "городское поселение"}}
+{"text": "гг.", "words": ["гг."], "spaces": [false], "norm_overrides": {"0": "годы"}}
+{"text": "гп.", "words": ["гп."], "spaces": [false], "norm_overrides": {"0": "городской поселок"}}
+{"text": "д-р архитектуры", "words": ["д-р", "архитектуры"], "spaces": [true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р ветеринар. наук", "words": ["д-р", "ветеринар", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р воен. наук", "words": ["д-р", "воен", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р геол.-минерал. наук", "words": ["д-р", "геол.-минерал", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р ист. наук", "words": ["д-р", "ист", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р мед. наук", "words": ["д-р", "мед", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р полит. наук", "words": ["д-р", "полит", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р с.-х. наук", "words": ["д-р", "с.-х", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р техн. наук", "words": ["д-р", "техн", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р физ.-мат. наук", "words": ["д-р", "физ.-мат", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р филол. наук", "words": ["д-р", "филол", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р хим. наук", "words": ["д-р", "хим", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р юрид. наук", "words": ["д-р", "юрид", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д.б.н.", "words": ["д.б.н."], "spaces": [false], "norm_overrides": {"0": "доктор биологических наук"}}
+{"text": "д.г.н.", "words": ["д.г.н."], "spaces": [false], "norm_overrides": {"0": "доктор географических наук"}}
+{"text": "д.иск.", "words": ["д.иск."], "spaces": [false], "norm_overrides": {"0": "доктор искусствоведения"}}
+{"text": "д.п.н.", "words": ["д.п.н."], "spaces": [false], "norm_overrides": {"0": "доктор психологических наук"}}
+{"text": "д.полит.н.", "words": ["д.полит.н."], "spaces": [false], "norm_overrides": {"0": "доктор политических наук"}}
+{"text": "д.с.-х.н.", "words": ["д.с.-х.н."], "spaces": [false], "norm_overrides": {"0": "доктор сельскохозяйственных наук"}}
+{"text": "д.т.н", "words": ["д.т.н"], "spaces": [false], "norm_overrides": {"0": "доктор технических наук"}}
+{"text": "д.ф.-м.н.", "words": ["д.ф.-м.н."], "spaces": [false], "norm_overrides": {"0": "доктор физико-математических наук"}}
+{"text": "д.фил.н.", "words": ["д.фил.н."], "spaces": [false], "norm_overrides": {"0": "доктор филологических наук"}}
+{"text": "д.х.н.", "words": ["д.х.н."], "spaces": [false], "norm_overrides": {"0": "доктор химических наук"}}
+{"text": "д.э.н.", "words": ["д.э.н."], "spaces": [false], "norm_overrides": {"0": "доктор экономических наук"}}
+{"text": "двлд.", "words": ["двлд."], "spaces": [false], "norm_overrides": {"0": "домовладение"}}
+{"text": "дек.", "words": ["дек."], "spaces": [false], "norm_overrides": {"0": "декабрь"}}
+{"text": "дир.", "words": ["дир."], "spaces": [false], "norm_overrides": {"0": "директор"}}
+{"text": "долл.", "words": ["долл."], "spaces": [false], "norm_overrides": {"0": "доллар"}}
+{"text": "доц.", "words": ["доц."], "spaces": [false], "norm_overrides": {"0": "доцент"}}
+{"text": "ж/д бл-ст", "words": ["ж/д бл-ст"], "spaces": [false], "norm_overrides": {"0": "железнодорожный блокпост"}}
+{"text": "ж/д к-ма", "words": ["ж/д к-ма"], "spaces": [false], "norm_overrides": {"0": "железнодорожная казарма"}}
+{"text": "ж/д о.п.", "words": ["ж/д о.п."], "spaces": [false], "norm_overrides": {"0": "железнодорожный остановочный пункт"}}
+{"text": "ж/д пл-ка", "words": ["ж", "/", "д", "пл-ка"], "spaces": [false, false, true, false], "norm_overrides": {"3": "площадка"}}
+{"text": "ж/д рзд.", "words": ["ж", "/", "д", "рзд."], "spaces": [false, false, true, false], "norm_overrides": {"3": "разъезд"}}
+{"text": "ж/д ст.", "words": ["ж", "/", "д", "ст."], "spaces": [false, false, true, false], "norm_overrides": {"3": "станция"}}
+{"text": "з-ка", "words": ["з-ка"], "spaces": [false], "norm_overrides": {"0": "заимка"}}
+{"text": "зав. каф.", "words": ["зав. каф."], "spaces": [false], "norm_overrides": {"0": "заведующий кафедрой"}}
+{"text": "зав.кафедрой", "words": ["зав.кафедрой"], "spaces": [false], "norm_overrides": {"0": "заведующий кафедрой"}}
+{"text": "зд.", "words": ["зд."], "spaces": [false], "norm_overrides": {"0": "здание"}}
+{"text": "зим.", "words": ["зим."], "spaces": [false], "norm_overrides": {"0": "зимовье"}}
+{"text": "и пр.", "words": ["и пр."], "spaces": [false], "norm_overrides": {"0": "и прочие"}}
+{"text": "и т.п.", "words": ["и", "т.п."], "spaces": [true, false], "norm_overrides": {"1": "тому подобное"}}
+{"text": "и.о.", "words": ["и.о."], "spaces": [false], "norm_overrides": {"0": "исполняющий обязанности"}}
+{"text": "июл", "words": ["июл"], "spaces": [false], "norm_overrides": {"0": "июль"}}
+{"text": "июн", "words": ["июн"], "spaces": [false], "norm_overrides": {"0": "июнь"}}
+{"text": "к-цо", "words": ["к-цо"], "spaces": [false], "norm_overrides": {"0": "кольцо"}}
+{"text": "к.б.н.", "words": ["к.б.н."], "spaces": [false], "norm_overrides": {"0": "кандидат биологических наук"}}
+{"text": "к.г.-м.н.", "words": ["к.г.-м.н."], "spaces": [false], "norm_overrides": {"0": "кандидат геолого-минералогических наук"}}
+{"text": "к.геогр.н", "words": ["к.геогр.н"], "spaces": [false], "norm_overrides": {"0": "кандидат географических наук"}}
+{"text": "к.и.н.", "words": ["к.и.н."], "spaces": [false], "norm_overrides": {"0": "кандидат исторических наук"}}
+{"text": "к.иск.", "words": ["к.иск."], "spaces": [false], "norm_overrides": {"0": "кандидат искусствоведения"}}
+{"text": "к.м.н.", "words": ["к.м.н."], "spaces": [false], "norm_overrides": {"0": "кандидат медицинских наук"}}
+{"text": "к.п.н.", "words": ["к.п.н."], "spaces": [false], "norm_overrides": {"0": "кандидат психологических наук"}}
+{"text": "к.полит.н.", "words": ["к.полит.н."], "spaces": [false], "norm_overrides": {"0": "кандидат политических наук"}}
+{"text": "к.с.-х.н.", "words": ["к.с.-х.н."], "spaces": [false], "norm_overrides": {"0": "кандидат сельскохозяйственных наук"}}
+{"text": "к.соц.н", "words": ["к.соц.н"], "spaces": [false], "norm_overrides": {"0": "кандидат социологических наук"}}
+{"text": "к.соц.наук", "words": ["к.соц.наук"], "spaces": [false], "norm_overrides": {"0": "кандидат социологических наук"}}
+{"text": "к.т.н.", "words": ["к.т.н."], "spaces": [false], "norm_overrides": {"0": "кандидат технических наук"}}
+{"text": "к.ф.-м.н.", "words": ["к.ф.-м.н."], "spaces": [false], "norm_overrides": {"0": "кандидат физико-математических наук"}}
+{"text": "к.фарм.н", "words": ["к.фарм.н"], "spaces": [false], "norm_overrides": {"0": "кандидат фармакологических наук"}}
+{"text": "к.фарм.наук", "words": ["к.фарм.наук"], "spaces": [false], "norm_overrides": {"0": "кандидат фармакологических наук"}}
+{"text": "к.филол.н", "words": ["к.филол.н"], "spaces": [false], "norm_overrides": {"0": "кандидат филологических наук"}}
+{"text": "к.филос.н.", "words": ["к.филос.н."], "spaces": [false], "norm_overrides": {"0": "кандидат философских наук"}}
+{"text": "к.х.н", "words": ["к.х.н"], "spaces": [false], "norm_overrides": {"0": "кандидат химических наук"}}
+{"text": "к.э.н", "words": ["к.э.н"], "spaces": [false], "norm_overrides": {"0": "кандидат экономических наук"}}
+{"text": "к.ю.н", "words": ["к.ю.н"], "spaces": [false], "norm_overrides": {"0": "кандидат юридических наук"}}
+{"text": "к.ю.н.", "words": ["к.ю.н."], "spaces": [false], "norm_overrides": {"0": "кандидат юридических наук"}}
+{"text": "канд. биол. наук", "words": ["канд. биол. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат биологических наук"}}
+{"text": "канд. воен. наук", "words": ["канд. воен. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат военных наук"}}
+{"text": "канд. геол.-минерал. наук", "words": ["канд. геол.-минерал. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат геолого-минералогических наук"}}
+{"text": "канд. ист. наук", "words": ["канд. ист. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат исторических наук"}}
+{"text": "канд. мед. наук", "words": ["канд. мед. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат медицинских наук"}}
+{"text": "канд. полит. наук", "words": ["канд. полит. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат политических наук"}}
+{"text": "канд. с.-х. наук", "words": ["канд. с.-х. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат сельскохозяйственных наук"}}
+{"text": "канд. социол. наук", "words": ["канд. социол. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат социологических наук"}}
+{"text": "канд. фармацевт. наук", "words": ["канд. фармацевт. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат фармацевтических наук"}}
+{"text": "канд. филол. наук", "words": ["канд. филол. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат филологических наук"}}
+{"text": "канд. хим. наук", "words": ["канд. хим. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат химических наук"}}
+{"text": "канд. юрид. наук", "words": ["канд. юрид. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат юридических наук"}}
+{"text": "кв-л", "words": ["кв-л"], "spaces": [false], "norm_overrides": {"0": "квартал"}}
+{"text": "кв.м.", "words": ["кв.м."], "spaces": [false], "norm_overrides": {"0": "квадратный метр"}}
+{"text": "км", "words": ["км"], "spaces": [false], "norm_overrides": {"0": "километр"}}
+{"text": "ком.", "words": ["ком."], "spaces": [false], "norm_overrides": {"0": "комната"}}
+{"text": "кп.", "words": ["кп."], "spaces": [false], "norm_overrides": {"0": "курортный поселок"}}
+{"text": "м-ко", "words": ["м-ко"], "spaces": [false], "norm_overrides": {"0": "местечко"}}
+{"text": "м.р-н", "words": ["м.р-н"], "spaces": [false], "norm_overrides": {"0": "муниципальный район"}}
+{"text": "мар", "words": ["мар"], "spaces": [false], "norm_overrides": {"0": "март"}}
+{"text": "мгстр.", "words": ["мгстр."], "spaces": [false], "norm_overrides": {"0": "магистраль"}}
+{"text": "мл. науч. сотр.", "words": ["мл. науч. сотр."], "spaces": [false], "norm_overrides": {"0": "младший научный сотрудник"}}
+{"text": "мрт.", "words": ["мрт."], "spaces": [false], "norm_overrides": {"0": "март"}}
+{"text": "наб.", "words": ["наб."], "spaces": [false], "norm_overrides": {"0": "набережная"}}
+{"text": "наст. время", "words": ["наст.", "время"], "spaces": [true, false], "norm_overrides": {"0": "настоящий"}}
+{"text": "нбр", "words": ["нбр"], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "ноя", "words": ["ноя"], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "нояб", "words": ["нояб"], "spaces": [false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "обл.", "words": ["обл."], "spaces": [false], "norm_overrides": {"0": "область"}}
+{"text": "окт.", "words": ["окт."], "spaces": [false], "norm_overrides": {"0": "октябрь"}}
+{"text": "октб.", "words": ["октб."], "spaces": [false], "norm_overrides": {"0": "октябрь"}}
+{"text": "ост-в", "words": ["ост-в"], "spaces": [false], "norm_overrides": {"0": "остров"}}
+{"text": "п-б", "words": ["п-б"], "spaces": [false], "norm_overrides": {"0": "погреб"}}
+{"text": "п.", "words": ["п."], "spaces": [false], "norm_overrides": {"0": "поселок"}}
+{"text": "п. ст.", "words": ["п.", "ст."], "spaces": [true, false], "norm_overrides": {"0": "поселок", "1": "станция"}}
+{"text": "п/р", "words": ["п/р"], "spaces": [false], "norm_overrides": {"0": "промышленный район"}}
+{"text": "пгт.", "words": ["пгт."], "spaces": [false], "norm_overrides": {"0": "поселок городского типа"}}
+{"text": "пер.", "words": ["пер."], "spaces": [false], "norm_overrides": {"0": "переулок"}}
+{"text": "пл.", "words": ["пл."], "spaces": [false], "norm_overrides": {"0": "площадь"}}
+{"text": "платф.", "words": ["платф."], "spaces": [false], "norm_overrides": {"0": "платформа"}}
+{"text": "пн.", "words": ["пн."], "spaces": [false], "norm_overrides": {"0": "понедельник"}}
+{"text": "подв.", "words": ["подв."], "spaces": [false], "norm_overrides": {"0": "подвал"}}
+{"text": "пос.", "words": ["пос."], "spaces": [false], "norm_overrides": {"0": "поселение"}}
+{"text": "пр-к", "words": ["пр-к"], "spaces": [false], "norm_overrides": {"0": "просек"}}
+{"text": "пр-кт", "words": ["пр-кт"], "spaces": [false], "norm_overrides": {"0": "проспект"}}
+{"text": "прим.", "words": ["прим."], "spaces": [false], "norm_overrides": {"0": "примечание"}}
+{"text": "проул.", "words": ["проул."], "spaces": [false], "norm_overrides": {"0": "проулок"}}
+{"text": "проф.", "words": ["проф."], "spaces": [false], "norm_overrides": {"0": "профессор"}}
+{"text": "пт", "words": ["пт"], "spaces": [false], "norm_overrides": {"0": "пятница"}}
+{"text": "р-н", "words": ["р-н"], "spaces": [false], "norm_overrides": {"0": "район"}}
+{"text": "раб.уч.", "words": ["раб.уч."], "spaces": [false], "norm_overrides": {"0": "рабочий участок"}}
+{"text": "рзд.", "words": ["рзд."], "spaces": [false], "norm_overrides": {"0": "разъезд"}}
+{"text": "руб.", "words": ["руб."], "spaces": [false], "norm_overrides": {"0": "рубль"}}
+{"text": "с-к", "words": ["с-к"], "spaces": [false], "norm_overrides": {"0": "спуск"}}
+{"text": "с.", "words": ["с."], "spaces": [false], "norm_overrides": {"0": "село"}}
+{"text": "с.п.", "words": ["с.п."], "spaces": [false], "norm_overrides": {"0": "сельское поселение"}}
+{"text": "сб", "words": ["сб"], "spaces": [false], "norm_overrides": {"0": "суббота"}}
+{"text": "сбт", "words": ["сбт"], "spaces": [false], "norm_overrides": {"0": "суббота"}}
+{"text": "сен", "words": ["сен"], "spaces": [false], "norm_overrides": {"0": "сентябрь"}}
+{"text": "сент", "words": ["сент"], "spaces": [false], "norm_overrides": {"0": "сентябрь"}}
+{"text": "сзд.", "words": ["сзд."], "spaces": [false], "norm_overrides": {"0": "съезд"}}
+{"text": "сл.", "words": ["сл."], "spaces": [false], "norm_overrides": {"0": "слобода"}}
+{"text": "см. также", "words": ["см.", "также"], "spaces": [true, false], "norm_overrides": {"0": "смотри"}}
+{"text": "сокр.", "words": ["сокр."], "spaces": [false], "norm_overrides": {"0": "сокращение"}}
+{"text": "ср.", "words": ["ср."], "spaces": [false], "norm_overrides": {"0": "среда"}}
+{"text": "ст.", "words": ["ст."], "spaces": [false], "norm_overrides": {"0": "станция"}}
+{"text": "стр.", "words": ["стр."], "spaces": [false], "norm_overrides": {"0": "строение"}}
+{"text": "т.д.", "words": ["т.д."], "spaces": [false], "norm_overrides": {"0": "так далее"}}
+{"text": "т.к.", "words": ["т.к."], "spaces": [false], "norm_overrides": {"0": "так как"}}
+{"text": "т.п.", "words": ["т.п."], "spaces": [false], "norm_overrides": {"0": "тому подобное"}}
+{"text": "тер. ГСК", "words": ["тер.", "ГСК"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ДНО", "words": ["тер.", "ДНО"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ДНТ", "words": ["тер.", "ДНТ"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ОНО", "words": ["тер.", "ОНО"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ОНТ", "words": ["тер.", "ОНТ"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. СНО", "words": ["тер.", "СНО"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. СНТ", "words": ["тер.", "СНТ"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ТСН", "words": ["тер.", "ТСН"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тов.", "words": ["тов."], "spaces": [false], "norm_overrides": {"0": "товарищ"}}
+{"text": "торг.зал", "words": ["торг.зал"], "spaces": [false], "norm_overrides": {"0": "торговый зал"}}
+{"text": "тыс.", "words": ["тыс."], "spaces": [false], "norm_overrides": {"0": "тысяч"}}
+{"text": "у.", "words": ["у."], "spaces": [false], "norm_overrides": {"0": "улус"}}
+{"text": "ус.", "words": ["ус."], "spaces": [false], "norm_overrides": {"0": "усадьба"}}
+{"text": "фев.", "words": ["фев."], "spaces": [false], "norm_overrides": {"0": "февраль"}}
+{"text": "февр.", "words": ["февр."], "spaces": [false], "norm_overrides": {"0": "февраль"}}
+{"text": "чел.", "words": ["чел."], "spaces": [false], "norm_overrides": {"0": "человек"}}
+{"text": "чл.-кор.", "words": ["чл.-кор."], "spaces": [false], "norm_overrides": {"0": "член-корреспондент"}}
+{"text": "чл.-корр.", "words": ["чл.-корр."], "spaces": [false], "norm_overrides": {"0": "член-корреспондент"}}
+{"text": "чт.", "words": ["чт."], "spaces": [false], "norm_overrides": {"0": "четверг"}}
+{"text": "чтв.", "words": ["чтв."], "spaces": [false], "norm_overrides": {"0": "четверг"}}
+{"text": "ю.", "words": ["ю."], "spaces": [false], "norm_overrides": {"0": "юрты"}}
+{"text": "янв.", "words": ["янв."], "spaces": [false], "norm_overrides": {"0": "январь"}}
+{"text": "ಠ︵ಠ", "words": ["ಠ︵ಠ"], "spaces": [false], "norm_overrides": {}}
+{"text": "’", "words": ["’"], "spaces": [false], "norm_overrides": {}}
+{"text": "в т.ч.", "words": ["в т.ч."], "spaces": [false], "norm_overrides": {"0": "в том числе"}}
+{"text": "гл. науч. сотр.", "words": ["гл. науч. сотр."], "spaces": [false], "norm_overrides": {"0": "главный научный сотрудник"}}
+{"text": "д-р биол. наук", "words": ["д-р", "биол", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р геогр. наук", "words": ["д-р", "геогр", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р искусствоведения", "words": ["д-р", "искусствоведения"], "spaces": [true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р культурологии", "words": ["д-р", "культурологии"], "spaces": [true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р пед. наук", "words": ["д-р", "пед", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р психол. наук", "words": ["д-р", "психол", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р социол. наук", "words": ["д-р", "социол", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р фармацевт. наук", "words": ["д-р", "фармацевт", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р филос. наук", "words": ["д-р", "филос", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "д-р экон. наук", "words": ["д-р", "экон", ".", "наук"], "spaces": [true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "до н.э.", "words": ["до н.э."], "spaces": [false], "norm_overrides": {"0": "до нашей эры"}}
+{"text": "ж/д б-ка", "words": ["ж/д б-ка"], "spaces": [false], "norm_overrides": {"0": "железнодорожная будка"}}
+{"text": "ж/д в-ка", "words": ["ж/д в-ка"], "spaces": [false], "norm_overrides": {"0": "железнодорожная ветка"}}
+{"text": "ж/д к-т", "words": ["ж/д к-т"], "spaces": [false], "norm_overrides": {"0": "железнодорожный комбинат"}}
+{"text": "ж/д п.п.", "words": ["ж/д п.п."], "spaces": [false], "norm_overrides": {"0": "железнодорожный путевой пост"}}
+{"text": "ж/д пл-ма", "words": ["ж/д пл-ма"], "spaces": [false], "norm_overrides": {"0": "железнодорожная платформа"}}
+{"text": "зав. кафедрой", "words": ["зав. кафедрой"], "spaces": [false], "norm_overrides": {"0": "заведующий кафедрой"}}
+{"text": "зам. дир.", "words": ["зам", ".", "дир."], "spaces": [false, true, false], "norm_overrides": {"2": "директор"}}
+{"text": "и др.", "words": ["и др."], "spaces": [false], "norm_overrides": {"0": "и другие"}}
+{"text": "и т.д.", "words": ["и", "т.д."], "spaces": [true, false], "norm_overrides": {"1": "так далее"}}
+{"text": "канд. архитектуры", "words": ["канд. архитектуры"], "spaces": [false], "norm_overrides": {"0": "кандидат архитектуры"}}
+{"text": "канд. ветеринар. наук", "words": ["канд. ветеринар. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат ветеринарных наук"}}
+{"text": "канд. геогр. наук", "words": ["канд. геогр. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат географических наук"}}
+{"text": "канд. искусствоведения", "words": ["канд. искусствоведения"], "spaces": [false], "norm_overrides": {"0": "кандидат искусствоведения"}}
+{"text": "канд. культурологии", "words": ["канд. культурологии"], "spaces": [false], "norm_overrides": {"0": "кандидат культурологии"}}
+{"text": "канд. пед. наук", "words": ["канд. пед. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат педагогических наук"}}
+{"text": "канд. психол. наук", "words": ["канд. психол. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат психологических наук"}}
+{"text": "канд. техн. наук", "words": ["канд. техн. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат технических наук"}}
+{"text": "канд. физ.-мат. наук", "words": ["канд. физ.-мат. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат физико-математических наук"}}
+{"text": "канд. филос. наук", "words": ["канд. филос. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат философских наук"}}
+{"text": "канд. экон. наук", "words": ["канд. экон. наук"], "spaces": [false], "norm_overrides": {"0": "кандидат экономических наук"}}
+{"text": "науч. сотр.", "words": ["науч. сотр."], "spaces": [false], "norm_overrides": {"0": "научный сотрудник"}}
+{"text": "п. ж/д ст.", "words": ["п.", "ж", "/", "д", "ст."], "spaces": [true, false, false, true, false], "norm_overrides": {"0": "поселок", "4": "станция"}}
+{"text": "по н.в.", "words": ["по н.в."], "spaces": [false], "norm_overrides": {"0": "по настоящее время"}}
+{"text": "ст. науч. сотр.", "words": ["ст.", "науч. сотр."], "spaces": [true, false], "norm_overrides": {"0": "станция", "1": "научный сотрудник"}}
+{"text": "тер. ДНП", "words": ["тер.", "ДНП"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ДПК", "words": ["тер.", "ДПК"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ОНП", "words": ["тер.", "ОНП"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. ОПК", "words": ["тер.", "ОПК"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. СНП", "words": ["тер.", "СНП"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "тер. СПК", "words": ["тер.", "СПК"], "spaces": [true, false], "norm_overrides": {"0": "территория"}}
+{"text": "а авось ага агу аж ай али", "words": ["а", "авось", "ага", "агу", "аж", "ай", "али"], "spaces": [true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "алло ау ах ая б бац без.", "words": ["алло", "ау", "ах", "ая", "б", "бац", "без", "."], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "безусловно бишь благо благодаря ближайшие близко более!", "words": ["безусловно", "бишь", "благо", "благодаря", "ближайшие", "близко", "более", "!"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "больше будем будет будете будешь будто буду?", "words": ["больше", "будем", "будет", "будете", "будешь", "будто", "буду", "?"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "будут будучи будь будьте бы бывает бывала …", "words": ["будут", "будучи", "будь", "будьте", "бы", "бывает", "бывала", "…"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "бывали бываю бывают был была были было «", "words": ["бывали", "бываю", "бывают", "был", "была", "были", "было", "«"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "бытует быть в вам вами вас ваш»", "words": ["бытует", "быть", "в", "вам", "вами", "вас", "ваш", "»"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "ваша ваше ваши вдали вдобавок вдруг ведь;", "words": ["ваша", "ваше", "ваши", "вдали", "вдобавок", "вдруг", "ведь", ";"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "i v xi xv xxi", "words": ["i", "v", "xi", "xv", "xxi"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+ii", "words": ["+", "ii"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "iii,000", "words": ["iii,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "iv-viii-xiv", "words": ["iv", "-", "viii", "-", "xiv"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "ix x xix xx xxix", "words": ["ix", "x", "xix", "xx", "xxix"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+v", "words": ["+", "v"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "весь  \n:8)1\tx.д-р биол. наук  ", "words": ["весь", " \n", ":", "8)1", "\t", "x.д", "-", "р", "биол", ".", "наук", " "], "spaces": [true, false, false, false, false, false, false, true, false, true, true, false], "norm_overrides": {}}
+{"text": "пл-каD(…-  *:мрт-", "words": ["пл", "-", "каD(", "…", "-", " ", "*", ":", "мрт-"], "spaces": [false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "д-р полит. наукx*(дабы1 、\t+)  ؟\nваша-\t“… …x  ", "words": ["д-р", "полит", ".", "наукx*(дабы1", "、", "\t", "+", ")", " ", "؟", "\n", "ваша-", "\t", "“", "…", "…", "x", " "], "spaces": [true, false, true, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false], "norm_overrides": {"0": "доктор"}}
+{"text": "вдруг)、D\tвамxбудьте)вездеDвовсе1»…ажxз/у,\n", "words": ["вдруг)、D", "\t", "вамxбудьте)вездеDвовсе1»", "…", "ажxз", "/", "у", ",", "\n"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "#1 Апр':-)))» быть,буду1 '  ):Вскр.-", "words": ["#", "1", "Апр':-", ")", ")", ")", "»", "быть", ",", "буду1", "'", " ", "):", "Вскр.-"], "spaces": [false, true, false, false, false, false, true, false, false, true, true, false, false, false], "norm_overrides": {}}
+{"text": "(  ?Нбр.x ", "words": ["(", " ", "?", "Нбр.x"], "spaces": [true, false, false, true], "norm_overrides": {}}
+{"text": ":(((:^)", "words": [":(((", ":", "^", ")"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": ",,всему'", "words": [",", ",", "всему", "'"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "будете)¿ \n", "words": ["будете", ")", "¿", "\n"], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "*-(1;.… \t", "words": ["*", "-(1", ";", ".", "…", "\t"], "spaces": [false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "ПН. канд. ист. наук.\t:’-(1+.НОЯ)внакладе  \t", "words": ["ПН.", "канд. ист. наук", ".", "\t", ":", "’", "-(1+.НОЯ)внакладе", " \t"], "spaces": [true, false, false, false, false, false, true, false], "norm_overrides": {"0": "понедельник", "1": "кандидат исторических наук"}}
+{"text": "\n:\nк.филос.н.'\tвишь  Вскр.:…:\t)\n\t", "words": ["\n", ":", "\n", "к.филос.н.", "'", "\t", "вишь", " ", "Вскр.", ":", "…", ":", "\t", ")", "\n\t"], "spaces": [false, false, false, false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {"3": "кандидат философских наук", "8": "воскресенье"}}
+{"text": "*x)-:' Вскр.-вперекор  октб-.…\tд.пед.н.\n\tмрт", "words": ["*", "x)-", ":", "'", "Вскр.-вперекор", " ", "октб-", ".", "…", "\t", "д.пед.н.", "\n\t", "мрт"], "spaces": [false, false, false, true, true, false, false, false, false, false, false, false, false], "norm_overrides": {"10": "доктор педагогических наук", "12": "март"}}
+{"text": "Ср1-) ¡  _ ", "words": ["Ср1-", ")", "¡", " ", "_"], "spaces": [false, true, true, false, true], "norm_overrides": {}}
+{"text": "д-р полит. наук\t\n близко-”D,x' ", "words": ["д-р", "полит", ".", "наук", "\t\n ", "близко-”D", ",", "x", "'"], "spaces": [true, false, true, false, false, false, false, false, true], "norm_overrides": {"0": "доктор"}}
+{"text": "пт.…да(;\t-}\t।\t.……", "words": ["пт.", "…", "да", "(;", "\t", "-", "}", "\t", "।", "\t", ".", "……"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "всеюбыл    д.г.н.1*x'x", "words": ["всеюбыл", "   ", "д.г.н.1*x'x"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "?  \t,1:x1    D,1”:.,-,\t", "words": ["?", " \t", ",", "1", ":", "x1", "   ", "D,1”:.,-", ",", "\t"], "spaces": [true, false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "всехбылоD،.г\nвряд\n x  2к26(вамD  ", "words": ["всехбылоD،.г", "\n", "вряд", "\n ", "x", " ", "2к26(вамD", " "], "spaces": [false, false, false, false, true, false, true, false], "norm_overrides": {}}
+{"text": "в.н.с.:  везде\n", "words": ["в.н.с.", ":", " ", "везде", "\n"], "spaces": [false, true, false, false, false], "norm_overrides": {"0": "ведущий научный сотрудник"}}
+{"text": "нояб \t --\t»:’(", "words": ["нояб", "\t ", "--", "\t", "»", ":’("], "spaces": [true, false, false, false, false, false], "norm_overrides": {"0": "ноябрь"}}
+{"text": "бывает  D\nвозможно- ('\tD", "words": ["бывает", " ", "D", "\n", "возможно-", "(", "'", "\t", "D"], "spaces": [true, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "тер. СНОxвашеxвплотьD“…", "words": ["тер.", "СНОxвашеxвплотьD", "“", "…"], "spaces": [true, false, false, false], "norm_overrides": {"0": "территория"}}
+{"text": "+' ['", "words": ["+", "'", " ", "[", "'"], "spaces": [false, false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "\nвнизу\tВС.:,.", "words": ["\n", "внизу", "\t", "ВС.", ":", ",", "."], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {"3": "воскресенье"}}
+{"text": "(,июл. фев.,\tr.. <33(\n!…~: всюду-МАР)", "words": ["(", ",", "июл.", "фев.", ",", "\t", "r", "..", "<33", "(", "\n", "!", "…", "~", ":", "всюду", "-", "МАР", ")"], "spaces": [false, false, true, false, false, false, false, true, false, false, false, false, false, false, true, false, false, false, false], "norm_overrides": {"2": "июль", "3": "февраль"}}
+{"text": "вся\n}x (*_*)1", "words": ["вся", "\n", "}", "x", "(*_*)", "1"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "; ;D  « ", "words": [";", ";D", " ", "«"], "spaces": [true, true, false, true], "norm_overrides": {}}
+{"text": "д.х.н.'\n1к.фарм.н.-’’((*_*)(  вопреки)\n,,", "words": ["д.х.н.", "'", "\n", "1к.фарм.н.-", "’’", "(", "(*_*)", "(", " ", "вопреки", ")", "\n", ",", ","], "spaces": [false, false, false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {"0": "доктор химических наук"}}
+{"text": "и т.д. :(((-.,:(((  \n[.к.с.-х.н.)\t。Dд-р фармацевт. наук  \n", "words": ["и", "т.д.", ":(((", "-", ".", ",", ":(((", " \n", "[", ".к.с.-х.н", ".", ")", "\t", "。", "Dд", "-", "р", "фармацевт", ".", "наук", " \n"], "spaces": [true, true, false, false, false, false, true, false, false, false, false, false, false, false, false, false, true, false, true, true, false], "norm_overrides": {"1": "так далее"}}
+{"text": "близко-к.геогр.наук- ", "words": ["близко", "-", "к.геогр.наук-", " "], "spaces": [false, false, false, false], "norm_overrides": {"3": "  "}}
+{"text": "['D1 ’'возможноx", "words": ["[", "'", "D1", " ", "’", "'", "возможноx"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {"3": "  "}}
+{"text": "x  канд. юрид. наук.2к26x。…… воистину-  *)и т.д.(", "words": ["x", " ", "канд", ".", "юрид", ".", "наук.2к26x", "。", "……", "воистину-", " ", "*", ")", "и", "т.д.", "("], "spaces": [true, false, false, true, false, true, false, false, true, true, false, false, false, true, false, false], "norm_overrides": {"14": "так далее"}}
+{"text": "в.н.с.,видно  рзд.- -: >(:\nвезде,", "words": ["в.н.с.", ",видно", " ", "рзд.-", "-", ":", ">", "(:", "\n", "везде", ","], "spaces": [false, true, false, true, false, true, false, false, false, false, false], "norm_overrides": {"0": "ведущий научный сотрудник"}}
+{"text": "\t1 айD:.д.т.н.вправдуD ", "words": ["\t", "1", "айD:.д.т.н.вправдуD"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "/D|1", "words": ["/D|1"], "spaces": [false], "norm_overrides": {}}
+{"text": "！,будетеD.  благо ,( всё(\t", "words": ["！", ",", "будетеD.", " ", "благо", ",", "(", " ", "всё", "(", "\t"], "spaces": [false, false, true, false, true, false, false, false, false, false, false], "norm_overrides": {"7": "  "}}
+{"text": "{.больше. ?  ", "words": ["{", ".больше", ".", "?", " "], "spaces": [false, false, true, true, false], "norm_overrides": {}}
+{"text": "、'вернее\nк.фарм.н..xD  к.м.с.:всём )\n:-))--)", "words": ["、", "'", "вернее", "\n", "к.фарм.н", "..", "xD", " ", "к.м.с.:всём", ")", "\n", ":", "-))--", ")"], "spaces": [false, false, false, false, false, false, true, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "д   …", "words": ["д", "  ", "…"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "«, n.1былаж/д к-ма Воскр  -1%\t внакладе1o_0-", "words": ["«", ",", "n.1былаж", "/", "д", "к", "-", "ма", "Воскр", " ", "-1", "%", "\t ", "внакладе1o_0-"], "spaces": [false, true, false, false, true, false, false, true, true, false, false, false, false, false], "norm_overrides": {"8": "воскресенье"}}
+{"text": "вполне\n:x-xага  бытует1 ]\tк.социол.н.x:-3(\t\n", "words": ["вполне", "\n", ":x", "-", "xага", " ", "бытует1", "]", "\t", "к.социол.н.x:-3", "(", "\t\n"], "spaces": [false, false, false, false, true, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": " -\nx  ", "words": [" ", "-", "\n", "x", " "], "spaces": [false, false, false, true, false], "norm_overrides": {}}
+{"text": "агабишь.   1) @- ", "words": ["агабишь", ".", "  ", "1", ")", "@-"], "spaces": [false, true, false, false, true, true], "norm_overrides": {}}
+{"text": ")1больше\n .D\t~:.1 x'д.т.н.\tвновьD", "words": [")", "1больше", "\n ", ".D", "\t", "~:.1", "x'д.т.н", ".", "\t", "вновьD"], "spaces": [false, false, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": ".  канд. физ.-мат. наук…,  ", "words": [".", " ", "канд. физ.-мат. наук", "…", ",", " "], "spaces": [true, false, false, false, true, false], "norm_overrides": {"2": "кандидат физико-математических наук"}}
+{"text": "xDD вчередDвряд…", "words": ["xDD", "вчередDвряд", "…"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": ":1видноx!)¡:}x::’-(x“x", "words": [":", "1видноx!)¡:}x::’-(x“x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "\\1бытует -D),", "words": ["\\1бытует", "-D", ")", ","], "spaces": [true, false, false, false], "norm_overrides": {}}
+{"text": "–1г\tвоистину…", "words": ["–", "1", "г", "\t", "воистину", "…"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": " Dвс.1¿:бывала(", "words": [" ", "Dвс.1¿:бывала", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "}-ближайшие…болееD", "words": ["}", "-ближайшие", "…", "болееD"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": ":  !x ». всемивсюду  ", "words": [":", " ", "!", "x", "»", ".", "всемивсюду", " "], "spaces": [true, false, false, true, false, true, true, false], "norm_overrides": {}}
+{"text": "гав,п-к бац,всего,1,безусловно\n<33  ", "words": ["гав", ",", "п-к", "бац", ",", "всего,1,безусловно", "\n", "<33", " "], "spaces": [false, false, true, false, false, false, false, true, false], "norm_overrides": {"2": "починок"}}
+{"text": "、.во…  =.", "words": ["、", ".во", "…", " ", "=", "."], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "к.филос.н.  ,\n¡xвами\t  \t\tприм.ред.- ", "words": ["к.филос.н.", " ", ",", "\n", "¡", "xвами", "\t  \t\t", "прим.ред.-", " "], "spaces": [true, false, false, false, false, false, false, false, false], "norm_overrides": {"0": "кандидат философских наук", "8": "  "}}
+{"text": ",)гав  -\t", "words": [",", ")", "гав", " ", "-", "\t"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "аув  \":x'д-р искусствоведения'всякой1)-:D", "words": ["аув", " ", "\"", ":", "x'д", "-", "р", "искусствоведения'всякой1)-:D"], "spaces": [true, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "(*_*).  x¡:\n}((x-x‘\t ", "words": ["(*_*)", ".", " ", "x", "¡", ":", "\n", "}", "(", "(", "x", "-", "x", "‘", "\t "], "spaces": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "\t1 <33)x.=/'…\t", "words": ["\t", "1", "<", "33)x.=/", "'", "…", "\t"], "spaces": [false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "была.\t(вернее (^_^)'o_0(\nСрxвновь  Мар.  ", "words": ["была", ".", "\t", "(", "вернее", "(", "^_^)'o_0", "(", "\n", "Срxвновь", " ", "Мар.", " "], "spaces": [false, false, false, false, true, false, false, false, false, true, false, true, false], "norm_overrides": {"11": "март"}}
+{"text": "будучи\t،'  вс..", "words": ["будучи", "\t", "،", "'", " ", "вс", ".."], "spaces": [false, false, false, true, false, false, false], "norm_overrides": {"5": "воскресенье"}}
+{"text": "гг.\tбольше(',  всём)D.", "words": ["гг.", "\t", "больше", "(", "'", ",", " ", "всём)D."], "spaces": [false, false, false, false, false, true, false, false], "norm_overrides": {"0": "годы"}}
+{"text": "киш.-алло\tАВГ.D  -   -", "words": ["киш.-алло", "\t", "АВГ.D", " ", "-", "  ", "-"], "spaces": [false, false, true, false, true, false, false], "norm_overrides": {}}
+{"text": "мар!.", "words": ["мар", "!", "."], "spaces": [false, false, false], "norm_overrides": {"0": "март"}}
+{"text": "  (благо(<.=,«…\t'авось\n|'вперекор   ", "words": ["  ", "(", "благо(<.=", ",", "«", "…", "\t", "'", "авось", "\n", "|'вперекор", "  "], "spaces": [false, false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "XDD\t¿\txx:\tвроде(б.п.\t Янв. вот) ", "words": ["XDD", "\t", "¿", "\t", "xx", ":", "\t", "вроде(б.п", ".", "\t ", "Янв.", "вот", ")", " "], "spaces": [false, false, false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {"10": "январь", "13": "  "}}
+{"text": ":'\n,\t*D:':-", "words": [":", "'", "\n", ",", "\t", "*", "D:':-"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "\t x, .“1(  \".", "words": ["\t ", "x", ",", ".“1", "(", " ", "\"", "."], "spaces": [false, false, true, false, true, false, false, false], "norm_overrides": {}}
+{"text": "1:ваши' вx+, бы':-)),8)\n\t\t\nд-р искусствоведенияx", "words": ["1", ":", "ваши", "'", "вx+", ",", "бы':-)),8", ")", "\n\t\t\n", "д-р", "искусствоведенияx"], "spaces": [false, false, false, true, false, true, false, false, false, true, false], "norm_overrides": {"9": "доктор"}}
+{"text": "ст-ца:авось…\tD\"-… :x", "words": ["ст-ца", ":", "авось", "…", "\t", "D\"-", "…", ":x"], "spaces": [false, false, false, false, false, false, true, false], "norm_overrides": {"0": "станица"}}
+{"text": "ау'был…/ -\t ", "words": ["ау'был", "…", "/", "-", "\t "], "spaces": [false, false, true, false, false], "norm_overrides": {}}
+{"text": "%аж   ", "words": ["%", "аж", "  "], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "буду  \t{  была1нояб.  ,\t+:ж/д пл-ма  ", "words": ["буду", " \t", "{", " ", "была1нояб", ".", " ", ",", "\t", "+", ":", "ж/д пл-ма", " "], "spaces": [true, false, true, false, false, true, false, false, false, false, false, true, false], "norm_overrides": {"11": "железнодорожная платформа"}}
+{"text": "/—  ..-1  ,-\t:……,- ", "words": ["/", "—", " ", "..", "-1", " ", ",", "-", "\t", ":", "…", "…", ",", "-"], "spaces": [false, true, false, false, true, false, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "=\n\t(.)\n,  …. ", "words": ["=", "\n\t", "(", ".", ")", "\n", ",", " ", "…", "."], "spaces": [false, false, false, false, false, false, true, false, false, true], "norm_overrides": {}}
+{"text": "  \nD\t}\t,'')* :-|\n1D", "words": ["  \n", "D", "\t", "}", "\t", ",", "''", ")", "*", ":-|", "\n", "1D"], "spaces": [false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "канд. психол. наук…)-:x.…вонближайшие(,.всей(бы'", "words": ["канд. психол. наук", "…", ")-:x.", "…", "вонближайшие(,.всей(бы", "'"], "spaces": [false, false, false, false, false, false], "norm_overrides": {"0": "кандидат психологических наук"}}
+{"text": "x\n-x/:D,、\t-,\\)", "words": ["x", "\n", "-x/:D", ",", "、", "\t", "-,\\", ")"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "^___^ будут'взаправду' гг.)  ", "words": ["^___^", "будут'взаправду", "'", "гг.", ")", " "], "spaces": [true, false, true, false, true, false], "norm_overrides": {"3": "годы"}}
+{"text": "тер. ДПК([-.1да… )1аж:   #.:-))D", "words": ["тер.", "ДПК([-.1да", "…", ")", "1аж", ":", "  ", "#", ".:-))D"], "spaces": [true, false, true, false, false, true, false, false, false], "norm_overrides": {"0": "территория"}}
+{"text": "\t(\tвсегда…всякого1\tЯнв. ", "words": ["\t", "(", "\t", "всегда", "…", "всякого1", "\t", "Янв.", " "], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {"7": "январь", "8": "  "}}
+{"text": "ах' -)’D", "words": ["ах", "'", "-)’D"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "пр-к1а)  <1НОЯ\n  ИЮН.(вне  .", "words": ["пр", "-", "к1а", ")", " ", "<", "1НОЯ", "\n  ", "ИЮН.(вне", " ", "."], "spaces": [false, false, false, true, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "_…бацD", "words": ["_", "…", "бацD"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "вернее. будешь -)было.весь(\t-:впрямь.D  вашеD", "words": ["вернее", ".", "будешь", "-)было.весь", "(", "\t", "-:впрямь", ".", "D", " ", "вашеD"], "spaces": [false, true, true, false, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "x1вдруг )(--канд. ист. наук(вовсе \tаж ", "words": ["x1вдруг", ")", "(", "--канд", ".", "ист", ".", "наук(вовсе", "\t", "аж"], "spaces": [true, false, false, false, true, false, true, true, false, true], "norm_overrides": {}}
+{"text": ":'  ”-- ’   -\t(\nк.фарм.н.   янв.…", "words": [":", "'", " ", "”", "--", "’", "  ", "-", "\t", "(", "\n", "к.фарм.н.", "  ", "янв.", "…"], "spaces": [false, true, false, false, true, true, false, false, false, false, false, true, false, false, false], "norm_overrides": {"11": "кандидат фармакологических наук", "13": "январь"}}
+{"text": "\t1Сбт.  D'&x:')\nагу( ", "words": ["\t", "1Сбт", ".", " ", "D'&x", ":')", "\n", "агу", "("], "spaces": [false, false, true, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "впрочем--", "words": ["впрочем--"], "spaces": [false], "norm_overrides": {}}
+{"text": "бытьDвовсе.канд. ветеринар. наукПН.'вправдуxx)”1\n  ", "words": ["бытьDвовсе.канд", ".", "ветеринар", ".", "наукПН.'вправдуxx)”1", "\n  "], "spaces": [false, true, false, true, false, false], "norm_overrides": {}}
+{"text": "июл..\ti.D Дек\t\n\tнояб\n ", "words": ["июл", "..", "\t", "i.", "D", "Дек", "\t\n\t", "нояб", "\n "], "spaces": [false, false, false, false, true, false, false, false, false], "norm_overrides": {"0": "июль", "5": "декабрь", "7": "ноябрь"}}
+{"text": "…\t,’-d.  ая( ФЕВР.", "words": ["…", "\t", ",", "’", "-d", ".", " ", "ая", "(", "ФЕВР."], "spaces": [false, false, false, false, false, true, false, false, true, false], "norm_overrides": {"9": "февраль"}}
+{"text": "янв.—)всеми\t–x…\n    (будьте\n:. ()", "words": ["янв.—)всеми", "\t", "–", "x", "…", "\n    ", "(", "будьте", "\n", ":", ".", "(", ")"], "spaces": [false, false, false, false, false, false, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "вполне  ИЮН.\n  \t", "words": ["вполне", " ", "ИЮН.", "\n  \t"], "spaces": [true, false, false, false], "norm_overrides": {"2": "июнь"}}
+{"text": "[\tянв.,:(", "words": ["[", "\t", "янв.", ",", ":("], "spaces": [false, false, false, false, false], "norm_overrides": {"2": "январь"}}
+{"text": "т.д.\t-1-1", "words": ["т.д.", "\t", "-1", "-", "1"], "spaces": [false, false, false, false, false], "norm_overrides": {"0": "так далее"}}
+{"text": "будешь    \t\tСр  з/у(D <:(.июл.:\tD1", "words": ["будешь", "   \t\t", "Ср", " ", "з", "/", "у(D", "<", ":(", ".июл", ".", ":", "\t", "D1"], "spaces": [true, false, true, false, false, false, true, false, false, false, false, false, false, false], "norm_overrides": {"2": "среда"}}
+{"text": "'  >: мрт)…'،…’ безусловно.", "words": ["'", " ", ">", ":", " ", "мрт", ")", "…", "'", "،", "…", "’", "безусловно", "."], "spaces": [true, false, false, false, false, false, false, false, false, false, false, true, false, false], "norm_overrides": {"4": "  ", "5": "март"}}
+{"text": "&  ’ дабы.  )\t [,", "words": ["&", " ", "’", "дабы", ".", " ", ")", "\t ", "[", ","], "spaces": [true, false, true, false, true, false, false, false, false, false], "norm_overrides": {}}

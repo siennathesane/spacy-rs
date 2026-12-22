@@ -1,0 +1,2823 @@
+{
+ "af": {
+  "all_attr_names": [
+   "Afrikaans",
+   "AfrikaansDefaults",
+   "BaseDefaults",
+   "Language",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "af",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 51,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "am": {
+  "all_attr_names": [
+   "Amharic",
+   "AmharicDefaults",
+   "BASE_EXCEPTIONS",
+   "BaseDefaults",
+   "LANG",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions",
+   "update_exc"
+  ],
+  "blank": "ok",
+  "code": "am",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 186,
+  "n_stop_words": 228,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ar": {
+  "all_attr_names": [
+   "Arabic",
+   "ArabicDefaults",
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ar",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 205,
+  "n_stop_words": 381,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "az": {
+  "all_attr_names": [
+   "Azerbaijani",
+   "AzerbaijaniDefaults",
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "az",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 140,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "bg": {
+  "all_attr_names": [
+   "BASE_EXCEPTIONS",
+   "BaseDefaults",
+   "Bulgarian",
+   "BulgarianDefaults",
+   "COMBINING_DIACRITICS_TOKENIZER_INFIXES",
+   "COMBINING_DIACRITICS_TOKENIZER_SUFFIXES",
+   "LANG",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "lex_attrs",
+   "stop_words",
+   "tokenizer_exceptions",
+   "update_exc"
+  ],
+  "blank": "ok",
+  "code": "bg",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 345,
+  "n_stop_words": 404,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "bn": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Bengali",
+   "BengaliDefaults",
+   "Callable",
+   "Language",
+   "Lemmatizer",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "bn",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 194,
+  "n_stop_words": 437,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "bo": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Tibetan",
+   "TibetanDefaults",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "bo",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 192,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ca": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "Catalan",
+   "CatalanDefaults",
+   "CatalanLemmatizer",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ca",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 279,
+  "n_stop_words": 276,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "cs": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Czech",
+   "CzechDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "cs",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 353,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "da": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Danish",
+   "DanishDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "da",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 1205,
+  "n_stop_words": 219,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "de": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "German",
+   "GermanDefaults",
+   "Language",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "de",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 417,
+  "n_stop_words": 543,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "dsb": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "LowerSorbian",
+   "LowerSorbianDefaults",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "dsb",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 14,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "el": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "Greek",
+   "GreekDefaults",
+   "GreekLemmatizer",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "el",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 718,
+  "n_stop_words": 663,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "en": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "English",
+   "EnglishDefaults",
+   "EnglishLemmatizer",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "en",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 1347,
+  "n_stop_words": 326,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "es": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "Spanish",
+   "SpanishDefaults",
+   "SpanishLemmatizer",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "es",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 282,
+  "n_stop_words": 521,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "et": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Estonian",
+   "EstonianDefaults",
+   "Language",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "et",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 35,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "eu": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Basque",
+   "BasqueDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "eu",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 98,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "fa": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "LEX_ATTRS",
+   "Language",
+   "Lemmatizer",
+   "Model",
+   "Optional",
+   "Persian",
+   "PersianDefaults",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "fa",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 682,
+  "n_stop_words": 389,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "fi": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Finnish",
+   "FinnishDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "fi",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 384,
+  "n_stop_words": 822,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "fo": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Faroese",
+   "FaroeseDefaults",
+   "Language",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "fo",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 335,
+  "n_stop_words": null,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "fr": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "French",
+   "FrenchDefaults",
+   "FrenchLemmatizer",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "TOKEN_MATCH",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "fr",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 278,
+  "n_stop_words": 507,
+  "token_match": "<built-in method match of re.Pattern object at 0x158378010>",
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ga": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Irish",
+   "IrishDefaults",
+   "IrishLemmatizer",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "lemmatizer",
+   "make_lemmatizer",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ga",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 256,
+  "n_stop_words": 107,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "gd": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Language",
+   "Optional",
+   "STOP_WORDS",
+   "Scottish",
+   "ScottishDefaults",
+   "TOKENIZER_EXCEPTIONS",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "gd",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 2498,
+  "n_stop_words": 382,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "grc": {
+  "all_attr_names": [
+   "AncientGreek",
+   "AncientGreekDefaults",
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "grc",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 321,
+  "n_stop_words": 907,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "gu": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Gujarati",
+   "GujaratiDefaults",
+   "Language",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "gu",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 80,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "he": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Hebrew",
+   "HebrewDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "he",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 197,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "hi": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Hindi",
+   "HindiDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "hi",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 230,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "hr": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Croatian",
+   "CroatianDefaults",
+   "Language",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "hr",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 338,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "hsb": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "UpperSorbian",
+   "UpperSorbianDefaults",
+   "lex_attrs",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "hsb",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 185,
+  "n_stop_words": 15,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ht": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "HaitianCreole",
+   "HaitianCreoleDefaults",
+   "HaitianCreoleLemmatizer",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TAG_MAP",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tag_map",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ht",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 43,
+  "n_stop_words": 115,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "hu": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Hungarian",
+   "HungarianDefaults",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "TOKEN_MATCH",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "hu",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 808,
+  "n_stop_words": 219,
+  "token_match": "<built-in method match of re.Pattern object at 0x1221cc410>",
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "hy": {
+  "all_attr_names": [
+   "Armenian",
+   "ArmenianDefaults",
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "hy",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 97,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "id": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Indonesian",
+   "IndonesianDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "_tokenizer_exceptions_list",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "id",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "is_currency",
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 15963,
+  "n_stop_words": 757,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "is": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Icelandic",
+   "IcelandicDefaults",
+   "Language",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "is",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 149,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "it": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "Italian",
+   "ItalianDefaults",
+   "ItalianLemmatizer",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "lemmatizer",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "it",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 242,
+  "n_stop_words": 624,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ja": {
+  "all_attr_names": [
+   "Any",
+   "BaseDefaults",
+   "Callable",
+   "DEFAULT_CONFIG",
+   "DEFAULT_MORPH_MODEL",
+   "DetailedToken",
+   "Dict",
+   "Doc",
+   "DummyTokenizer",
+   "Errors",
+   "Japanese",
+   "JapaneseDefaults",
+   "JapaneseTokenizer",
+   "Language",
+   "Model",
+   "MorphAnalysis",
+   "Morphologizer",
+   "Optional",
+   "POS",
+   "Path",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "Scorer",
+   "TAG_BIGRAM_MAP",
+   "TAG_MAP",
+   "TAG_ORTH_MAP",
+   "Union",
+   "Vocab",
+   "create_tokenizer",
+   "get_dtokens_and_spaces",
+   "load_config_from_str",
+   "make_morphologizer",
+   "namedtuple",
+   "re",
+   "registry",
+   "resolve_pos",
+   "srsly",
+   "stop_words",
+   "syntax_iterators",
+   "tag_bigram_map",
+   "tag_map",
+   "tag_orth_map",
+   "try_sudachi_import",
+   "util",
+   "validate_examples"
+  ],
+  "blank": "ERROR: ImportError: Japanese support requires SudachiPy and SudachiDict-core (https://github.com/WorksApplications/SudachiPy). Install with `pip install sudachipy sudachidict_core` or install spaCy with `pip install spac",
+  "blank_tb": [
+   "  File \"/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/spacy/lang/ja/__init__.py\", line 257, in try_sudachi_import",
+   "    raise ImportError("
+  ],
+  "code": "ja",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": null,
+  "n_stop_words": null
+ },
+ "kmr": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Kurmanji",
+   "KurmanjiDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "kmr",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "is_digit",
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 38,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "kn": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Kannada",
+   "KannadaDefaults",
+   "Language",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "kn",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 82,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ko": {
+  "all_attr_names": [
+   "Any",
+   "BaseDefaults",
+   "DEFAULT_CONFIG",
+   "Dict",
+   "Doc",
+   "DummyTokenizer",
+   "Iterator",
+   "Korean",
+   "KoreanDefaults",
+   "KoreanTokenizer",
+   "LEX_ATTRS",
+   "Language",
+   "MECAB_REQUIRED",
+   "POS",
+   "STOP_WORDS",
+   "Scorer",
+   "TAG_MAP",
+   "TOKENIZER_INFIXES",
+   "Vocab",
+   "X",
+   "check_spaces",
+   "create_tokenizer",
+   "lex_attrs",
+   "load_config_from_str",
+   "punctuation",
+   "registry",
+   "stop_words",
+   "tag_map",
+   "try_mecab_import",
+   "validate_examples"
+  ],
+  "blank": "ERROR: ImportError: The Korean tokenizer (\"spacy.ko.KoreanTokenizer\") requires [mecab-ko](https://bitbucket.org/eunjeon/mecab-ko/src/master/README.md), [mecab-ko-dic](https://bitbucket.org/eunjeon/mecab-ko-dic), and [nat",
+  "blank_tb": [
+   "  File \"/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/spacy/lang/ko/__init__.py\", line 118, in try_mecab_import",
+   "    raise ImportError(MECAB_REQUIRED) from None"
+  ],
+  "code": "ko",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": null,
+  "n_stop_words": null
+ },
+ "ky": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Kyrgyz",
+   "KyrgyzDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ky",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 313,
+  "n_stop_words": 96,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "la": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Latin",
+   "LatinDefaults",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "lex_attrs",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "la",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 445,
+  "n_stop_words": 92,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "lb": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Luxembourgish",
+   "LuxembourgishDefaults",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "lb",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 211,
+  "n_stop_words": 204,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "lg": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Luganda",
+   "LugandaDefaults",
+   "STOP_WORDS",
+   "TOKENIZER_INFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "lg",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 196,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "lij": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Language",
+   "Ligurian",
+   "LigurianDefaults",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "lij",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 278,
+  "n_stop_words": 162,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "lt": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Lithuanian",
+   "LithuanianDefaults",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "lt",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 147,
+  "n_stop_words": 1314,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "lv": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Language",
+   "Latvian",
+   "LatvianDefaults",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "lv",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 161,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "mk": {
+  "all_attr_names": [
+   "BASE_EXCEPTIONS",
+   "BaseDefaults",
+   "Callable",
+   "LANG",
+   "LEX_ATTRS",
+   "Language",
+   "Lookups",
+   "Macedonian",
+   "MacedonianDefaults",
+   "MacedonianLemmatizer",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "stop_words",
+   "tokenizer_exceptions",
+   "update_exc"
+  ],
+  "blank": "ok",
+  "code": "mk",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 250,
+  "n_stop_words": 810,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ml": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Malayalam",
+   "MalayalamDefaults",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "ml",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 9,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "mr": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Language",
+   "Marathi",
+   "MarathiDefaults",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "mr",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 174,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ms": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Malay",
+   "MalayDefaults",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "_tokenizer_exceptions_list",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ms",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "is_currency",
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 9421,
+  "n_stop_words": 757,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "nb": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "Language",
+   "Lemmatizer",
+   "Model",
+   "Norwegian",
+   "NorwegianDefaults",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "nb",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 374,
+  "n_stop_words": 211,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ne": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Nepali",
+   "NepaliDefaults",
+   "STOP_WORDS",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "ne",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 488,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "nl": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "Dutch",
+   "DutchDefaults",
+   "DutchLemmatizer",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "nl",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 4670,
+  "n_stop_words": 343,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "nn": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Language",
+   "NorwegianNynorsk",
+   "NorwegianNynorskDefaults",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "punctuation",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "nn",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 409,
+  "n_stop_words": null,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "pl": {
+  "all_attr_names": [
+   "BASE_EXCEPTIONS",
+   "BaseDefaults",
+   "Callable",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "Polish",
+   "PolishDefaults",
+   "PolishLemmatizer",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "pl",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 140,
+  "n_stop_words": 381,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "pt": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Portuguese",
+   "PortugueseDefaults",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "pt",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 223,
+  "n_stop_words": 416,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ro": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "Romanian",
+   "RomanianDefaults",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ro",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 405,
+  "n_stop_words": 494,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ru": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "COMBINING_DIACRITICS_TOKENIZER_INFIXES",
+   "COMBINING_DIACRITICS_TOKENIZER_SUFFIXES",
+   "Callable",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "Russian",
+   "RussianDefaults",
+   "RussianLemmatizer",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "ru",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 656,
+  "n_stop_words": 768,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "sa": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Sanskrit",
+   "SanskritDefaults",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "sa",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 329,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "si": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Sinhala",
+   "SinhalaDefaults",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "si",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 165,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "sk": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Slovak",
+   "SlovakDefaults",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "sk",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 418,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "sl": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Slovenian",
+   "SlovenianDefaults",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_PREFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "sl",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "is_currency",
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 1203,
+  "n_stop_words": 434,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "sq": {
+  "all_attr_names": [
+   "Albanian",
+   "AlbanianDefaults",
+   "BaseDefaults",
+   "Language",
+   "STOP_WORDS",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "sq",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 223,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "sr": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Serbian",
+   "SerbianDefaults",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "sr",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 341,
+  "n_stop_words": 389,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "sv": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "Callable",
+   "LEX_ATTRS",
+   "Language",
+   "Lemmatizer",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "Swedish",
+   "SwedishDefaults",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "TOKENIZER_SUFFIXES",
+   "lex_attrs",
+   "make_lemmatizer",
+   "punctuation",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "sv",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 483,
+  "n_stop_words": 386,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ta": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Tamil",
+   "TamilDefaults",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "ta",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 125,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "te": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Telugu",
+   "TeluguDefaults",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "te",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 46,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "th": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "DEFAULT_CONFIG",
+   "Doc",
+   "DummyTokenizer",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Thai",
+   "ThaiDefaults",
+   "ThaiTokenizer",
+   "Vocab",
+   "create_thai_tokenizer",
+   "lex_attrs",
+   "load_config_from_str",
+   "registry",
+   "stop_words"
+  ],
+  "blank": "ERROR: ImportError: The Thai tokenizer requires the PyThaiNLP library: https://github.com/PyThaiNLP/pythainlp",
+  "blank_tb": [
+   "  File \"/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/spacy/lang/th/__init__.py\", line 28, in __init__",
+   "    raise ImportError("
+  ],
+  "code": "th",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": null,
+  "n_stop_words": null
+ },
+ "ti": {
+  "all_attr_names": [
+   "BASE_EXCEPTIONS",
+   "BaseDefaults",
+   "LANG",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_SUFFIXES",
+   "Tigrinya",
+   "TigrinyaDefaults",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions",
+   "update_exc"
+  ],
+  "blank": "ok",
+  "code": "ti",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 187,
+  "n_stop_words": 182,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "tl": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "Tagalog",
+   "TagalogDefaults",
+   "lex_attrs",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "tl",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 200,
+  "n_stop_words": 147,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "tn": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Setswana",
+   "SetswanaDefaults",
+   "TOKENIZER_INFIXES",
+   "lex_attrs",
+   "punctuation",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "tn",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 117,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "tr": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "SYNTAX_ITERATORS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKEN_MATCH",
+   "Turkish",
+   "TurkishDefaults",
+   "lex_attrs",
+   "stop_words",
+   "syntax_iterators",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "tr",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 143,
+  "n_stop_words": 551,
+  "token_match": "<built-in method match of re.Pattern object at 0x115e20010>",
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "tt": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "TOKENIZER_INFIXES",
+   "Tatar",
+   "TatarDefaults",
+   "lex_attrs",
+   "punctuation",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "tt",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 306,
+  "n_stop_words": 1006,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "uk": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "COMBINING_DIACRITICS_TOKENIZER_INFIXES",
+   "COMBINING_DIACRITICS_TOKENIZER_SUFFIXES",
+   "Callable",
+   "LEX_ATTRS",
+   "Language",
+   "Model",
+   "Optional",
+   "STOP_WORDS",
+   "TOKENIZER_EXCEPTIONS",
+   "Ukrainian",
+   "UkrainianDefaults",
+   "UkrainianLemmatizer",
+   "lemmatizer",
+   "lex_attrs",
+   "make_lemmatizer",
+   "stop_words",
+   "tokenizer_exceptions"
+  ],
+  "blank": "ok",
+  "code": "uk",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 206,
+  "n_stop_words": 467,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "ur": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "TOKENIZER_SUFFIXES",
+   "Urdu",
+   "UrduDefaults",
+   "lex_attrs",
+   "punctuation",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "ur",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 469,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "vi": {
+  "all_attr_names": [
+   "Any",
+   "BaseDefaults",
+   "DEFAULT_CONFIG",
+   "Dict",
+   "Doc",
+   "DummyTokenizer",
+   "LEX_ATTRS",
+   "Language",
+   "Path",
+   "STOP_WORDS",
+   "Union",
+   "Vietnamese",
+   "VietnameseDefaults",
+   "VietnameseTokenizer",
+   "Vocab",
+   "create_vietnamese_tokenizer",
+   "lex_attrs",
+   "load_config_from_str",
+   "re",
+   "registry",
+   "srsly",
+   "stop_words",
+   "string",
+   "util"
+  ],
+  "blank": "ERROR: ImportError: Pyvi not installed. Either set use_pyvi = False, or install it https://pypi.python.org/pypi/pyvi",
+  "blank_tb": [
+   "  File \"/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/spacy/lang/vi/__init__.py\", line 46, in __init__",
+   "    raise ImportError(msg) from None"
+  ],
+  "code": "vi",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": null,
+  "n_stop_words": null
+ },
+ "xx": {
+  "all_attr_names": [
+   "Language",
+   "MultiLanguage"
+  ],
+  "blank": "ok",
+  "code": "xx",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": null,
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": null,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "yo": {
+  "all_attr_names": [
+   "BaseDefaults",
+   "LEX_ATTRS",
+   "Language",
+   "STOP_WORDS",
+   "Yoruba",
+   "YorubaDefaults",
+   "lex_attrs",
+   "stop_words"
+  ],
+  "blank": "ok",
+  "code": "yo",
+  "custom_flags": [],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": true,
+  "has_prefix_re": true,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": 176,
+  "n_stop_words": 91,
+  "token_match": null,
+  "tokenizer_class": "Tokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.Tokenizer.v1"
+  },
+  "tokenizer_module": "spacy.tokenizer",
+  "url_match_present": true
+ },
+ "zh": {
+  "all_attr_names": [
+   "Any",
+   "BaseDefaults",
+   "Callable",
+   "Chinese",
+   "ChineseDefaults",
+   "ChineseTokenizer",
+   "DEFAULT_CONFIG",
+   "Dict",
+   "Doc",
+   "DummyTokenizer",
+   "Enum",
+   "Errors",
+   "Example",
+   "Iterable",
+   "LEX_ATTRS",
+   "Language",
+   "List",
+   "Optional",
+   "Path",
+   "STOP_WORDS",
+   "Scorer",
+   "Segmenter",
+   "Vocab",
+   "Warnings",
+   "_PKUSEG_INSTALL_MSG",
+   "_get_pkuseg_trie_data",
+   "create_chinese_tokenizer",
+   "lex_attrs",
+   "load_config_from_str",
+   "registry",
+   "srsly",
+   "stop_words",
+   "tempfile",
+   "try_jieba_import",
+   "try_pkuseg_import",
+   "util",
+   "validate_examples",
+   "warnings"
+  ],
+  "blank": "ok",
+  "code": "zh",
+  "custom_flags": [
+   "tokenizer_class=spacy.lang.zh.ChineseTokenizer"
+  ],
+  "defaults_probe": "ERROR: NameError: name 'Language' is not defined",
+  "faster_heuristics": null,
+  "has_prefix_re": false,
+  "lex_attrs": [
+   "like_num"
+  ],
+  "module_import": "ok",
+  "n_exceptions": null,
+  "n_stop_words": 1891,
+  "token_match": null,
+  "tokenizer_class": "ChineseTokenizer",
+  "tokenizer_config": {
+   "@tokenizers": "spacy.zh.ChineseTokenizer",
+   "segmenter": "char"
+  },
+  "tokenizer_module": "spacy.lang.zh",
+  "url_match_present": false
+ }
+}

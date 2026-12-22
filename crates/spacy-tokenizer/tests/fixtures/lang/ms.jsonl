@@ -1,0 +1,683 @@
+{"text": "", "words": [], "spaces": [], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {}}
+{"text": "  ", "words": ["  "], "spaces": [false], "norm_overrides": {}}
+{"text": "\n", "words": ["\n"], "spaces": [false], "norm_overrides": {}}
+{"text": "\t", "words": ["\t"], "spaces": [false], "norm_overrides": {}}
+{"text": " \n\t ", "words": [" \n\t "], "spaces": [false], "norm_overrides": {}}
+{"text": " ", "words": [" "], "spaces": [false], "norm_overrides": {"0": "  "}}
+{"text": "　", "words": ["　"], "spaces": [false], "norm_overrides": {}}
+{"text": "a  b", "words": ["a", " ", "b"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "a\t\tb", "words": ["a", "\t\t", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a b", "words": ["a", " ", "b"], "spaces": [false, false, false], "norm_overrides": {"1": "  "}}
+{"text": "  tight space", "words": ["  ", "tight", " ", "space"], "spaces": [false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "a\nb c\n\nd", "words": ["a", "\n", "b", "c", "\n\n", "d"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "line1\r\nline2", "words": ["line1", "\r\n", "line2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "trailing space ", "words": ["trailing", "space"], "spaces": [true, true], "norm_overrides": {}}
+{"text": " leading space", "words": [" ", "leading", "space"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "both  ends  ", "words": ["both", " ", "ends", " "], "spaces": [true, false, true, false], "norm_overrides": {}}
+{"text": " \t\n mixed ws ", "words": [" \t\n ", "mixed", "ws"], "spaces": [false, true, true], "norm_overrides": {}}
+{"text": "a\u001cb", "words": ["a", "\u001c", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\u001c\u001d\u001e\u001f", "words": ["\u001c\u001d\u001e\u001f"], "spaces": [false], "norm_overrides": {}}
+{"text": "ab", "words": ["a", "", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a​b", "words": ["a​b"], "spaces": [false], "norm_overrides": {}}
+{"text": "3.14", "words": ["3.14"], "spaces": [false], "norm_overrides": {}}
+{"text": "3,000", "words": ["3,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "1.2.3.4", "words": ["1.2.3.4"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30", "words": ["10:30"], "spaces": [false], "norm_overrides": {}}
+{"text": "10:30:45", "words": ["10:30:45"], "spaces": [false], "norm_overrides": {}}
+{"text": "1/2", "words": ["1", "/", "2"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "3/4 cup", "words": ["3", "/", "4", "cup"], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "½ cup", "words": ["½", "cup"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "±5", "words": ["±5"], "spaces": [false], "norm_overrides": {}}
+{"text": "~10", "words": ["~10"], "spaces": [false], "norm_overrides": {}}
+{"text": "+42", "words": ["+42"], "spaces": [false], "norm_overrides": {}}
+{"text": "-17", "words": ["-17"], "spaces": [false], "norm_overrides": {}}
+{"text": "3+4=7", "words": ["3", "+", "4=7"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "1990s", "words": ["1990s"], "spaces": [false], "norm_overrides": {}}
+{"text": "0x1F", "words": ["0x1F"], "spaces": [false], "norm_overrides": {}}
+{"text": "5km", "words": ["5", "km"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "100%", "words": ["100", "%"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "$100", "words": ["$", "100"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "€50", "words": ["€", "50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "£3.50", "words": ["£", "3.50"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¥2000", "words": ["¥", "2000"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₹500", "words": ["₹", "500"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "₽400", "words": ["₽", "400"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "5$6", "words": ["5$6"], "spaces": [false], "norm_overrides": {}}
+{"text": "$3.50,$4.20", "words": ["$", "3.50,$4.20"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "+1 (555) 123-4567", "words": ["+1", "(", "555", ")", "123", "-", "4567"], "spaces": [true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "555-123-4567", "words": ["555", "-", "123", "-", "4567"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "(212) 555-0123", "words": ["(", "212", ")", "555", "-", "0123"], "spaces": [false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "https://www.example.com", "words": ["https://www.example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "http://example.com/path?q=1&r=2", "words": ["http://example.com/path?q=1&r=2"], "spaces": [false], "norm_overrides": {}}
+{"text": "https://example.com:8080/a/b?c=d#frag", "words": ["https://example.com:8080/a/b?c=d#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com", "words": ["example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.co", "words": ["example.co"], "spaces": [false], "norm_overrides": {}}
+{"text": "Example.COM", "words": ["Example", ".", "COM"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo-bar.example.co.uk", "words": ["foo-bar.example.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "www.example.com.", "words": ["www.example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "Visit https://example.com today", "words": ["Visit", "https://example.com", "today"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "http://user:pass@example.com:8080/x", "words": ["http://user:pass@example.com:8080/x"], "spaces": [false], "norm_overrides": {}}
+{"text": "ftp://files.example.org", "words": ["ftp://files.example.org"], "spaces": [false], "norm_overrides": {}}
+{"text": "mailto:someone@example.com", "words": ["mailto:someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "someone@example.com", "words": ["someone@example.com"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo@bar.co.uk", "words": ["foo@bar.co.uk"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com/path#frag", "words": ["example.com/path#frag"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.com.", "words": ["example.com", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": "example.com,", "words": ["example.com", ","], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a.io", "words": ["a.io"], "spaces": [false], "norm_overrides": {}}
+{"text": "example.c", "words": ["example.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "see http://x.com.", "words": ["see", "http://x.com", "."], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "localhost:5000", "words": ["localhost:5000"], "spaces": [false], "norm_overrides": {}}
+{"text": "127.0.0.1:8080", "words": ["127.0.0.1:8080"], "spaces": [false], "norm_overrides": {}}
+{"text": "email me at foo.bar@example.com please", "words": ["email", "me", "at", "foo.bar@example.com", "please"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "FOO@BAR.COM", "words": ["FOO@BAR.COM"], "spaces": [false], "norm_overrides": {}}
+{"text": "a@b.c", "words": ["a@b.c"], "spaces": [false], "norm_overrides": {}}
+{"text": "/usr/local/bin/python3", "words": ["/", "usr", "/", "local", "/", "bin", "/", "python3"], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "C:\\Program Files\\App", "words": ["C:\\Program", "Files\\App"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "~/Documents/file.txt", "words": ["~/Documents", "/", "file.txt"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "path/to/file.py:42", "words": ["path", "/", "to", "/", "file.py:42"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "@user", "words": ["@user"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user_name", "words": ["@user_name"], "spaces": [false], "norm_overrides": {}}
+{"text": "hi @you!", "words": ["hi", "@you", "!"], "spaces": [true, false, false], "norm_overrides": {}}
+{"text": "#blessed", "words": ["#blessed"], "spaces": [false], "norm_overrides": {}}
+{"text": "#NYC2024", "words": ["#NYC2024"], "spaces": [false], "norm_overrides": {}}
+{"text": "@user.#mix", "words": ["@user.#mix"], "spaces": [false], "norm_overrides": {}}
+{"text": "real-time", "words": ["real-time"], "spaces": [false], "norm_overrides": {}}
+{"text": "e-mail", "words": ["e", "-", "mail"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "mother-in-law", "words": ["mother", "-", "in", "-", "law"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "a--b", "words": ["a", "--", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a---b", "words": ["a", "---", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a-b-c-d", "words": ["a", "-", "b", "-", "c", "-", "d"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "-start", "words": ["-start"], "spaces": [false], "norm_overrides": {}}
+{"text": "end-", "words": ["end", "-"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "--", "words": ["-", "-"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a - b", "words": ["a", "-", "b"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello—world", "words": ["hello", "—", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello — world", "words": ["hello", "—", "world"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "hello–world", "words": ["hello", "–", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "x—", "words": ["x", "—"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "—x", "words": ["—", "x"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "———", "words": ["—", "—", "—"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "wait…", "words": ["wait", "…"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "so……", "words": ["so", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "………", "words": ["…", "……"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "a…b", "words": ["a", "…", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "…a", "words": ["…", "a"], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".....", "words": ["....."], "spaces": [false], "norm_overrides": {}}
+{"text": "..", "words": [".."], "spaces": [false], "norm_overrides": {}}
+{"text": "a..b", "words": ["a", "..", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "a...b", "words": ["a", "...", "b"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "end.", "words": ["end", "."], "spaces": [false, false], "norm_overrides": {}}
+{"text": ".start", "words": [".start"], "spaces": [false], "norm_overrides": {}}
+{"text": "He said \"hi\" there", "words": ["He", "said", "\"", "hi", "\"", "there"], "spaces": [true, true, false, false, true, false], "norm_overrides": {}}
+{"text": "It's 'so' \"quoted\"", "words": ["It", "'s", "'", "so", "'", "\"", "quoted", "\""], "spaces": [false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "''", "words": ["''"], "spaces": [false], "norm_overrides": {}}
+{"text": "\"'\"", "words": ["\"", "'", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "''x''", "words": ["''", "x", "''"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "\"a\"b\"c\"", "words": ["\"", "a\"b\"c", "\""], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "“curly”", "words": ["“", "curly", "”"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "„low“", "words": ["„", "low", "“"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«guillemet»", "words": ["«", "guillemet", "»"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "《corner》", "words": ["《", "corner", "》"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "「kagi」", "words": ["「", "kagi", "」"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(parenthetical)", "words": ["(", "parenthetical", ")"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "[bracket]", "words": ["[", "bracket", "]"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "{brace}", "words": ["{", "brace", "}"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "<angle>", "words": ["<", "angle", ">"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "f(x)", "words": ["f(x", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "array[0]", "words": ["array[0", "]"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "([]){}", "words": ["(", "[", "]", ")", "{", "}"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ")(", "words": [")", "("], "spaces": [false, false], "norm_overrides": {}}
+{"text": "}{", "words": ["}", "{"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "(unclosed", "words": ["(", "unclosed"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "unclosed)", "words": ["unclosed", ")"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "!!!", "words": ["!", "!", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "?!", "words": ["?", "!"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "…?!", "words": ["…", "?", "!"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "«»", "words": ["«", "»"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "~~~", "words": ["~~~"], "spaces": [false], "norm_overrides": {}}
+{"text": "-", "words": ["-"], "spaces": [false], "norm_overrides": {}}
+{"text": "___", "words": ["_", "_", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "###", "words": ["#", "#", "#"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "(((", "words": ["(", "(", "("], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ",.;:", "words": [",", ".", ";", ":"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "!?…", "words": ["!", "?", "…"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "؟؟", "words": ["؟", "؟"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "¡¿", "words": ["¡", "¿"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "wait, what?!", "words": ["wait", ",", "what", "?", "!"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "Stop!!! Now?", "words": ["Stop", "!", "!", "!", "Now", "?"], "spaces": [false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "(like this).", "words": ["(", "like", "this", ")", "."], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "a, b, c", "words": ["a", ",", "b", ",", "c"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one; two; three", "words": ["one", ";", "two", ";", "three"], "spaces": [false, true, false, true, false], "norm_overrides": {}}
+{"text": "one: two", "words": ["one", ":", "two"], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "Hello?World", "words": ["Hello?World"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar", "words": ["foo", ",", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo;bar", "words": ["foo;bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo:bar", "words": ["foo", ":", "bar"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "foo!bar", "words": ["foo!bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo.bar", "words": ["foo.bar"], "spaces": [false], "norm_overrides": {}}
+{"text": "foo,bar,baz", "words": ["foo", ",", "bar", ",", "baz"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "A,B", "words": ["A", ",", "B"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": ":)", "words": [":)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":-)", "words": [":-)"], "spaces": [false], "norm_overrides": {}}
+{"text": ":( :)", "words": [":(", ":)"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "xD", "words": ["xD"], "spaces": [false], "norm_overrides": {}}
+{"text": "XD", "words": ["XD"], "spaces": [false], "norm_overrides": {}}
+{"text": "<3", "words": ["<3"], "spaces": [false], "norm_overrides": {}}
+{"text": "^_^", "words": ["^_^"], "spaces": [false], "norm_overrides": {}}
+{"text": "o.O", "words": ["o.O"], "spaces": [false], "norm_overrides": {}}
+{"text": "O.o", "words": ["O.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.0", "words": ["0.0"], "spaces": [false], "norm_overrides": {}}
+{"text": ";)", "words": [";)"], "spaces": [false], "norm_overrides": {}}
+{"text": "=D", "words": ["=D"], "spaces": [false], "norm_overrides": {}}
+{"text": "¯\\_(ツ)_/¯", "words": ["¯\\_(ツ)_/¯"], "spaces": [false], "norm_overrides": {}}
+{"text": "v.v", "words": ["v.v"], "spaces": [false], "norm_overrides": {}}
+{"text": "👋", "words": ["👋"], "spaces": [false], "norm_overrides": {}}
+{"text": "😀😀", "words": ["😀", "😀"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "❤️", "words": ["❤", "️"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "👨‍👩‍👧", "words": ["👨", "‍", "👩", "‍", "👧"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "你好世界", "words": ["你好世界"], "spaces": [false], "norm_overrides": {}}
+{"text": "中文和English混合", "words": ["中文和English混合"], "spaces": [false], "norm_overrides": {}}
+{"text": "這是測試。", "words": ["這是測試", "。"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "カタカナひらがな", "words": ["カタカナひらがな"], "spaces": [false], "norm_overrides": {}}
+{"text": "mixed中文text", "words": ["mixed中文text"], "spaces": [false], "norm_overrides": {}}
+{"text": "مرحبا بالعالم", "words": ["مرحبا", "بالعالم"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "العربية ٣ ٤", "words": ["العربية", "٣", "٤"], "spaces": [true, true, false], "norm_overrides": {}}
+{"text": "עברית", "words": ["עברית"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ελληνικά", "words": ["Ελληνικά"], "spaces": [false], "norm_overrides": {}}
+{"text": "Русский текст", "words": ["Русский", "текст"], "spaces": [true, false], "norm_overrides": {}}
+{"text": "_forum_user", "words": ["_", "forum_user"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "_spam_", "words": ["_", "spam", "_"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "words": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "spaces": [false], "norm_overrides": {}}
+{"text": "xxxxxxxxxx…yyyyyyyyyy", "words": ["xxxxxxxxxx", "…", "yyyyyyyyyy"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂🙂🙂", "words": ["🙂", "🙂", "🙂"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "hello🙂world", "words": ["hello", "🙂", "world"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "🙂", "words": ["🙂"], "spaces": [false], "norm_overrides": {}}
+{"text": "0.o", "words": ["0.o"], "spaces": [false], "norm_overrides": {}}
+{"text": "2Ch.", "words": ["2Ch."], "spaces": [false], "norm_overrides": {}}
+{"text": ":))", "words": [":))"], "spaces": [false], "norm_overrides": {}}
+{"text": ":3", "words": [":3"], "spaces": [false], "norm_overrides": {}}
+{"text": "<space>", "words": ["<space>"], "spaces": [false], "norm_overrides": {}}
+{"text": "ABRIT-ABRITAN", "words": ["ABRIT-ABRITAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "ADUN", "words": ["ADUN"], "spaces": [false], "norm_overrides": {}}
+{"text": "ALING-ALING", "words": ["ALING-ALING"], "spaces": [false], "norm_overrides": {}}
+{"text": "ANCANG-ANCANG", "words": ["ANCANG-ANCANG"], "spaces": [false], "norm_overrides": {}}
+{"text": "APEC", "words": ["APEC"], "spaces": [false], "norm_overrides": {}}
+{"text": "ATAS-MENGATASI", "words": ["ATAS-MENGATASI"], "spaces": [false], "norm_overrides": {}}
+{"text": "Abuk-Abuk", "words": ["Abuk-Abuk"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ag", "words": ["Ag"], "spaces": [false], "norm_overrides": {}}
+{"text": "Alang-alangan", "words": ["Alang-alangan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ambai-Ambai", "words": ["Ambai-Ambai"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ancak-ancak", "words": ["Ancak-ancak"], "spaces": [false], "norm_overrides": {}}
+{"text": "Anjung-Anjung", "words": ["Anjung-Anjung"], "spaces": [false], "norm_overrides": {}}
+{"text": "Arah-arah", "words": ["Arah-arah"], "spaces": [false], "norm_overrides": {}}
+{"text": "Avant-garde", "words": ["Avant-garde"], "spaces": [false], "norm_overrides": {}}
+{"text": "BAJANG-BAJANG", "words": ["BAJANG-BAJANG"], "spaces": [false], "norm_overrides": {}}
+{"text": "BC", "words": ["BC"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERAMBAI-AMBAI", "words": ["BERAMBAI-AMBAI"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERBALIK-BALIK", "words": ["BERBALIK-BALIK"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERBINTIL-BINTIL", "words": ["BERBINTIL-BINTIL"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERCERAI-CERAI", "words": ["BERCERAI-CERAI"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERDEMPANG-DEMPANG", "words": ["BERDEMPANG-DEMPANG"], "spaces": [false], "norm_overrides": {}}
+{"text": "BEREMPAT-EMPAT", "words": ["BEREMPAT-EMPAT"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERGULUT-GULUT", "words": ["BERGULUT-GULUT"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERJALIN-JALIN", "words": ["BERJALIN-JALIN"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERKASIH-KASIHAN", "words": ["BERKASIH-KASIHAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERKERAS-KERASAN", "words": ["BERKERAS-KERASAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERKOPAH-KOPAH", "words": ["BERKOPAH-KOPAH"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERLEBIH-LEBIH", "words": ["BERLEBIH-LEBIH"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERMASAK-MASAK", "words": ["BERMASAK-MASAK"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERPAL-PAL", "words": ["BERPAL-PAL"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERPILIN-PILIN", "words": ["BERPILIN-PILIN"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERSALIN-SALIN", "words": ["BERSALIN-SALIN"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERSIAR-SIAR", "words": ["BERSIAR-SIAR"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERTANDA-TANDAAN", "words": ["BERTANDA-TANDAAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERTIMPA-TIMPA", "words": ["BERTIMPA-TIMPA"], "spaces": [false], "norm_overrides": {}}
+{"text": "BERULANG-ALIK", "words": ["BERULANG-ALIK"], "spaces": [false], "norm_overrides": {}}
+{"text": "BILANG-BILANG", "words": ["BILANG-BILANG"], "spaces": [false], "norm_overrides": {}}
+{"text": "BOT", "words": ["BOT"], "spaces": [false], "norm_overrides": {}}
+{"text": "BUNYI-BUNYIAN", "words": ["BUNYI-BUNYIAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bangun-Bangun", "words": ["Bangun-Bangun"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bekal-Bekalan", "words": ["Bekal-Bekalan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Beraja-raja", "words": ["Beraja-raja"], "spaces": [false], "norm_overrides": {}}
+{"text": "Beranggap-Anggapan", "words": ["Beranggap-Anggapan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Beratus-Ratus", "words": ["Beratus-Ratus"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berbatu-batu", "words": ["Berbatu-batu"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berbiku-Biku", "words": ["Berbiku-Biku"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berbuai-buai", "words": ["Berbuai-buai"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bercantik-Cantik", "words": ["Bercantik-Cantik"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bercoreng-Moreng", "words": ["Bercoreng-Moreng"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berdegar-Degar", "words": ["Berdegar-Degar"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berdepan-depan", "words": ["Berdepan-depan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berduyun-Duyun", "words": ["Berduyun-Duyun"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bergalur-galur", "words": ["Bergalur-galur"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bergilir-Gilir", "words": ["Bergilir-Gilir"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berhari-hari", "words": ["Berhari-hari"], "spaces": [false], "norm_overrides": {}}
+{"text": "Beriring-Iringan", "words": ["Beriring-Iringan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berjenjang-Jenjang", "words": ["Berjenjang-Jenjang"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berkaca-kaca", "words": ["Berkaca-kaca"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berkedip-Kedip", "words": ["Berkedip-Kedip"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berkenal-kenalan", "words": ["Berkenal-kenalan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berketil-Ketil", "words": ["Berketil-Ketil"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berkira-kira", "words": ["Berkira-kira"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berkusut-Kusut", "words": ["Berkusut-Kusut"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berlarah-larah", "words": ["Berlarah-larah"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berleret-Leret", "words": ["Berleret-Leret"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bermaaf-maafan", "words": ["Bermaaf-maafan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berminta-Minta", "words": ["Berminta-Minta"], "spaces": [false], "norm_overrides": {}}
+{"text": "Beronggok-Onggok", "words": ["Beronggok-Onggok"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berpanjang-panjang", "words": ["Berpanjang-panjang"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berpetak-Petak", "words": ["Berpetak-Petak"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berpontang-panting", "words": ["Berpontang-panting"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bersaf-Saf", "words": ["Bersaf-Saf"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bersedia-sedia", "words": ["Bersedia-sedia"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berseri-Seri", "words": ["Berseri-Seri"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bersuka-sukaan", "words": ["Bersuka-sukaan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bertakik-Takik", "words": ["Bertakik-Takik"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bertawar-tawaran", "words": ["Bertawar-tawaran"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berterang-Terang", "words": ["Berterang-Terang"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bertolak-Tolakan", "words": ["Bertolak-Tolakan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bertunjuk-tunjukan", "words": ["Bertunjuk-tunjukan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Berunyai-Unyai", "words": ["Berunyai-Unyai"], "spaces": [false], "norm_overrides": {}}
+{"text": "Betul-betul", "words": ["Betul-betul"], "spaces": [false], "norm_overrides": {}}
+{"text": "Biti-biti", "words": ["Biti-biti"], "spaces": [false], "norm_overrides": {}}
+{"text": "Bulan-bulan", "words": ["Bulan-bulan"], "spaces": [false], "norm_overrides": {}}
+{"text": "C++", "words": ["C++"], "spaces": [false], "norm_overrides": {}}
+{"text": "CELANGAK-CELINGUK", "words": ["CELANGAK-CELINGUK"], "spaces": [false], "norm_overrides": {}}
+{"text": "CL", "words": ["CL"], "spaces": [false], "norm_overrides": {}}
+{"text": "CPR", "words": ["CPR"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cawi-cawi", "words": ["Cawi-cawi"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cetak", "words": ["Cetak"], "spaces": [false], "norm_overrides": {}}
+{"text": "Congak-cangit", "words": ["Congak-cangit"], "spaces": [false], "norm_overrides": {}}
+{"text": "Cungap-Cangip", "words": ["Cungap-Cangip"], "spaces": [false], "norm_overrides": {}}
+{"text": "DEKAK-DEKAK", "words": ["DEKAK-DEKAK"], "spaces": [false], "norm_overrides": {}}
+{"text": "DUA-DUA", "words": ["DUA-DUA"], "spaces": [false], "norm_overrides": {}}
+{"text": "Daun-daunan", "words": ["Daun-daunan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Dorong-Mendorong", "words": ["Dorong-Mendorong"], "spaces": [false], "norm_overrides": {}}
+{"text": "EALAF", "words": ["EALAF"], "spaces": [false], "norm_overrides": {}}
+{"text": "ENGGAN-ENGGAN", "words": ["ENGGAN-ENGGAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ef.", "words": ["Ef."], "spaces": [false], "norm_overrides": {}}
+{"text": "Erong-Erong", "words": ["Erong-Erong"], "spaces": [false], "norm_overrides": {}}
+{"text": "FIC", "words": ["FIC"], "spaces": [false], "norm_overrides": {}}
+{"text": "Fifty-fifty", "words": ["Fifty-fifty"], "spaces": [false], "norm_overrides": {}}
+{"text": "GAMIT-GAMITAN", "words": ["GAMIT-GAMITAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "GERAK-GERIK", "words": ["GERAK-GERIK"], "spaces": [false], "norm_overrides": {}}
+{"text": "GNP", "words": ["GNP"], "spaces": [false], "norm_overrides": {}}
+{"text": "GUNUNG-GEMUNUNG", "words": ["GUNUNG-GEMUNUNG"], "spaces": [false], "norm_overrides": {}}
+{"text": "Gampang-Gampangan", "words": ["Gampang-Gampangan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Geli-Geli", "words": ["Geli-Geli"], "spaces": [false], "norm_overrides": {}}
+{"text": "Getak-getuk", "words": ["Getak-getuk"], "spaces": [false], "norm_overrides": {}}
+{"text": "Gotong-Royong", "words": ["Gotong-Royong"], "spaces": [false], "norm_overrides": {}}
+{"text": "HARUM-HARUMAN", "words": ["HARUM-HARUMAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "Hak.", "words": ["Hak."], "spaces": [false], "norm_overrides": {}}
+{"text": "Hj.", "words": ["Hj."], "spaces": [false], "norm_overrides": {}}
+{"text": "ICFM", "words": ["ICFM"], "spaces": [false], "norm_overrides": {}}
+{"text": "IMD", "words": ["IMD"], "spaces": [false], "norm_overrides": {}}
+{"text": "IPKIM", "words": ["IPKIM"], "spaces": [false], "norm_overrides": {}}
+{"text": "ITRCo", "words": ["ITRCo"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ingat-Ingat", "words": ["Ingat-Ingat"], "spaces": [false], "norm_overrides": {}}
+{"text": "JARING-JARING", "words": ["JARING-JARING"], "spaces": [false], "norm_overrides": {}}
+{"text": "JPSHK", "words": ["JPSHK"], "spaces": [false], "norm_overrides": {}}
+{"text": "Jaring-jaring", "words": ["Jaring-jaring"], "spaces": [false], "norm_overrides": {}}
+{"text": "Jolong-jolong", "words": ["Jolong-jolong"], "spaces": [false], "norm_overrides": {}}
+{"text": "KAIL-KAIL", "words": ["KAIL-KAIL"], "spaces": [false], "norm_overrides": {}}
+{"text": "KEABU-ABUAN", "words": ["KEABU-ABUAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "KELAK-KELUK", "words": ["KELAK-KELUK"], "spaces": [false], "norm_overrides": {}}
+{"text": "KENDANG-KENDANGAN", "words": ["KENDANG-KENDANGAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "KESIA-SIAAN", "words": ["KESIA-SIAAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "KILAU-MENGILAU", "words": ["KILAU-MENGILAU"], "spaces": [false], "norm_overrides": {}}
+{"text": "KOMAT-KAMIT", "words": ["KOMAT-KAMIT"], "spaces": [false], "norm_overrides": {}}
+{"text": "KUDA-KUDA", "words": ["KUDA-KUDA"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kail-Kail", "words": ["Kail-Kail"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kareseh-peseh", "words": ["Kareseh-peseh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kebudak-budakan", "words": ["Kebudak-budakan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kekabur-kaburan", "words": ["Kekabur-kaburan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kelusuh-kelasah", "words": ["Kelusuh-kelasah"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kenang-Kenangan", "words": ["Kenang-Kenangan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kerancak-rancakan", "words": ["Kerancak-rancakan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kesap-Kesip", "words": ["Kesap-Kesip"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ketua-tuaan", "words": ["Ketua-tuaan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kili-kili", "words": ["Kili-kili"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kontal-Kantil", "words": ["Kontal-Kantil"], "spaces": [false], "norm_overrides": {}}
+{"text": "Kulak-Kulak", "words": ["Kulak-Kulak"], "spaces": [false], "norm_overrides": {}}
+{"text": "LABU-LABU", "words": ["LABU-LABU"], "spaces": [false], "norm_overrides": {}}
+{"text": "LCD", "words": ["LCD"], "spaces": [false], "norm_overrides": {}}
+{"text": "LID", "words": ["LID"], "spaces": [false], "norm_overrides": {}}
+{"text": "LPKN", "words": ["LPKN"], "spaces": [false], "norm_overrides": {}}
+{"text": "Laguh-lagah", "words": ["Laguh-lagah"], "spaces": [false], "norm_overrides": {}}
+{"text": "Lari-lari", "words": ["Lari-lari"], "spaces": [false], "norm_overrides": {}}
+{"text": "Lenggak-Lenggok", "words": ["Lenggak-Lenggok"], "spaces": [false], "norm_overrides": {}}
+{"text": "Lidah-lidah", "words": ["Lidah-lidah"], "spaces": [false], "norm_overrides": {}}
+{"text": "Lupa-lupa", "words": ["Lupa-lupa"], "spaces": [false], "norm_overrides": {}}
+{"text": "MARDI", "words": ["MARDI"], "spaces": [false], "norm_overrides": {}}
+{"text": "MDG", "words": ["MDG"], "spaces": [false], "norm_overrides": {}}
+{"text": "MEMAKSA-MAKSA", "words": ["MEMAKSA-MAKSA"], "spaces": [false], "norm_overrides": {}}
+{"text": "MEMENCAK-MENCAK", "words": ["MEMENCAK-MENCAK"], "spaces": [false], "norm_overrides": {}}
+{"text": "MEMUNDI-MUNDIKAN", "words": ["MEMUNDI-MUNDIKAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "MENCURI-CURI", "words": ["MENCURI-CURI"], "spaces": [false], "norm_overrides": {}}
+{"text": "MENGANGAN-ANGANKAN", "words": ["MENGANGAN-ANGANKAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "MENGGERECAK-GERECAK", "words": ["MENGGERECAK-GERECAK"], "spaces": [false], "norm_overrides": {}}
+{"text": "MENGOLENG-OLENG", "words": ["MENGOLENG-OLENG"], "spaces": [false], "norm_overrides": {}}
+{"text": "MENIRU-NIRU", "words": ["MENIRU-NIRU"], "spaces": [false], "norm_overrides": {}}
+{"text": "MERAYAU-RAYAU", "words": ["MERAYAU-RAYAU"], "spaces": [false], "norm_overrides": {}}
+{"text": "MGS", "words": ["MGS"], "spaces": [false], "norm_overrides": {}}
+{"text": "MNCs", "words": ["MNCs"], "spaces": [false], "norm_overrides": {}}
+{"text": "MSG", "words": ["MSG"], "spaces": [false], "norm_overrides": {}}
+{"text": "Malam-malam", "words": ["Malam-malam"], "spaces": [false], "norm_overrides": {}}
+{"text": "Megap-megap", "words": ["Megap-megap"], "spaces": [false], "norm_overrides": {}}
+{"text": "Melihat-Lihat", "words": ["Melihat-Lihat"], "spaces": [false], "norm_overrides": {}}
+{"text": "Memasak-masak", "words": ["Memasak-masak"], "spaces": [false], "norm_overrides": {}}
+{"text": "Membesar-Besarkan", "words": ["Membesar-Besarkan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Memikir-mikirkan", "words": ["Memikir-mikirkan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mempertubi-Tubi", "words": ["Mempertubi-Tubi"], "spaces": [false], "norm_overrides": {}}
+{"text": "Menari-nari", "words": ["Menari-nari"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mencetai-Cetai", "words": ["Mencetai-Cetai"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mendesas-desuskan", "words": ["Mendesas-desuskan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mengali-Ali", "words": ["Mengali-Ali"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mengapi-Apikan", "words": ["Mengapi-Apikan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Menggaba-gabai", "words": ["Menggaba-gabai"], "spaces": [false], "norm_overrides": {}}
+{"text": "Menghalai-Balaikan", "words": ["Menghalai-Balaikan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mengira-Ngirakan", "words": ["Mengira-Ngirakan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mengoyak-ngoyakkan", "words": ["Mengoyak-ngoyakkan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mengumpak-umpak", "words": ["Mengumpak-umpak"], "spaces": [false], "norm_overrides": {}}
+{"text": "Mentah-Mentah", "words": ["Mentah-Mentah"], "spaces": [false], "norm_overrides": {}}
+{"text": "Menyungguh-nyungguhi", "words": ["Menyungguh-nyungguhi"], "spaces": [false], "norm_overrides": {}}
+{"text": "Merenik-Renik", "words": ["Merenik-Renik"], "spaces": [false], "norm_overrides": {}}
+{"text": "Minta-Minta", "words": ["Minta-Minta"], "spaces": [false], "norm_overrides": {}}
+{"text": "N", "words": ["N"], "spaces": [false], "norm_overrides": {}}
+{"text": "NGOs", "words": ["NGOs"], "spaces": [false], "norm_overrides": {}}
+{"text": "NTA", "words": ["NTA"], "spaces": [false], "norm_overrides": {}}
+{"text": "No.", "words": ["No."], "spaces": [false], "norm_overrides": {}}
+{"text": "OLONG-OLONG", "words": ["OLONG-OLONG"], "spaces": [false], "norm_overrides": {}}
+{"text": "Oct.", "words": ["Oct."], "spaces": [false], "norm_overrides": {}}
+{"text": "Onde-onde", "words": ["Onde-onde"], "spaces": [false], "norm_overrides": {}}
+{"text": "P&P", "words": ["P&P"], "spaces": [false], "norm_overrides": {}}
+{"text": "PBP", "words": ["PBP"], "spaces": [false], "norm_overrides": {}}
+{"text": "PERNAS", "words": ["PERNAS"], "spaces": [false], "norm_overrides": {}}
+{"text": "PJK", "words": ["PJK"], "spaces": [false], "norm_overrides": {}}
+{"text": "PMS", "words": ["PMS"], "spaces": [false], "norm_overrides": {}}
+{"text": "PPP", "words": ["PPP"], "spaces": [false], "norm_overrides": {}}
+{"text": "PUKANG-PUKANG", "words": ["PUKANG-PUKANG"], "spaces": [false], "norm_overrides": {}}
+{"text": "Pandang-memandang", "words": ["Pandang-memandang"], "spaces": [false], "norm_overrides": {}}
+{"text": "Perlip-Perlipan", "words": ["Perlip-Perlipan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Play-Off", "words": ["Play-Off"], "spaces": [false], "norm_overrides": {}}
+{"text": "Psi.", "words": ["Psi."], "spaces": [false], "norm_overrides": {}}
+{"text": "QA", "words": ["QA"], "spaces": [false], "norm_overrides": {}}
+{"text": "REMAH-REMAH", "words": ["REMAH-REMAH"], "spaces": [false], "norm_overrides": {}}
+{"text": "RRJP", "words": ["RRJP"], "spaces": [false], "norm_overrides": {}}
+{"text": "Rama-rama", "words": ["Rama-rama"], "spaces": [false], "norm_overrides": {}}
+{"text": "Remang-remang", "words": ["Remang-remang"], "spaces": [false], "norm_overrides": {}}
+{"text": "Roll-On", "words": ["Roll-On"], "spaces": [false], "norm_overrides": {}}
+{"text": "Rut.", "words": ["Rut."], "spaces": [false], "norm_overrides": {}}
+{"text": "SAP", "words": ["SAP"], "spaces": [false], "norm_overrides": {}}
+{"text": "SEALAK-ALAK", "words": ["SEALAK-ALAK"], "spaces": [false], "norm_overrides": {}}
+{"text": "SEKALI-SEKALI", "words": ["SEKALI-SEKALI"], "spaces": [false], "norm_overrides": {}}
+{"text": "SEMENGGA-MENGGA", "words": ["SEMENGGA-MENGGA"], "spaces": [false], "norm_overrides": {}}
+{"text": "SETEMPAT-SETEMPAT", "words": ["SETEMPAT-SETEMPAT"], "spaces": [false], "norm_overrides": {}}
+{"text": "SING", "words": ["SING"], "spaces": [false], "norm_overrides": {}}
+{"text": "SOS", "words": ["SOS"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sabung-menyabung", "words": ["Sabung-menyabung"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sapu-Sapu", "words": ["Sapu-Sapu"], "spaces": [false], "norm_overrides": {}}
+{"text": "Seakan-akan", "words": ["Seakan-akan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Seelok-Eloknya", "words": ["Seelok-Eloknya"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sekurang-Kurangnya", "words": ["Sekurang-Kurangnya"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sema-sema", "words": ["Sema-sema"], "spaces": [false], "norm_overrides": {}}
+{"text": "Semut-semutan", "words": ["Semut-semutan"], "spaces": [false], "norm_overrides": {}}
+{"text": "Serembah-Serembih", "words": ["Serembah-Serembih"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sewaktu-waktu", "words": ["Sewaktu-waktu"], "spaces": [false], "norm_overrides": {}}
+{"text": "Silir-semilir", "words": ["Silir-semilir"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sulur-suluran", "words": ["Sulur-suluran"], "spaces": [false], "norm_overrides": {}}
+{"text": "TALI-BERTALI", "words": ["TALI-BERTALI"], "spaces": [false], "norm_overrides": {}}
+{"text": "TDCs", "words": ["TDCs"], "spaces": [false], "norm_overrides": {}}
+{"text": "TERBATUK-BATUK", "words": ["TERBATUK-BATUK"], "spaces": [false], "norm_overrides": {}}
+{"text": "TERGESA-GESA", "words": ["TERGESA-GESA"], "spaces": [false], "norm_overrides": {}}
+{"text": "TERKEDEK-KEDEK", "words": ["TERKEDEK-KEDEK"], "spaces": [false], "norm_overrides": {}}
+{"text": "TERLEBIH-LEBIH", "words": ["TERLEBIH-LEBIH"], "spaces": [false], "norm_overrides": {}}
+{"text": "TERSEDU-SEDU", "words": ["TERSEDU-SEDU"], "spaces": [false], "norm_overrides": {}}
+{"text": "TGV", "words": ["TGV"], "spaces": [false], "norm_overrides": {}}
+{"text": "TNB", "words": ["TNB"], "spaces": [false], "norm_overrides": {}}
+{"text": "TULANG-TULANGAN", "words": ["TULANG-TULANGAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tahu-Tahu", "words": ["Tahu-Tahu"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tanggung-Menanggung", "words": ["Tanggung-Menanggung"], "spaces": [false], "norm_overrides": {}}
+{"text": "Te", "words": ["Te"], "spaces": [false], "norm_overrides": {}}
+{"text": "Teranggul-Anggul", "words": ["Teranggul-Anggul"], "spaces": [false], "norm_overrides": {}}
+{"text": "Terbirit-birit", "words": ["Terbirit-birit"], "spaces": [false], "norm_overrides": {}}
+{"text": "Terengah-Engah", "words": ["Terengah-Engah"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tergudik-gudik", "words": ["Tergudik-gudik"], "spaces": [false], "norm_overrides": {}}
+{"text": "Terkadang-Kadang", "words": ["Terkadang-Kadang"], "spaces": [false], "norm_overrides": {}}
+{"text": "Terkekau-kekau", "words": ["Terkekau-kekau"], "spaces": [false], "norm_overrides": {}}
+{"text": "Terkindap-kindap", "words": ["Terkindap-kindap"], "spaces": [false], "norm_overrides": {}}
+{"text": "Terlolong-Lolong", "words": ["Terlolong-Lolong"], "spaces": [false], "norm_overrides": {}}
+{"text": "Terpereh-pereh", "words": ["Terpereh-pereh"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tersengal-Sengal", "words": ["Tersengal-Sengal"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tertegun-tegun", "words": ["Tertegun-tegun"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tie-Dye", "words": ["Tie-Dye"], "spaces": [false], "norm_overrides": {}}
+{"text": "Tks.", "words": ["Tks."], "spaces": [false], "norm_overrides": {}}
+{"text": "Tukar-menukar", "words": ["Tukar-menukar"], "spaces": [false], "norm_overrides": {}}
+{"text": "UBUR-UBUR", "words": ["UBUR-UBUR"], "spaces": [false], "norm_overrides": {}}
+{"text": "UMBI-UMBIAN", "words": ["UMBI-UMBIAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "UNTUNG-UNTUNGAN", "words": ["UNTUNG-UNTUNGAN"], "spaces": [false], "norm_overrides": {}}
+{"text": "Uar-Uar", "words": ["Uar-Uar"], "spaces": [false], "norm_overrides": {}}
+{"text": "Ulak-Ulak", "words": ["Ulak-Ulak"], "spaces": [false], "norm_overrides": {}}
+{"text": "Uncang-uncit", "words": ["Uncang-uncit"], "spaces": [false], "norm_overrides": {}}
+{"text": "Urat-Urat", "words": ["Urat-Urat"], "spaces": [false], "norm_overrides": {}}
+{"text": "VIP", "words": ["VIP"], "spaces": [false], "norm_overrides": {}}
+{"text": "WORLD-CLASS", "words": ["WORLD-CLASS"], "spaces": [false], "norm_overrides": {}}
+{"text": "Y.Th.", "words": ["Y.Th."], "spaces": [false], "norm_overrides": {}}
+{"text": "Zn", "words": ["Zn"], "spaces": [false], "norm_overrides": {}}
+{"text": "abun-abun", "words": ["abun-abun"], "spaces": [false], "norm_overrides": {}}
+{"text": "alih-alih", "words": ["alih-alih"], "spaces": [false], "norm_overrides": {}}
+{"text": "angin-angin", "words": ["angin-angin"], "spaces": [false], "norm_overrides": {}}
+{"text": "asam-asaman", "words": ["asam-asaman"], "spaces": [false], "norm_overrides": {}}
+{"text": "balas-membalas", "words": ["balas-membalas"], "spaces": [false], "norm_overrides": {}}
+{"text": "beragah-agah", "words": ["beragah-agah"], "spaces": [false], "norm_overrides": {}}
+{"text": "berarak-arakan", "words": ["berarak-arakan"], "spaces": [false], "norm_overrides": {}}
+{"text": "berbencah-bencah", "words": ["berbencah-bencah"], "spaces": [false], "norm_overrides": {}}
+{"text": "bercaci-cacian", "words": ["bercaci-cacian"], "spaces": [false], "norm_overrides": {}}
+{"text": "berdecap-decap", "words": ["berdecap-decap"], "spaces": [false], "norm_overrides": {}}
+{"text": "berdua-dua", "words": ["berdua-dua"], "spaces": [false], "norm_overrides": {}}
+{"text": "bergembut-gembut", "words": ["bergembut-gembut"], "spaces": [false], "norm_overrides": {}}
+{"text": "beringgit-ringgit", "words": ["beringgit-ringgit"], "spaces": [false], "norm_overrides": {}}
+{"text": "berjurus-jurus", "words": ["berjurus-jurus"], "spaces": [false], "norm_overrides": {}}
+{"text": "berkempul-kempul", "words": ["berkempul-kempul"], "spaces": [false], "norm_overrides": {}}
+{"text": "berkinja-kinja", "words": ["berkinja-kinja"], "spaces": [false], "norm_overrides": {}}
+{"text": "berlapis-lapis", "words": ["berlapis-lapis"], "spaces": [false], "norm_overrides": {}}
+{"text": "berloncat-loncatan", "words": ["berloncat-loncatan"], "spaces": [false], "norm_overrides": {}}
+{"text": "beroleng-oleng", "words": ["beroleng-oleng"], "spaces": [false], "norm_overrides": {}}
+{"text": "berpesai-pesai", "words": ["berpesai-pesai"], "spaces": [false], "norm_overrides": {}}
+{"text": "berpusing-pusing", "words": ["berpusing-pusing"], "spaces": [false], "norm_overrides": {}}
+{"text": "bersepah-sepah", "words": ["bersepah-sepah"], "spaces": [false], "norm_overrides": {}}
+{"text": "bertahu-tahu", "words": ["bertahu-tahu"], "spaces": [false], "norm_overrides": {}}
+{"text": "bertenggang-tenggangan", "words": ["bertenggang-tenggangan"], "spaces": [false], "norm_overrides": {}}
+{"text": "bertumpak-tumpak", "words": ["bertumpak-tumpak"], "spaces": [false], "norm_overrides": {}}
+{"text": "betak-betak", "words": ["betak-betak"], "spaces": [false], "norm_overrides": {}}
+{"text": "bukan-bukan", "words": ["bukan-bukan"], "spaces": [false], "norm_overrides": {}}
+{"text": "celas-celus", "words": ["celas-celus"], "spaces": [false], "norm_overrides": {}}
+{"text": "cuang-caing", "words": ["cuang-caing"], "spaces": [false], "norm_overrides": {}}
+{"text": "desas-desus", "words": ["desas-desus"], "spaces": [false], "norm_overrides": {}}
+{"text": "endap-endap", "words": ["endap-endap"], "spaces": [false], "norm_overrides": {}}
+{"text": "gampang-gampangan", "words": ["gampang-gampangan"], "spaces": [false], "norm_overrides": {}}
+{"text": "gilang-gemilang", "words": ["gilang-gemilang"], "spaces": [false], "norm_overrides": {}}
+{"text": "harap-harapan", "words": ["harap-harapan"], "spaces": [false], "norm_overrides": {}}
+{"text": "inca-binca", "words": ["inca-binca"], "spaces": [false], "norm_overrides": {}}
+{"text": "jentik-jentik", "words": ["jentik-jentik"], "spaces": [false], "norm_overrides": {}}
+{"text": "kambing-kambing", "words": ["kambing-kambing"], "spaces": [false], "norm_overrides": {}}
+{"text": "kegila-gilaan", "words": ["kegila-gilaan"], "spaces": [false], "norm_overrides": {}}
+{"text": "kemerah-merahan", "words": ["kemerah-merahan"], "spaces": [false], "norm_overrides": {}}
+{"text": "kercap-kercup", "words": ["kercap-kercup"], "spaces": [false], "norm_overrides": {}}
+{"text": "kial-kial", "words": ["kial-kial"], "spaces": [false], "norm_overrides": {}}
+{"text": "kucing-kucing", "words": ["kucing-kucing"], "spaces": [false], "norm_overrides": {}}
+{"text": "lama-lama", "words": ["lama-lama"], "spaces": [false], "norm_overrides": {}}
+{"text": "lengket-lengket", "words": ["lengket-lengket"], "spaces": [false], "norm_overrides": {}}
+{"text": "m.r.", "words": ["m.r."], "spaces": [false], "norm_overrides": {}}
+{"text": "melayap-layap", "words": ["melayap-layap"], "spaces": [false], "norm_overrides": {}}
+{"text": "membayang-bayangi", "words": ["membayang-bayangi"], "spaces": [false], "norm_overrides": {}}
+{"text": "memperbagai-bagaikan", "words": ["memperbagai-bagaikan"], "spaces": [false], "norm_overrides": {}}
+{"text": "mencarik-carik", "words": ["mencarik-carik"], "spaces": [false], "norm_overrides": {}}
+{"text": "mengada-ada", "words": ["mengada-ada"], "spaces": [false], "norm_overrides": {}}
+{"text": "mengembut-embut", "words": ["mengembut-embut"], "spaces": [false], "norm_overrides": {}}
+{"text": "mengilik-ngilik", "words": ["mengilik-ngilik"], "spaces": [false], "norm_overrides": {}}
+{"text": "menguik-uik", "words": ["menguik-uik"], "spaces": [false], "norm_overrides": {}}
+{"text": "menyapu-nyapu", "words": ["menyapu-nyapu"], "spaces": [false], "norm_overrides": {}}
+{"text": "merungus-rungus", "words": ["merungus-rungus"], "spaces": [false], "norm_overrides": {}}
+{"text": "ni’mat", "words": ["ni’mat"], "spaces": [false], "norm_overrides": {"0": "nikmat"}}
+{"text": "orak-arik", "words": ["orak-arik"], "spaces": [false], "norm_overrides": {}}
+{"text": "perang-perangan", "words": ["perang-perangan"], "spaces": [false], "norm_overrides": {}}
+{"text": "pukul-memukul", "words": ["pukul-memukul"], "spaces": [false], "norm_overrides": {}}
+{"text": "reka-reka", "words": ["reka-reka"], "spaces": [false], "norm_overrides": {}}
+{"text": "s.a.w.", "words": ["s.a.w."], "spaces": [false], "norm_overrides": {}}
+{"text": "sdr.", "words": ["sdr."], "spaces": [false], "norm_overrides": {}}
+{"text": "sekonyong-konyong", "words": ["sekonyong-konyong"], "spaces": [false], "norm_overrides": {}}
+{"text": "semu-semu", "words": ["semu-semu"], "spaces": [false], "norm_overrides": {}}
+{"text": "sewaktu-waktu", "words": ["sewaktu-waktu"], "spaces": [false], "norm_overrides": {}}
+{"text": "sumpah-sumpah", "words": ["sumpah-sumpah"], "spaces": [false], "norm_overrides": {}}
+{"text": "tanda-tanda", "words": ["tanda-tanda"], "spaces": [false], "norm_overrides": {}}
+{"text": "teranggar-anggar", "words": ["teranggar-anggar"], "spaces": [false], "norm_overrides": {}}
+{"text": "terembut-embut", "words": ["terembut-embut"], "spaces": [false], "norm_overrides": {}}
+{"text": "terjembak-jembak", "words": ["terjembak-jembak"], "spaces": [false], "norm_overrides": {}}
+{"text": "terkincak-kincak", "words": ["terkincak-kincak"], "spaces": [false], "norm_overrides": {}}
+{"text": "terpekik-pekik", "words": ["terpekik-pekik"], "spaces": [false], "norm_overrides": {}}
+{"text": "tertatih-tatih", "words": ["tertatih-tatih"], "spaces": [false], "norm_overrides": {}}
+{"text": "tokak-takik", "words": ["tokak-takik"], "spaces": [false], "norm_overrides": {}}
+{"text": "ubel-ubel", "words": ["ubel-ubel"], "spaces": [false], "norm_overrides": {}}
+{"text": "undung-undung", "words": ["undung-undung"], "spaces": [false], "norm_overrides": {}}
+{"text": "wara-wara", "words": ["wara-wara"], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Kor.", "words": ["1 Kor."], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Ptr.", "words": ["1 Ptr."], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Raj.", "words": ["1 Raj."], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Sam.", "words": ["1 Sam."], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Taw.", "words": ["1 Taw."], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Tes.", "words": ["1 Tes."], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Tim.", "words": ["1 Tim."], "spaces": [false], "norm_overrides": {}}
+{"text": "1 Yoh.", "words": ["1", "Yoh."], "spaces": [true, false], "norm_overrides": {}}
+{"text": "2 Kor.", "words": ["2 Kor."], "spaces": [false], "norm_overrides": {}}
+{"text": "2 Ptr.", "words": ["2 Ptr."], "spaces": [false], "norm_overrides": {}}
+{"text": "2 Raj.", "words": ["2 Raj."], "spaces": [false], "norm_overrides": {}}
+{"text": "2 Sam.", "words": ["2 Sam."], "spaces": [false], "norm_overrides": {}}
+{"text": "2 Taw.", "words": ["2 Taw."], "spaces": [false], "norm_overrides": {}}
+{"text": "2 Tes.", "words": ["2 Tes."], "spaces": [false], "norm_overrides": {}}
+{"text": "2 Tim.", "words": ["2 Tim."], "spaces": [false], "norm_overrides": {}}
+{"text": "2 Yoh.", "words": ["2", "Yoh."], "spaces": [true, false], "norm_overrides": {}}
+{"text": "3 Yoh.", "words": ["3", "Yoh."], "spaces": [true, false], "norm_overrides": {}}
+{"text": "AD LIB", "words": ["AD LIB"], "spaces": [false], "norm_overrides": {}}
+{"text": "ASAS 50", "words": ["ASAS 50"], "spaces": [false], "norm_overrides": {}}
+{"text": "Exim Bank", "words": ["Exim Bank"], "spaces": [false], "norm_overrides": {}}
+{"text": "FIA 1993", "words": ["FIA 1993"], "spaces": [false], "norm_overrides": {}}
+{"text": "PALL MALL", "words": ["PALL MALL"], "spaces": [false], "norm_overrides": {}}
+{"text": "SIA 1983", "words": ["SIA 1983"], "spaces": [false], "norm_overrides": {}}
+{"text": "Sdn. Bhd.", "words": ["Sdn", ".", "Bhd."], "spaces": [false, true, false], "norm_overrides": {}}
+{"text": "ada adalah adanya adapun agak agaknya agar", "words": ["ada", "adalah", "adanya", "adapun", "agak", "agaknya", "agar"], "spaces": [true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "akan akankah akhir akhiri akhirnya aku akulah.", "words": ["akan", "akankah", "akhir", "akhiri", "akhirnya", "aku", "akulah", "."], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "amat amatlah anda andalah antar antara antaranya!", "words": ["amat", "amatlah", "anda", "andalah", "antar", "antara", "antaranya", "!"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "apa apaan apabila apakah apalagi apatah artinya?", "words": ["apa", "apaan", "apabila", "apakah", "apalagi", "apatah", "artinya", "?"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "asal asalkan atas atau ataukah ataupun awal …", "words": ["asal", "asalkan", "atas", "atau", "ataukah", "ataupun", "awal", "…"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "awalnya bagai bagaikan bagaimana bagaimanakah bagaimanapun bagi «", "words": ["awalnya", "bagai", "bagaikan", "bagaimana", "bagaimanakah", "bagaimanapun", "bagi", "«"], "spaces": [true, true, true, true, true, true, true, false], "norm_overrides": {}}
+{"text": "bagian bahkan bahwa bahwasanya baik bakal bakalan»", "words": ["bagian", "bahkan", "bahwa", "bahwasanya", "baik", "bakal", "bakalan", "»"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "balik banyak bapak baru bawah beberapa begini;", "words": ["balik", "banyak", "bapak", "baru", "bawah", "beberapa", "begini", ";"], "spaces": [true, true, true, true, true, true, false, false], "norm_overrides": {}}
+{"text": "belas enam lapan ratus sembilan", "words": ["belas", "enam", "lapan", "ratus", "sembilan"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+billion", "words": ["+", "billion"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "desilion,000", "words": ["desilion,000"], "spaces": [false], "norm_overrides": {}}
+{"text": "dua-kuadrilion-oktilion", "words": ["dua", "-", "kuadrilion", "-", "oktilion"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "empat kuintilion puluh sekstilion trillion", "words": ["empat", "kuintilion", "puluh", "sekstilion", "trillion"], "spaces": [true, true, true, true, false], "norm_overrides": {}}
+{"text": "+enam", "words": ["+", "enam"], "spaces": [false, false], "norm_overrides": {}}
+{"text": "'. berapalahD\n )|D berturut-turut  ]\t&)bisik-bisik \nIBS\n ", "words": ["'", ".", "berapalahD", "\n ", ")", "|D", "berturut-turut", " ", "]", "\t", "&", ")", "bisik-bisik", "\n", "IBS", "\n "], "spaces": [false, true, false, false, false, true, true, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "LOCK-UP1D,", "words": ["LOCK", "-", "UP1D", ","], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "adapun1\n‘ ,()Antung-Antung,Betul-Betul\nD(~  ", "words": ["adapun1", "\n", "‘", ",", "(", ")", "Antung-Antung", ",", "Betul-Betul", "\n", "D(~", " "], "spaces": [false, false, true, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": ":\n\nxTPPP \t D' PBM:»: ", "words": [":", "\n\n", "xTPPP", "\t ", "D", "'", "PBM", ":", "»", ":", " "], "spaces": [false, false, true, false, false, true, false, false, false, false, false], "norm_overrides": {"10": "  "}}
+{"text": ".-  Mengembut-Embut)  '@.Berbulan-Bulan \n’\n-berkenaan ", "words": [".", "-", " ", "Mengembut-Embut", ")", " ", "'", "@.Berbulan", "-", "Bulan", "\n", "’", "\n", "-berkenaan"], "spaces": [false, true, false, false, true, false, false, false, false, true, false, false, false, true], "norm_overrides": {}}
+{"text": "::^-berapa'", "words": [":", ":", "^-berapa", "'"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "d.st.  JMTI ", "words": ["d.st.", " ", "JMTI"], "spaces": [true, false, true], "norm_overrides": {}}
+{"text": "\n-Bergalur-Galur  (apa  atau( x @  ", "words": ["\n", "-Bergalur", "-", "Galur", " ", "(", "apa", " ", "atau", "(", " ", "x", "@", " "], "spaces": [false, false, false, true, false, false, true, false, false, false, false, true, true, false], "norm_overrides": {"10": "  "}}
+{"text": "mematah-matah(-   ", "words": ["mematah-matah", "(", "-", "  "], "spaces": [false, false, true, false], "norm_overrides": {}}
+{"text": "tersoja-soja…anda1", "words": ["tersoja-soja", "…", "anda1"], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": " '  .:«,Jum’at", "words": [" ", "'", " ", ".:«,Jum’at"], "spaces": [false, true, false, false], "norm_overrides": {}}
+{"text": "Bernafsi-Nafsi(DPorak-parik1agak,Dbapak\nTari-menari:Betul-Betul,Porak-parik\t", "words": ["Bernafsi", "-", "Nafsi(DPorak", "-", "parik1agak", ",", "Dbapak", "\n", "Tari-menari", ":", "Betul-Betul", ",", "Porak-parik", "\t"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "/\tbegitulah._…\n", "words": ["/", "\t", "begitulah", ".", "_", "…", "\n"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ">( ¡xbila  berada-\t", "words": [">", "(", "¡", "xbila", " ", "berada", "-", "\t"], "spaces": [false, true, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "Kilau-mengilau\tBetul-Betul , :«,berarti ”.\t“x  ….", "words": ["Kilau-mengilau", "\t", "Betul-Betul", ",", ":", "«", ",", "berarti", "”", ".", "\t", "“", "x", " ", "…", "."], "spaces": [false, false, true, true, false, false, false, true, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "BERKOCAK-KOCAK)LOCK-UP\t bisik-bisik.", "words": ["BERKOCAK", "-", "KOCAK)LOCK", "-", "UP", "\t ", "bisik-bisik", "."], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "…  :\tapalagi1  akhirUmang-umangx", "words": ["…", " ", ":", "\t", "apalagi1", " ", "akhirUmang", "-", "umangx"], "spaces": [true, false, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "… … ataukahJMTID\tberlainanD\t،\n<Dada-)", "words": ["…", "…", "ataukahJMTID", "\t", "berlainanD", "\t", "،", "\n", "<", "Dada", "-", ")"], "spaces": [true, true, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "—:‘    pijar-pijar  ,).…।' '", "words": ["—", ":", "‘", "   ", "pijar-pijar", " ", ",", ")", ".", "…", "।", "'", "'"], "spaces": [false, false, true, false, true, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "’xx\nBengkang-BengkokD-1,'", "words": ["’", "xx", "\n", "Bengkang", "-", "BengkokD", "-", "1", ",", "'"], "spaces": [false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "betulDMengembut-Embut)Terkakah-kakah):,bagi\n", "words": ["betulDMengembut", "-", "Embut)Terkakah", "-", "kakah):,bagi", "\n"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Moga-moga-,xberbagaix'1kehijau-hijauan-¡", "words": ["Moga", "-", "moga-,xberbagaix'1kehijau", "-", "hijauan", "-", "¡"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Betul-Betul1atas banyak1Malam-malam.Mengembut-Embut:(:-:)\n samar-samar( ", "words": ["Betul", "-", "Betul1atas", "banyak1Malam", "-", "malam", ".", "Mengembut-Embut", ":(", ":", "-", ":)", "\n ", "samar-samar", "("], "spaces": [false, false, true, false, false, false, false, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "(-,\n\nadapun\n«, #.Berselang-selang\tBERBASAH-BASAH\n\tBANANA-", "words": ["(", "-", ",", "\n\n", "adapun", "\n", "«", ",", "#.Berselang", "-", "selang", "\t", "BERBASAH-BASAH", "\n\t", "BANANA", "-"], "spaces": [false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "\t.।:NVP » MENGOYAK-NGOYAKKAN\n\n1", "words": ["\t", ".।", ":", "NVP", "»", "MENGOYAK-NGOYAKKAN", "\n\n", "1"], "spaces": [false, false, false, true, true, false, false, false], "norm_overrides": {}}
+{"text": "amat.]'bermaksud…berkeinginan,,  +", "words": ["amat.]'bermaksud", "…", "berkeinginan", ",", ",", " ", "+"], "spaces": [false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": ":1D  \"\n", "words": [":", "1D", " ", "\"", "\n"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": " D ,bersama  .Dakhirnya,begitupun(Berkecek-KecekD  .,\nMengolak-Alikkan1", "words": [" ", "D", ",", "bersama", " ", ".Dakhirnya", ",", "begitupun(Berkecek", "-", "KecekD", " ", ".", ",", "\n", "Mengolak", "-", "Alikkan1"], "spaces": [false, true, false, true, false, false, false, false, false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": ". Porak-parik  \n؟-\t1,)Berbulan-Bulan. ", "words": [".", "Porak-parik", " \n", "؟", "-", "\t", "1,)Berbulan", "-", "Bulan", "."], "spaces": [true, true, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "！:[\tbenar-", "words": ["！", ":", "[", "\t", "benar", "-"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Bertolak-tolak)BERBASAH-BASAH  berujar…bagaikan\nawal)\t-adanya:”xgaya-gayanya  ", "words": ["Bertolak", "-", "tolak)BERBASAH", "-", "BASAH", " ", "berujar", "…", "bagaikan", "\n", "awal", ")", "\t", "-adanya:”xgaya", "-", "gayanya", " "], "spaces": [false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": ":.':\tberikutnya(:,berbagai.(1‘(", "words": [":", ".", "'", ":", "\t", "berikutnya(:,berbagai.(1", "‘", "("], "spaces": [false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "\t:’.Terburu-buru…RMKe-8…bersiap…'~(SAYUR-MAYUR:  ", "words": ["\t", ":", "’", ".Terburu", "-", "buru", "…", "RMKe", "-", "8", "…", "bersiap", "…", "'~(SAYUR", "-", "MAYUR", ":", " "], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "andalah  Mengolak-AlikkanD<\n", "words": ["andalah", " ", "Mengolak", "-", "AlikkanD", "<", "\n"], "spaces": [true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Umang-umang-apakah  begini1  \tbanyak.", "words": ["Umang-umang", "-", "apakah", " ", "begini1", " \t", "banyak", "."], "spaces": [false, false, true, false, true, false, false, false], "norm_overrides": {}}
+{"text": ")1’: (1antara'IBS(", "words": [")", "1", "’", ":", "(", "1antara'IBS", "("], "spaces": [false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "bekerja. MEMBALIK-BALIK\t‘,begitu…\tbakalan\t,. benarkah.", "words": ["bekerja", ".", " ", "MEMBALIK-BALIK", "\t", "‘", ",", "begitu", "…", "\t", "bakalan", "\t", ",", ".", "benarkah", "."], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false], "norm_overrides": {"2": "  "}}
+{"text": "belum\t\nberarti\n baru-SEOLAH-OLAH BERBASAH-BASAHxbersiap:awalnyaDbesarx", "words": ["belum", "\t\n", "berarti", "\n ", "baru", "-", "SEOLAH-OLAH", "BERBASAH", "-", "BASAHxbersiap", ":", "awalnyaDbesarx"], "spaces": [false, false, false, false, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "artinya\tberapapunbenar\t-\t  berapakahxamatlah1*\t 'xkehijau-hijauanD", "words": ["artinya", "\t", "berapapunbenar", "\t", "-", "\t  ", "berapakahxamatlah1", "*", "\t ", "'", "xkehijau", "-", "hijauanD"], "spaces": [false, false, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "BUBUN-BUBUNx>x D berkelompok-kelompokD", "words": ["BUBUN", "-", "BUBUNx", ">", "x", "D", "berkelompok", "-", "kelompokD"], "spaces": [false, false, false, false, true, true, false, false, false], "norm_overrides": {}}
+{"text": "Rh.%}).xKuti-Kuti\t{' …  ", "words": ["Rh.%}).xKuti", "-", "Kuti", "\t", "{", "'", " ", "…", " "], "spaces": [false, false, false, false, false, false, false, true, false], "norm_overrides": {"6": "  "}}
+{"text": "…seolah-olah\tapatah:1\tberikan-", "words": ["…", "seolah-olah", "\t", "apatah:1", "\t", "berikan", "-"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "\t)PBMx-berdatangan,", "words": ["\t", ")", "PBMx", "-", "berdatangan", ","], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "_1berlangsung  biasanya  x(", "words": ["_", "1berlangsung", " ", "biasanya", " ", "x", "("], "spaces": [false, true, false, true, false, false, false], "norm_overrides": {}}
+{"text": "_xberapa   ,,।,  …\t  ", "words": ["_", "xberapa", "  ", ",", ",", "।", ",", " ", "…", "\t  "], "spaces": [false, true, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": ".-\tberarti  bagiD、'berikutnya' ", "words": [".", "-", "\t", "berarti", " ", "bagiD、'berikutnya", "'"], "spaces": [false, false, false, true, false, false, true], "norm_overrides": {}}
+{"text": "'-bersama-sama\nMempermacam-Macamkan   berakhirnya… ", "words": ["'", "-bersama", "-", "sama", "\n", "Mempermacam-Macamkan", "  ", "berakhirnya", "…"], "spaces": [false, false, false, false, false, true, false, false, true], "norm_overrides": {}}
+{"text": "*,)betulkah\t", "words": ["*", ",", ")", "betulkah", "\t"], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "&xbeginikahx COPAK-CAPIK\t…\n )1‘… bilakah'bagai  ", "words": ["&", "xbeginikahx", "COPAK-CAPIK", "\t", "…", "\n ", ")", "1", "‘", "…", "bilakah'bagai", " "], "spaces": [false, true, false, false, false, false, false, false, false, true, true, false], "norm_overrides": {}}
+{"text": "berujar) akulah bagaikan, \t", "words": ["berujar", ")", "akulah", "bagaikan", ",", " \t"], "spaces": [false, true, true, false, false, false], "norm_overrides": {}}
+{"text": "\n:pijar-pijar) :Dbersama-TAF-Wakulah1*\nBUBUN-BUBUNx", "words": ["\n", ":", "pijar-pijar", ")", ":", "Dbersama", "-", "TAF", "-", "Wakulah1", "*", "\n", "BUBUN", "-", "BUBUNx"], "spaces": [false, false, false, true, false, false, false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "   +…|xbilaD>x", "words": ["   ", "+", "…", "|xbilaD", ">", "x"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "mu'jizat1!: '1 1'- BERSEPAH-SEPAH:BUBUN-BUBUN' mu'jizat   … ", "words": ["mu'jizat1", "!", ":", "'", "1", "1", "'", "-", "BERSEPAH-SEPAH", ":", "BUBUN-BUBUN", "'", "mu'jizat", "  ", "…"], "spaces": [false, false, true, false, true, false, false, true, false, false, false, true, true, false, true], "norm_overrides": {"12": "mukjizat"}}
+{"text": "((}-D\nbahwasanya…MEMBALIK-BALIK)", "words": ["(", "(", "}", "-D", "\n", "bahwasanya", "…", "MEMBALIK-BALIK", ")"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "agar\t bahwasanya-bersiap-siap ", "words": ["agar", "\t ", "bahwasanya", "-", "bersiap-siap"], "spaces": [false, false, false, false, true], "norm_overrides": {}}
+{"text": "ABAR-ABAR:bila.D'", "words": ["ABAR-ABAR", ":", "bila", ".", "D", "'"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Betul-Betul\n \n\n  bertutur1bagaimanapun… bagai\tBERJALIN-JALIN,\tAMUNG-AMUNG…tangan-tangan( ", "words": ["Betul-Betul", "\n \n\n  ", "bertutur1bagaimanapun", "…", "bagai", "\t", "BERJALIN-JALIN", ",", "\t", "AMUNG-AMUNG", "…", "tangan-tangan", "("], "spaces": [false, false, false, true, false, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "berlimpit-limpit- BERSEPAH-SEPAH…besar:apaan  ।1Menyambar-Nyambar-", "words": ["berlimpit-limpit", "-", " ", "BERSEPAH-SEPAH", "…", "besar", ":", "apaan", " ", "।", "1Menyambar", "-", "Nyambar", "-"], "spaces": [false, false, false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "apa) berkeinginan(} (…terinjak-injak,x-", "words": ["apa", ")", " ", "berkeinginan", "(", "}", "(", "…", "terinjak-injak", ",", "x", "-"], "spaces": [false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {"2": "  "}}
+{"text": "](Berdeham-Deham\tTertatih-tatih\tSPCAD:(\n", "words": ["]", "(", "Berdeham-Deham", "\t", "Tertatih-tatih", "\t", "SPCAD", ":(", "\n"], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "bahwa'bisik-bisik   .xbertanya-tanya-Umang-umang\nbetulkah…Alon-alon),( ", "words": ["bahwa'bisik", "-", "bisik", "  ", ".xbertanya", "-", "tanya", "-", "Umang-umang", "\n", "betulkah", "…", "Alon-alon", ")", ",", "("], "spaces": [false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, true], "norm_overrides": {}}
+{"text": "umbi-umbianxapax\tbeginianakhiri…", "words": ["umbi", "-", "umbianxapax", "\t", "beginianakhiri", "…"], "spaces": [false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "(D BERDENTANG-DENTANG  berapalah\n,'»(?)(\tBERJALIN-JALIN apatah)", "words": ["(", "D", "BERDENTANG-DENTANG", " ", "berapalah", "\n", ",", "'", "»", "(", "?", ")", "(", "\t", "BERJALIN-JALIN", "apatah", ")"], "spaces": [false, true, true, false, false, false, false, false, false, false, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "MEMBALIK-BALIKx\txBurung-burungan. …1=)(\nberapapun)", "words": ["MEMBALIK", "-", "BALIKx", "\t", "xBurung", "-", "burungan", ".", "…", "1=", ")", "(", "\n", "berapapun", ")"], "spaces": [false, false, false, false, false, false, false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "berturut\t@.", "words": ["berturut", "\t", "@."], "spaces": [false, false, false], "norm_overrides": {}}
+{"text": "bagianDBerselang-selang, |-1- apax-…umbi-umbian:\n,  kehijau-hijauanD", "words": ["bagianDBerselang", "-", "selang", ",", " ", "|-1", "-", "apax-", "…", "umbi-umbian", ":", "\n", ",", " ", "kehijau", "-", "hijauanD"], "spaces": [false, false, false, false, false, false, true, false, false, false, false, false, true, false, false, false, false], "norm_overrides": {"4": "  "}}
+{"text": "Geli-geli1 COPAK-CAPIKD(Terlolong-lolongxtersoja-soja\t ", "words": ["Geli", "-", "geli1", "COPAK", "-", "CAPIKD(Terlolong", "-", "lolongxtersoja", "-", "soja", "\t "], "spaces": [false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "bahwasanya1\nataukah Menyambar-Nyambar'tangan-tanganD('\n  ", "words": ["bahwasanya1", "\n", "ataukah", "Menyambar", "-", "Nyambar'tangan", "-", "tanganD", "(", "'", "\n  "], "spaces": [false, false, true, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "D\n\n#.\nagak\tBERBASAH-BASAH:  TERPECAH-PECAH1\n", "words": ["D", "\n\n", "#", ".", "\n", "agak", "\t", "BERBASAH-BASAH", ":", " ", "TERPECAH", "-", "PECAH1", "\n"], "spaces": [false, false, false, false, false, false, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "MIA1:xKKPPA. D&-|'\nasalkan   :-", "words": ["MIA1", ":", "xKKPPA", ".", "D&-|", "'", "\n", "asalkan", "  ", ":", "-"], "spaces": [false, false, false, true, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "bilaD    \t^'", "words": ["bilaD", "   \t", "^", "'"], "spaces": [true, false, false, false], "norm_overrides": {}}
+{"text": "BANANA\t,x,(?(bahwasanya  ،':))D", "words": ["BANANA", "\t", ",", "x,(?(bahwasanya", " ", "،", "'", ":))", "D"], "spaces": [false, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "menderu-deru'  …,: berkeinginan(MEMBALIK-BALIK'  Encal-Encal", "words": ["menderu-deru", "'", " ", "…", ",", ":", "berkeinginan(MEMBALIK", "-", "BALIK", "'", " ", "Encal-Encal"], "spaces": [false, true, false, false, false, true, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "Kuti-Kuti…–  )D\n", "words": ["Kuti-Kuti", "…", "–", " ", ")", "D", "\n"], "spaces": [false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "-:;.  bagi… apabila\n", "words": ["-", ":", ";", ".", " ", "bagi", "…", " ", "apabila", "\n"], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {"7": "  "}}
+{"text": "…(-\t bilakah\t BERKOCAK-KOCAK\n ।1 apabila….D", "words": ["…", "(", "-", "\t ", "bilakah", "\t ", "BERKOCAK-KOCAK", "\n ", "।", "1", "apabila", "…", ".D"], "spaces": [false, false, false, false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "berturut.\n berbagai(agaknyax", "words": ["berturut", ".", "\n ", "berbagai(agaknyax"], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "(  : Sealak-Alak()  )\nagaknya,", "words": ["(", " ", ":", "Sealak-Alak", "(", ")", " ", ")", "\n", "agaknya", ","], "spaces": [true, false, true, false, false, true, false, false, false, false, false], "norm_overrides": {}}
+{"text": "%1anjing-anjing…COPAK-CAPIK'akulah  bakalan- *   ?,  (\n", "words": ["%", "1anjing", "-", "anjing", "…", "COPAK", "-", "CAPIK'akulah", " ", "bakalan", "-", "*", "  ", "?", ",", " ", "(", "\n"], "spaces": [false, false, false, false, false, false, false, true, false, false, true, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "KEMAK-KEMIK' », ''\nx…apatah(<D Mengolak-Alikkan, atas)", "words": ["KEMAK-KEMIK", "'", "»", ",", " ", "''", "\n", "x", "…", "apatah(<D", "Mengolak-Alikkan", ",", "atas", ")"], "spaces": [false, true, false, false, false, false, false, false, false, true, false, true, false, false], "norm_overrides": {"4": "  "}}
+{"text": "Duduk-duduk\n  ,\n\t,=. \n\n ,,", "words": ["Duduk-duduk", "\n  ", ",", "\n\t", ",", "=", ".", "\n\n ", ",", ","], "spaces": [false, false, false, false, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": ";,“'bilakah.1\n}1xxbahwasanya,", "words": [";", ",", "“", "'", "bilakah.1", "\n", "}", "1xxbahwasanya", ","], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "berapakah\n(Dbanyak-TPPP.", "words": ["berapakah", "\n", "(", "Dbanyak", "-", "TPPP", "."], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "x\tberapax  \t ,.    [\n\t", "words": ["x", "\t", "berapax", " \t ", ",", ".", "   ", "[", "\n\t"], "spaces": [false, false, true, false, false, true, false, false, false], "norm_overrides": {}}
+{"text": "adapun, JMTI:D,1'anjing-anjing.''", "words": ["adapun", ",", "JMTI", ":", "D,1'anjing", "-", "anjing", ".", "''"], "spaces": [false, true, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "Cobak-Cabik(\t)1\t-  berikutnya( inggang-inggung)x\t", "words": ["Cobak-Cabik", "(", "\t", ")", "1", "\t", "-", " ", "berikutnya", "(", "inggang", "-", "inggung)x", "\t"], "spaces": [false, false, false, false, false, false, true, false, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": ")D“xpijar-pijar-।\t|… ^", "words": [")", "D“xpijar", "-", "pijar", "-", "।", "\t", "|", "…", "^"], "spaces": [false, false, false, false, false, false, false, false, true, false], "norm_overrides": {}}
+{"text": "{,bagian\n)DMemanjut-Manjut…  (akhirx….(1bahkan\n", "words": ["{", ",", "bagian", "\n", ")", "DMemanjut", "-", "Manjut", "…", " ", "(", "akhirx", "…", ".(1bahkan", "\n"], "spaces": [false, false, false, false, false, false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "'Dakhirnya( Cobak-Cabik)MAKE-UP  berkelompok-kelompok   !)\t", "words": ["'", "Dakhirnya", "(", "Cobak", "-", "Cabik)MAKE", "-", "UP", " ", "berkelompok-kelompok", "  ", "!", ")", "\t"], "spaces": [false, false, true, false, false, false, false, true, false, true, false, false, false, false], "norm_overrides": {}}
+{"text": "—   ؟\nbelumlah):IT\n,)apaanx  -", "words": ["—", "  ", "؟", "\n", "belumlah):IT", "\n", ",", ")", "apaanx", " ", "-"], "spaces": [true, false, false, false, false, false, false, false, true, false, false], "norm_overrides": {}}
+{"text": "PM:,_.", "words": ["PM", ":", ",", "_", "."], "spaces": [false, false, false, false, false], "norm_overrides": {}}
+{"text": "awalnya)BERJALIN-JALIN(", "words": ["awalnya)BERJALIN", "-", "JALIN", "("], "spaces": [false, false, false, false], "norm_overrides": {}}
+{"text": "berapakah,berlebihan  ,11,BERDENTANG-DENTANG… ", "words": ["berapakah", ",", "berlebihan", " ", ",", "11,BERDENTANG", "-", "DENTANG", "…", " "], "spaces": [false, false, true, false, false, false, false, false, false, false], "norm_overrides": {"9": "  "}}
+{"text": "<Dberkeinginan berapakah\nbetulkah", "words": ["<", "Dberkeinginan", "berapakah", "\n", "betulkah"], "spaces": [false, true, false, false, false], "norm_overrides": {}}
+{"text": "begitupun\nBERJALIN-JALINxKilau-mengilau)LOCK-UP  D begitukah  ", "words": ["begitupun", "\n", "BERJALIN", "-", "JALINxKilau", "-", "mengilau)LOCK", "-", "UP", " ", "D", "begitukah", " "], "spaces": [false, false, false, false, false, false, false, false, true, false, true, true, false], "norm_overrides": {}}
+{"text": "Berpilih-Pilih(agaknya1 ). -Dx _'", "words": ["Berpilih", "-", "Pilih(agaknya1", ")", ".", "-Dx", "_", "'"], "spaces": [false, false, true, false, true, true, false, false], "norm_overrides": {}}
+{"text": ")),…bermula….\tberlangsung'D.", "words": [")", ")", ",", "…", "bermula", "…", ".", "\t", "berlangsung'D."], "spaces": [false, false, false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "bahwa1berkeinginanD", "words": ["bahwa1berkeinginanD"], "spaces": [false], "norm_overrides": {}}
+{"text": ":\t'.(!'", "words": [":", "\t", "'", ".", "(", "!", "'"], "spaces": [false, false, false, false, false, false, false], "norm_overrides": {}}
+{"text": "berjumlah)\nMENDEWA-DEWAKAN  ！-Kerancak-rancakan:", "words": ["berjumlah", ")", "\n", "MENDEWA-DEWAKAN", " ", "！", "-Kerancak", "-", "rancakan", ":"], "spaces": [false, false, false, true, false, false, false, false, false, false], "norm_overrides": {}}
