@@ -499,6 +499,7 @@ impl State {
     /// (ids[6] is assigned twice; the second assignment wins). Ids are
     /// shifted by the batch offset at the end.
     pub fn set_context_tokens(&self, ids: &mut [i32]) {
+        let _g = crate::prof::Guard::new(&crate::prof::T_CONTEXT);
         let n = ids.len();
         match n {
             1 => {

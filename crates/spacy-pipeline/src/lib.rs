@@ -1056,6 +1056,10 @@ fn run_parser(
     // ReLU only applies when nP < 2 and there is no upper layer
     // (spacy-nn PrecomputableAffine docs; sm parser: nP=2, upper Linear).
     let relu = model.n_p < 2 && model.upper_w.is_none();
+    // Hoist the cached table out of the greedy loop: rebuilding it per
+    // round is a (n_tokens, nI) x (nI, nF*nO*nP) GEMM + 16MB write per
+    // round (thousands of rounds on long docs).
+    let table = lower.precompute(tokvecs)?;
     p.parse_greedy_with_scores(doc, |live: &[&spacy_syntax::State]| {
         let mut state_ids: Vec<Vec<i64>> = Vec::with_capacity(live.len());
         let mut ids = vec![0i32; model.n_f];
@@ -1063,7 +1067,7 @@ fn run_parser(
             st.set_context_tokens(&mut ids);
             state_ids.push(ids.iter().map(|&v| v as i64).collect());
         }
-        let hiddens = lower.hidden_for_states(tokvecs, &state_ids, maxout, relu)?;
+        let hiddens = lower.hidden_for_states_with_table(&table, &state_ids, maxout, relu)?;
         model.scores_from_hiddens(&hiddens)
     })
     .map_err(Error::Syntax)
@@ -1085,6 +1089,7 @@ fn run_parser_beam(
     let lower = lower_affine(model)?;
     let maxout = model.n_p >= 2;
     let relu = model.n_p < 2 && model.upper_w.is_none();
+    let table = lower.precompute(tokvecs)?;
     p.parse_beam_with_scores(
         doc,
         beam.width,
@@ -1097,7 +1102,7 @@ fn run_parser_beam(
                 st.set_context_tokens(&mut ids);
                 state_ids.push(ids.iter().map(|&v| v as i64).collect());
             }
-            let hiddens = lower.hidden_for_states(tokvecs, &state_ids, maxout, relu)?;
+            let hiddens = lower.hidden_for_states_with_table(&table, &state_ids, maxout, relu)?;
             model.scores_from_hiddens(&hiddens)
         },
     )
@@ -1116,6 +1121,7 @@ fn run_ner(
     let lower = lower_affine(model)?;
     let maxout = model.n_p >= 2;
     let relu = model.n_p < 2 && model.upper_w.is_none();
+    let table = lower.precompute(tokvecs)?;
     n.recognize_with_scores(doc, |live: &[&spacy_syntax::State]| {
         let mut state_ids: Vec<Vec<i64>> = Vec::with_capacity(live.len());
         let mut ids = vec![0i32; model.n_f];
@@ -1123,7 +1129,7 @@ fn run_ner(
             st.set_context_tokens(&mut ids);
             state_ids.push(ids.iter().map(|&v| v as i64).collect());
         }
-        let hiddens = lower.hidden_for_states(tokvecs, &state_ids, maxout, relu)?;
+        let hiddens = lower.hidden_for_states_with_table(&table, &state_ids, maxout, relu)?;
         model.scores_from_hiddens(&hiddens)
     })
     .map_err(Error::Syntax)
@@ -1143,6 +1149,7 @@ fn run_ner_beam(
     let lower = lower_affine(model)?;
     let maxout = model.n_p >= 2;
     let relu = model.n_p < 2 && model.upper_w.is_none();
+    let table = lower.precompute(tokvecs)?;
     n.recognize_beam_with_scores(
         doc,
         beam.width,
@@ -1155,7 +1162,7 @@ fn run_ner_beam(
                 st.set_context_tokens(&mut ids);
                 state_ids.push(ids.iter().map(|&v| v as i64).collect());
             }
-            let hiddens = lower.hidden_for_states(tokvecs, &state_ids, maxout, relu)?;
+            let hiddens = lower.hidden_for_states_with_table(&table, &state_ids, maxout, relu)?;
             model.scores_from_hiddens(&hiddens)
         },
     )

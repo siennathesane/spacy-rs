@@ -175,6 +175,7 @@ impl ParserModel {
     }
 
     fn cached(&self) -> Result<&Array3<f32>> {
+        let _g = crate::prof::Guard::new(&crate::prof::T_CACHED);
         self.cached
             .as_ref()
             .ok_or_else(|| Error::Unsupported(
@@ -188,6 +189,7 @@ impl ParserModel {
     /// nonlinearity, optionally project through the upper Linear, then floor
     /// unseen classes to the global minimum. Returns (n_states, n_classes).
     pub fn predict_scores(&self, states: &[&State]) -> Result<Array2<f32>> {
+        let _gp = crate::prof::Guard::new(&crate::prof::T_SCORE);
         let cached = self.cached()?;
         let n_states = states.len();
         let n_op = self.n_o * self.n_p;

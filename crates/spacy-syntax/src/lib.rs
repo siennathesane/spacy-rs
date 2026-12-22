@@ -33,6 +33,7 @@ pub mod model;
 pub mod ner;
 pub mod nonproj;
 pub mod parser;
+pub mod prof;
 pub mod state;
 pub mod tagger;
 pub mod transition;

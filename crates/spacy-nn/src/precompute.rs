@@ -51,6 +51,12 @@ impl PrecomputableAffine {
     /// add the bias, then apply the nonlinearity (`maxout` for nP>=2,
     /// identity otherwise; use `relu=false` to skip the ReLU variant used
     /// when nP<2 and there is no upper layer).
+    ///
+    /// NOTE: this recomputes the cached table from `tokvecs` on every call.
+    /// The greedy loop calls this once per round — hoist the table with
+    /// [`precompute`](Self::precompute) +
+    /// [`hidden_for_states_with_table`](Self::hidden_for_states_with_table)
+    /// (or [`precompute_hiddens`](Self::precompute_hiddens)) instead.
     pub fn hidden_for_states(
         &self,
         tokvecs: &Array2<f32>,
@@ -59,6 +65,18 @@ impl PrecomputableAffine {
         relu: bool,
     ) -> Result<Array2<f32>> {
         let cached = self.precompute(tokvecs)?;
+        self.hidden_for_states_with_table(&cached, state_ids, maxout, relu)
+    }
+
+    /// Gather variant over an already-built table — the per-parse form for
+    /// the greedy loop (thousands of rounds must not rebuild the table).
+    pub fn hidden_for_states_with_table(
+        &self,
+        cached: &Array2<f32>,
+        state_ids: &[Vec<i64>],
+        maxout: bool,
+        relu: bool,
+    ) -> Result<Array2<f32>> {
         let width = self.n_o * self.n_p;
         let row_stride = self.n_f * width; // cached row width (nF*nO*nP)
         let mut states = Array2::<f32>::zeros((state_ids.len(), width));

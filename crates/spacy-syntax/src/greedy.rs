@@ -2,6 +2,7 @@
 //! `Parser.c_transition_batch` (transition_parser.pyx) and
 //! `arg_max_if_valid` (ml/parser_model.pyx), spaCy v3.8.21.
 
+use crate::prof;
 use crate::Result;
 use crate::state::State;
 use crate::transition::TransitionSystem;
@@ -34,6 +35,10 @@ where
     S: TransitionSystem,
     F: FnMut(&[&State]) -> Result<Array2<f32>>,
 {
+    let t_loop = std::time::Instant::now();
+    let mut rounds: u64 = 0;
+    prof::init();
+    let prof = prof::enabled();
     loop {
         let live: Vec<usize> = (0..states.len())
             .filter(|&i| !states[i].is_final())
@@ -41,19 +46,31 @@ where
         if live.is_empty() {
             break;
         }
+        rounds += 1;
+        prof::bump(&prof::STATES_SEEN, live.len() as u64);
         let refs: Vec<&State> = live.iter().map(|&i| &states[i]).collect();
+        let _g = prof::Guard::new(&prof::T_SCORE);
         let scores = score(&refs)?;
+        drop(_g);
         for (row, &si) in live.iter().enumerate() {
+            let _gv = prof::Guard::new(&prof::T_VALID);
             let is_valid = system.set_valid(&states[si]);
+            drop(_gv);
             let scores_row: Vec<f32> = scores.row(row).to_vec();
             let guess = arg_max_if_valid(&scores_row, &is_valid);
             if guess == -1 {
                 // This shouldn't happen, but we don't want to infinite loop.
                 states[si].force_final();
             } else {
+                let _ga = prof::Guard::new(&prof::T_APPLY);
                 system.apply_clas(guess as usize, &mut states[si]);
             }
         }
+    }
+    if prof {
+        prof::bump(&prof::ROUNDS, rounds);
+        prof::print_summary(1);
+        let _ = t_loop;
     }
     Ok(states)
 }
