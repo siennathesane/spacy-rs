@@ -146,7 +146,7 @@ fn check_blob_doc(tag: &str, blob_bytes: &[u8], adapter: PieceAdapter) {
         position_style: PositionStyle::CumsumPadOffset,
     };
     let enc = spacy_trf::model::CpuEncoder::from_state_dict(cfg, weights, &device).unwrap();
-    let pipe = TransformerPipe::from_parts_with_adapter(
+    let pipe = TransformerPipe::<spacy_trf::model::NdArrayB>::from_parts_with_adapter(
         enc,
         PieceEncoder::SentencePiece(spp),
         adapter,

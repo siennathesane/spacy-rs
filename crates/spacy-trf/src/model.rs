@@ -516,3 +516,32 @@ pub type CpuEncoder = RobertaEncoder<NdArrayB>;
 pub fn cpu_device() -> NdArrayDevice {
     NdArrayDevice::Cpu
 }
+
+/// The backend [`TransformerPipe`](crate::pipeline::TransformerPipe) runs on
+/// by default: `Wgpu` with the `wgpu` feature — the wgpu runtime
+/// auto-selects the best adapter the driver exposes (Metal on macOS) —
+/// or CPU ndarray without it. (Burn 0.18 has no `Autodetect` wrapper; the
+/// wgpu runtime performs the adapter selection itself.)
+#[cfg(feature = "wgpu")]
+pub type DefaultBackend = burn::backend::Wgpu;
+#[cfg(not(feature = "wgpu"))]
+pub type DefaultBackend = burn::backend::NdArray;
+
+/// Device for [`DefaultBackend`].
+#[cfg(feature = "wgpu")]
+pub type DefaultDevice = burn::backend::wgpu::WgpuDevice;
+#[cfg(not(feature = "wgpu"))]
+pub type DefaultDevice = burn::backend::ndarray::NdArrayDevice;
+
+/// Device for the default backend. With `wgpu`: the auto-selected adapter
+/// (`WgpuDevice::default()`); otherwise CPU.
+pub fn default_device() -> DefaultDevice {
+    #[cfg(feature = "wgpu")]
+    {
+        DefaultDevice::default()
+    }
+    #[cfg(not(feature = "wgpu"))]
+    {
+        DefaultDevice::Cpu
+    }
+}

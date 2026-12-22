@@ -173,7 +173,7 @@ fn build_pipe(tag: &str, spp: SentencePiece) -> (TransformerPipe, serde_json::Va
     let cfg_json = load_json("bpe_parity_meta.json")["wheels"][tag]["tiny_config"].clone();
     let state_zip = std::fs::read(fixtures().join(&format!("tiny_{tag}_state.zip"))).unwrap();
     let weights = spacy_trf::torchzip::load_state_dict(&state_zip).unwrap();
-    let device = spacy_trf::model::cpu_device();
+    let device = spacy_trf::model::default_device();
     let cfg = RobertaConfig {
         vocab_size: cfg_json["vocab_size"].as_u64().unwrap() as usize,
         embedding_width: cfg_json["embedding_width"].as_u64().unwrap() as usize,
@@ -189,9 +189,9 @@ fn build_pipe(tag: &str, spp: SentencePiece) -> (TransformerPipe, serde_json::Va
         hidden_act: Activation::Gelu,
         position_style: PositionStyle::CumsumPadOffset,
     };
-    let enc = spacy_trf::model::CpuEncoder::from_state_dict(cfg, weights, &device).unwrap();
+    let enc = spacy_trf::model::RobertaEncoder::<spacy_trf::model::DefaultBackend>::from_state_dict(cfg, weights, &device).unwrap();
     // trainer-spec ids are pre-adapter (spp unk 0 / bos 1 / eos 2 for da+sl)
-    let pipe = TransformerPipe::from_parts_with_adapter(
+    let pipe = TransformerPipe::<spacy_trf::model::DefaultBackend>::from_parts_with_adapter(
         enc,
         PieceEncoder::SentencePiece(spp),
         adapter,

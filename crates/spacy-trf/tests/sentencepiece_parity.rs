@@ -227,7 +227,7 @@ fn transformer_pipe_encode_pieces_matches_contract() {
     let enc = spacy_trf::model::CpuEncoder::from_state_dict(cfg, weights, &device).unwrap();
 
     let spp = load_sp("uk_sp_model.bin");
-    let pipe = TransformerPipe::from_parts_with_adapter(
+    let pipe = TransformerPipe::<spacy_trf::model::NdArrayB>::from_parts_with_adapter(
         enc,
         PieceEncoder::SentencePiece(spp),
         PieceAdapter::Xlmr,

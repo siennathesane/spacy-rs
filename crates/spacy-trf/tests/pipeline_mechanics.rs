@@ -66,7 +66,7 @@ fn tiny_pipe() -> TransformerPipe {
         hidden_act: spacy_trf::model::Activation::Gelu,
         position_style: spacy_trf::model::PositionStyle::CumsumPadOffset,
     };
-    let encoder = CpuEncoder::from_state_dict(cfg, weights, &cpu_device()).unwrap();
+    let encoder = spacy_trf::model::RobertaEncoder::<spacy_trf::model::DefaultBackend>::from_state_dict(cfg, weights, &spacy_trf::model::default_device()).unwrap();
     let vocab: HashMap<String, i64> = serde_json::from_str(
         &std::fs::read_to_string(fixtures().join("roberta_vocab.json")).unwrap(),
     )
@@ -78,7 +78,7 @@ fn tiny_pipe() -> TransformerPipe {
         .filter(|(_, v)| *v < 120)
         .collect();
     let bbpe = ByteBpe::new(small, Vec::new());
-    TransformerPipe::from_parts(encoder, bbpe, 0, 2, 3, 2, 4, 8)
+    TransformerPipe::<spacy_trf::model::DefaultBackend>::from_parts(encoder, bbpe, 0, 2, 3, 2, 4, 8)
 }
 
 fn toks<'a>(ws: &'a [(&'a str, bool)]) -> Vec<TokenInput<'a>> {

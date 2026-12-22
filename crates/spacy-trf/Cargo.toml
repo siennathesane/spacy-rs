@@ -13,6 +13,13 @@ zip = { workspace = true }
 unicode-general-category = { workspace = true }
 unicode-normalization = { workspace = true }
 
+[features]
+default = ["wgpu"]
+# Gate for the DefaultBackend/DefaultDevice aliases in src/model.rs:
+# on = burn Autodetect<Wgpu> (Metal on macOS, auto-selected adapter);
+# off = CPU ndarray (fast venv-free test builds).
+wgpu = []
+
 [dev-dependencies]
 ndarray-npy = { workspace = true }
 serde_json = { workspace = true }
