@@ -16,13 +16,14 @@
 //!   (Linear -> exact erf GELU -> Linear) -> residual + LayerNorm;
 //! - no final LayerNorm (post-LN).
 //!
-//! Generic over the burn backend so the ndarray CPU backend can be swapped
-//! for Metal/wgpu later without touching the math.
+//! Burn 0.22 removed the per-tensor backend generic (`Tensor<B, D, K>` ->
+//! `Tensor<D, K>`): the execution backend is selected by feature flags on
+//! the burn dependency and addressed through the unified
+//! [`burn::tensor::Device`], so this module is backend-free and the same
+//! code runs on Metal/wgpu or CPU ndarray.
 
-use burn::backend::ndarray::NdArrayDevice;
-use burn::tensor::activation::softmax;
-use burn::tensor::{Int, Tensor};
-use burn::tensor::backend::Backend;
+use burn::prelude::*;
+use burn::tensor::activation::{relu, softmax};
 
 /// How position ids are derived from the padded id batch (the only encoder
 /// difference between the RoBERTa and BERT embedding paths).
@@ -198,59 +199,56 @@ impl WeightBag {
     }
 }
 
-fn weight_to_tensor<B: Backend>(
-    t: crate::torchzip::TorchTensor,
-    device: &B::Device,
-) -> Tensor<B, 2> {
+fn weight_to_tensor(t: crate::torchzip::TorchTensor, device: &Device) -> Tensor<2> {
     let shape: [usize; 2] = [
         t.shape.first().copied().unwrap_or(0),
         t.shape.get(1).copied().unwrap_or(1),
     ];
-    Tensor::<B, 2>::from_data(burn::tensor::TensorData::new(t.data, shape), device)
+    Tensor::<2>::from_data(TensorData::new(t.data, shape), device)
 }
 
 /// Transposed affine helper: torch stores Linear weight (out, in); we keep
 /// (in, out) so the forward is `x.matmul(w) + b`.
-fn transposed<B: Backend>(t: crate::torchzip::TorchTensor, device: &B::Device) -> Tensor<B, 2> {
-    let w = weight_to_tensor::<B>(t, device);
+fn transposed(t: crate::torchzip::TorchTensor, device: &Device) -> Tensor<2> {
+    let w = weight_to_tensor(t, device);
     w.transpose()
 }
 
 /// One post-LN encoder layer.
-pub struct EncoderLayer<B: Backend> {
+pub struct EncoderLayer {
     // mha.input: fused qkv Linear(hidden, 3*hidden)
-    pub qkv_w: Tensor<B, 2>,
-    pub qkv_b: Tensor<B, 2>, // (1, 3h)
+    pub qkv_w: Tensor<2>,
+    pub qkv_b: Tensor<2>, // (1, 3h)
     // mha.output
-    pub attn_out_w: Tensor<B, 2>,
-    pub attn_out_b: Tensor<B, 2>,
-    pub ln1_g: Tensor<B, 1>,
-    pub ln1_b: Tensor<B, 1>,
+    pub attn_out_w: Tensor<2>,
+    pub attn_out_b: Tensor<2>,
+    pub ln1_g: Tensor<1>,
+    pub ln1_b: Tensor<1>,
     // ffn
-    pub ffn_in_w: Tensor<B, 2>,
-    pub ffn_in_b: Tensor<B, 2>,
-    pub ffn_out_w: Tensor<B, 2>,
-    pub ffn_out_b: Tensor<B, 2>,
-    pub ln2_g: Tensor<B, 1>,
-    pub ln2_b: Tensor<B, 1>,
+    pub ffn_in_w: Tensor<2>,
+    pub ffn_in_b: Tensor<2>,
+    pub ffn_out_w: Tensor<2>,
+    pub ffn_out_b: Tensor<2>,
+    pub ln2_g: Tensor<1>,
+    pub ln2_b: Tensor<1>,
 }
 
 /// RoBERTa encoder (embeddings + all layers), burn tensors included.
-pub struct RobertaEncoder<B: Backend> {
+pub struct RobertaEncoder {
     pub cfg: RobertaConfig,
-    pub device: B::Device,
-    pub word_emb: Tensor<B, 2>, // (V, E)
-    pub tok_type_emb: Tensor<B, 2>,
-    pub pos_emb: Tensor<B, 2>,
-    pub emb_ln_g: Tensor<B, 1>,
-    pub emb_ln_b: Tensor<B, 1>,
-    pub layers: Vec<EncoderLayer<B>>,
+    pub device: Device,
+    pub word_emb: Tensor<2>, // (V, E)
+    pub tok_type_emb: Tensor<2>,
+    pub pos_emb: Tensor<2>,
+    pub emb_ln_g: Tensor<1>,
+    pub emb_ln_b: Tensor<1>,
+    pub layers: Vec<EncoderLayer>,
     /// `1 / sqrt(dims_per_head)`, folded in at load time like torch's
     /// `q @ k.T / sqrt(d)`.
     pub attn_scale: f64,
 }
 
-impl<B: Backend> RobertaEncoder<B> {
+impl RobertaEncoder {
     /// Build from the state dict of a curated `CuratedTransformer(RobertaEncoder)`
     /// (`curated_encoder.` prefix, e.g.
     /// `curated_encoder.layers.3.mha.input.weight`). Consumes exactly the
@@ -258,7 +256,7 @@ impl<B: Backend> RobertaEncoder<B> {
     pub fn from_state_dict(
         cfg: RobertaConfig,
         weights: Vec<crate::torchzip::TorchTensor>,
-        device: &B::Device,
+        device: &Device,
     ) -> Result<Self, crate::Error> {
         if cfg.embedding_width != cfg.hidden_width {
             return Err(crate::Error::Unsupported(
@@ -339,7 +337,7 @@ impl<B: Backend> RobertaEncoder<B> {
         &self.cfg
     }
 
-    pub fn device(&self) -> &B::Device {
+    pub fn device(&self) -> &Device {
         &self.device
     }
 
@@ -347,7 +345,7 @@ impl<B: Backend> RobertaEncoder<B> {
     /// with `padding_idx`. Returns the last hidden layer `(batch, seq, hidden)`
     /// (what `PyTorchTransformerOutput.layer_hidden_states[-1]` holds after
     /// the wrapper strips padding).
-    pub fn forward(&self, input_ids: &Tensor<B, 2, Int>) -> Tensor<B, 3> {
+    pub fn forward(&self, input_ids: &Tensor<2, Int>) -> Tensor<3> {
         self.forward_traced(input_ids)
             .pop()
             .expect("at least the embedding output")
@@ -355,9 +353,9 @@ impl<B: Backend> RobertaEncoder<B> {
 
     /// Forward returning `[embedding_output, after_layer_0, .., after_layer_N]`
     /// (mirrors `PyTorchTransformerOutput.all_outputs`). Debug/parity aid.
-    pub fn forward_traced(&self, input_ids: &Tensor<B, 2, Int>) -> Vec<Tensor<B, 3>> {
+    pub fn forward_traced(&self, input_ids: &Tensor<2, Int>) -> Vec<Tensor<3>> {
         let _ = &self.device;
-        let dims = input_ids.shape().dims;
+        let dims = input_ids.dims();
         let (b, s) = (dims[0], dims[1]);
         let h = self.cfg.hidden_width;
         let heads = self.cfg.num_attention_heads;
@@ -369,7 +367,7 @@ impl<B: Backend> RobertaEncoder<B> {
         let mask_bool = input_ids.clone().not_equal_elem(pad);
         let logit_mask = (1.0f32 - mask_bool.clone().float()) * -3.4028234663852886e38; // (B,S)
 
-        let positions: Tensor<B, 2, Int> = match self.cfg.position_style {
+        let positions: Tensor<2, Int> = match self.cfg.position_style {
             PositionStyle::CumsumPadOffset => {
                 // RobertaEmbeddings._get_position_ids: cumsum(non-pad) * mask + pad.
                 let run_lengths = mask_bool.int(); // 1 for real tokens, 0 for pad
@@ -382,11 +380,8 @@ impl<B: Backend> RobertaEncoder<B> {
                 for (i, r) in row.iter_mut().enumerate() {
                     *r = i as i64;
                 }
-                Tensor::from_data(
-                    burn::tensor::TensorData::new(row, [1, s]),
-                    &self.device,
-                )
-                .repeat_dim(0, b)
+                Tensor::from_data(TensorData::new(row, [1, s]), &self.device)
+                    .repeat_dim(0, b)
             }
         };
 
@@ -415,7 +410,7 @@ impl<B: Backend> RobertaEncoder<B> {
             let v = qkv.slice([0..b, 0..s, 2 * h..3 * h]);
 
             // split heads: (B, H, S, dh)
-            let split = |t: Tensor<B, 3>| t.reshape([b, s, heads, dh]).swap_dims(1, 2);
+            let split = |t: Tensor<3>| t.reshape([b, s, heads, dh]).swap_dims(1, 2);
             let q = split(q);
             let k = split(k);
             let v = split(v);
@@ -441,7 +436,7 @@ impl<B: Backend> RobertaEncoder<B> {
                     let inner = (ffn.clone() + ffn.clone().powf_scalar(3.0) * 0.044715) * c;
                     ffn * 0.5 * (1.0 + inner.tanh())
                 }
-                Activation::Relu => burn::tensor::activation::relu(ffn),
+                Activation::Relu => relu(ffn),
             };
             let ffn_out = affine3(ffn, &layer.ffn_out_w, &layer.ffn_out_b);
             x = layernorm(x + ffn_out, &layer.ln2_g, &layer.ln2_b, self.cfg.layer_norm_eps);
@@ -451,50 +446,50 @@ impl<B: Backend> RobertaEncoder<B> {
     }
 
     /// Forward for a single unpadded sequence, returning `(seq, hidden)`.
-    pub fn forward_seq(&self, piece_ids: &[i64]) -> Tensor<B, 2> {
+    pub fn forward_seq(&self, piece_ids: &[i64]) -> Tensor<2> {
         let device = self.device.clone();
-        let ids = Tensor::<B, 2, Int>::from_data(
-            burn::tensor::TensorData::new(piece_ids.to_vec(), [1, piece_ids.len()]),
+        let ids = Tensor::<2, Int>::from_data(
+            TensorData::new(piece_ids.to_vec(), [1, piece_ids.len()]),
             &device,
         );
-        self.forward(&ids).squeeze::<2>(0)
+        self.forward(&ids).squeeze_dim::<2>(0)
     }
 }
 
-fn weight_to_vector<B: Backend>(t: crate::torchzip::TorchTensor, device: &B::Device) -> Tensor<B, 1> {
+fn weight_to_vector(t: crate::torchzip::TorchTensor, device: &Device) -> Tensor<1> {
     let n = t.data.len();
-    Tensor::<B, 1>::from_data(burn::tensor::TensorData::new(t.data, [n]), device)
+    Tensor::<1>::from_data(TensorData::new(t.data, [n]), device)
 }
 
-fn row<B: Backend>(t: crate::torchzip::TorchTensor, device: &B::Device) -> Tensor<B, 2> {
+fn row(t: crate::torchzip::TorchTensor, device: &Device) -> Tensor<2> {
     let n = t.data.len();
-    Tensor::<B, 2>::from_data(burn::tensor::TensorData::new(t.data, [1, n]), device)
+    Tensor::<2>::from_data(TensorData::new(t.data, [1, n]), device)
 }
 
 /// `x (N, in) @ w (in, out) + b (1, out)` on the flattened leading dims.
-pub fn affine3<B: Backend>(x: Tensor<B, 3>, w: &Tensor<B, 2>, b: &Tensor<B, 2>) -> Tensor<B, 3> {
-    let dims = x.shape().dims;
+pub fn affine3(x: Tensor<3>, w: &Tensor<2>, b: &Tensor<2>) -> Tensor<3> {
+    let dims = x.dims();
     let (d0, d1) = (dims[0], dims[1]);
-    let out = w.shape().dims[1];
-    let flat = x.reshape([d0 * d1, w.shape().dims[0]]);
+    let out = w.dims()[1];
+    let flat = x.reshape([d0 * d1, w.dims()[0]]);
     let y = flat.matmul(w.clone()) + b.clone();
     y.reshape([d0, d1, out])
 }
 
 /// torch.nn.LayerNorm(last dim, eps): biased variance, mean-centered.
-pub fn layernorm<B: Backend>(x: Tensor<B, 3>, g: &Tensor<B, 1>, b: &Tensor<B, 1>, eps: f64) -> Tensor<B, 3> {
+pub fn layernorm(x: Tensor<3>, g: &Tensor<1>, b: &Tensor<1>, eps: f64) -> Tensor<3> {
     let (var, mean) = x.clone().var_mean_bias(2);
     // torch.nn.LayerNorm: (x - mean) / sqrt(var + eps) * weight + bias
     let normed = (x - mean) * (var + eps as f32).sqrt().recip();
-    normed * g.clone().reshape([1, 1, g.shape().dims[0]])
-        + b.clone().reshape([1, 1, b.shape().dims[0]])
+    normed * g.clone().reshape([1, 1, g.dims()[0]])
+        + b.clone().reshape([1, 1, b.dims()[0]])
 }
 
-/// Inclusive prefix sum along dim 1 for f32 tensors (burn 0.18 has no
-/// cumsum op; the values are small non-negative integers so exactness holds).
-fn float_cumsum<B: Backend>(x: Tensor<B, 2>, dim: usize) -> Tensor<B, 2> {
+/// Inclusive prefix sum along dim 1 for f32 tensors (burn has no cumsum op;
+/// the values are small non-negative integers so exactness holds).
+fn float_cumsum(x: Tensor<2>, dim: usize) -> Tensor<2> {
     debug_assert_eq!(dim, 1);
-    let dims = x.shape().dims;
+    let dims = x.dims();
     let (b, s) = (dims[0], dims[1]);
     let mut out = x.clone().slice([0..b, 0..1]);
     for i in 1..s {
@@ -505,43 +500,25 @@ fn float_cumsum<B: Backend>(x: Tensor<B, 2>, dim: usize) -> Tensor<B, 2> {
     out
 }
 
-/// The ndarray CPU backend (alias for tests/callers).
-pub type NdArrayB = burn::backend::NdArray;
+/// The device type the crate runs on: burn 0.22 has ONE unified
+/// [`burn::tensor::Device`] covering every enabled backend (the per-backend
+/// device types — `NdArrayDevice`/`WgpuDevice` — are gone along with the
+/// `Backend` generic).
+pub type DefaultDevice = burn::tensor::Device;
 
-/// Convenience: the concrete ndarray CPU encoder used by tests and the
-/// initial parity work.
-pub type CpuEncoder = RobertaEncoder<NdArrayB>;
-
-/// The ndarray CPU device.
-pub fn cpu_device() -> NdArrayDevice {
-    NdArrayDevice::Cpu
-}
-
-/// The backend [`TransformerPipe`](crate::pipeline::TransformerPipe) runs on
-/// by default: `Wgpu` with the `wgpu` feature — the wgpu runtime
-/// auto-selects the best adapter the driver exposes (Metal on macOS) —
-/// or CPU ndarray without it. (Burn 0.18 has no `Autodetect` wrapper; the
-/// wgpu runtime performs the adapter selection itself.)
+/// Device for the default backend. With the crate's `wgpu` feature: the
+/// wgpu runtime's auto-selected adapter (`DeviceKind::DefaultDevice`,
+/// `PowerPreference::HighPerformance`) — on this M1 Pro that is the
+/// unified "Apple M1 Pro" adapter over Metal (wgpu 30 enumerates it as
+/// `IntegratedGpu`; `DiscreteGpu(0)`/`Cpu` kinds find nothing here).
+/// Otherwise CPU ndarray (burn-ndarray is deprecated in 0.22 but still
+/// shipped, and it is the fast venv-free test build).
 #[cfg(feature = "wgpu")]
-pub type DefaultBackend = burn::backend::Wgpu;
-#[cfg(not(feature = "wgpu"))]
-pub type DefaultBackend = burn::backend::NdArray;
-
-/// Device for [`DefaultBackend`].
-#[cfg(feature = "wgpu")]
-pub type DefaultDevice = burn::backend::wgpu::WgpuDevice;
-#[cfg(not(feature = "wgpu"))]
-pub type DefaultDevice = burn::backend::ndarray::NdArrayDevice;
-
-/// Device for the default backend. With `wgpu`: the auto-selected adapter
-/// (`WgpuDevice::default()`); otherwise CPU.
 pub fn default_device() -> DefaultDevice {
-    #[cfg(feature = "wgpu")]
-    {
-        DefaultDevice::default()
-    }
-    #[cfg(not(feature = "wgpu"))]
-    {
-        DefaultDevice::Cpu
-    }
+    DefaultDevice::wgpu(DeviceKind::DefaultDevice)
+}
+#[cfg(not(feature = "wgpu"))]
+#[allow(deprecated)] // burn-ndarray is deprecated in 0.22; kept as the CPU fallback
+pub fn default_device() -> DefaultDevice {
+    DefaultDevice::ndarray()
 }

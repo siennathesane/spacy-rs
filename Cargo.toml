@@ -30,7 +30,7 @@ rmp = "0.8"
 rmp-serde = "1"
 elsa = "1"
 flate2 = "1"
-burn = { version = "0.18", default-features = false, features = ["wgpu", "ndarray"] }
+burn = { version = "0.22", default-features = false, features = ["wgpu", "ndarray"] }
 unicode-general-category = "1"
 unicode-normalization = "0.1"
 rayon = "1"

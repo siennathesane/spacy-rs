@@ -230,7 +230,7 @@ fn tiny_bert_forward_matches_torch() {
 
     let state_zip = std::fs::read(fixtures().join("tiny_bert_state.zip")).unwrap();
     let weights = spacy_trf::torchzip::load_state_dict(&state_zip).expect("tiny state dict");
-    let device = spacy_trf::model::cpu_device();
+    let device = spacy_trf::model::default_device();
     let cfg = RobertaConfig {
         vocab_size: meta["vocab_size"].as_u64().unwrap() as usize,
         embedding_width: meta["hidden"].as_u64().unwrap() as usize,
@@ -246,13 +246,13 @@ fn tiny_bert_forward_matches_torch() {
         hidden_act: Activation::Gelu,
         position_style: PositionStyle::Arange,
     };
-    let enc = spacy_trf::model::CpuEncoder::from_state_dict(cfg, weights, &device).unwrap();
-    let ids_t = burn::tensor::Tensor::<spacy_trf::model::NdArrayB, 2, burn::tensor::Int>::from_data(
+    let enc = spacy_trf::model::RobertaEncoder::from_state_dict(cfg, weights, &device).unwrap();
+    let ids_t = burn::tensor::Tensor::<2, burn::tensor::Int>::from_data(
         burn::tensor::TensorData::new(ids, [n, maxlen]),
         &device,
     );
     let out = enc.forward(&ids_t);
-    let got = out.to_data().to_vec::<f32>().unwrap();
+    let got = out.to_data().try_to_vec::<f32>().unwrap();
     let exp: ndarray::Array3<f32> =
         ndarray_npy::read_npy(fixtures().join("tiny_bert_out.npy")).unwrap();
     let mut m = 0f32;

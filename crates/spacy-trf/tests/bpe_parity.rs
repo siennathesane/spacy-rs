@@ -189,9 +189,9 @@ fn build_pipe(tag: &str, spp: SentencePiece) -> (TransformerPipe, serde_json::Va
         hidden_act: Activation::Gelu,
         position_style: PositionStyle::CumsumPadOffset,
     };
-    let enc = spacy_trf::model::RobertaEncoder::<spacy_trf::model::DefaultBackend>::from_state_dict(cfg, weights, &device).unwrap();
+    let enc = spacy_trf::model::RobertaEncoder::from_state_dict(cfg, weights, &device).unwrap();
     // trainer-spec ids are pre-adapter (spp unk 0 / bos 1 / eos 2 for da+sl)
-    let pipe = TransformerPipe::<spacy_trf::model::DefaultBackend>::from_parts_with_adapter(
+    let pipe = TransformerPipe::from_parts_with_adapter(
         enc,
         PieceEncoder::SentencePiece(spp),
         adapter,

@@ -4,7 +4,7 @@
 //! outputs were produced by the real Python class (see
 //! scratch/trf/dump_fixtures.py).
 
-use spacy_trf::model::{cpu_device, CpuEncoder, RobertaConfig};
+use spacy_trf::model::{default_device, RobertaConfig};
 use spacy_trf::torchzip::load_state_dict;
 
 fn fixtures() -> std::path::PathBuf {
@@ -37,7 +37,8 @@ fn tiny_roberta_matches_torch_forward() {
         hidden_act: spacy_trf::model::Activation::Gelu,
         position_style: spacy_trf::model::PositionStyle::CumsumPadOffset,
     };
-    let encoder = CpuEncoder::from_state_dict(cfg, weights, &cpu_device()).expect("encoder");
+    let encoder = spacy_trf::model::RobertaEncoder::from_state_dict(cfg, weights, &default_device())
+        .expect("encoder");
 
     let ids_rows: Vec<Vec<i64>> = meta["ids"]
         .as_array()
@@ -56,14 +57,14 @@ fn tiny_roberta_matches_torch_forward() {
     for (i, r) in ids_rows.iter().enumerate() {
         ids[i * maxlen..i * maxlen + r.len()].copy_from_slice(r);
     }
-    let device = cpu_device();
-    let ids_t = burn::tensor::Tensor::<spacy_trf::model::NdArrayB, 2, burn::tensor::Int>::from_data(
+    let device = default_device();
+    let ids_t = burn::tensor::Tensor::<2, burn::tensor::Int>::from_data(
         burn::tensor::TensorData::new(ids, [n, maxlen]),
         &device,
     );
     let out = encoder.forward(&ids_t);
-    let got = out.to_data().to_vec::<f32>().unwrap();
-    let dims = out.shape().dims;
+    let got = out.to_data().try_to_vec::<f32>().unwrap();
+    let dims = out.dims().to_vec();
     assert_eq!(dims, expected.shape().to_vec());
 
     let mut max_abs = 0f32;

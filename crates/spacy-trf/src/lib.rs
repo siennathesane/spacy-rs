@@ -3,7 +3,8 @@
 //! Replaces the Python stack used by released spaCy trf models
 //! (en_core_web_trf et al., which ship the `curated_transformer` factory of
 //! spacy-curated-transformers 0.3.x on top of curated-transformers 0.1.1 +
-//! PyTorch) with a burn-based CPU (ndarray backend) implementation.
+//! PyTorch) with a burn-based implementation (wgpu/Metal with the crate's
+//! `wgpu` feature, CPU ndarray without it).
 //!
 //! Data flow (mirrors `spacy_curated_transformers` exactly):
 //! 1. per-doc piece encoding: `[BOS] piece_ids(tok_i)... [EOS]`, one ragged

@@ -3,7 +3,7 @@
 //!   cargo test -p spacy-trf --test load_real_blob -- --ignored --nocapture
 
 use spacy_trf::blob::parse_trf_blob;
-use spacy_trf::model::{cpu_device, RobertaConfig, CpuEncoder};
+use spacy_trf::model::{default_device, RobertaConfig};
 use spacy_trf::pipeline::PieceEncoder;
 
 const BLOB: &str = "/Users/sienna/Development/spacy-rs/.venv/lib/python3.12/site-packages/en_core_web_trf/en_core_web_trf-3.8.0/transformer/model";
@@ -35,8 +35,12 @@ fn parse_real_en_core_web_trf_blob() {
     assert_eq!(bbpe.piece_id("<unk>"), Some(3));
 
     // Build the burn encoder from the real weights (loads all 199 tensors).
-    let enc = CpuEncoder::from_state_dict(RobertaConfig::roberta_base(), blob.weights, &cpu_device())
-        .expect("encoder builds");
+    let enc = spacy_trf::model::RobertaEncoder::from_state_dict(
+        RobertaConfig::roberta_base(),
+        blob.weights,
+        &default_device(),
+    )
+    .expect("encoder builds");
     assert_eq!(enc.config().num_hidden_layers, 12);
     println!("burn encoder loaded");
 
@@ -44,8 +48,8 @@ fn parse_real_en_core_web_trf_blob() {
     let ids = vec![0i64, 20920, 2];
     let out = enc.forward_seq(&ids);
     let data = out.to_data();
-    let vals = data.to_vec::<f32>().expect("f32");
-    let dims = out.shape().dims;
+    let vals = data.try_to_vec::<f32>().expect("f32");
+    let dims = out.dims().to_vec();
     assert_eq!(dims, vec![3, 768]);
     let norm: f32 = (0..768).map(|c| vals[c] * vals[c]).sum::<f32>().sqrt();
     println!("first real-token hidden row L2 norm: {norm:.4}");

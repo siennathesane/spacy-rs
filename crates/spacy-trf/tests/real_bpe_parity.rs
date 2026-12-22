@@ -129,7 +129,7 @@ fn check_blob_doc(tag: &str, blob_bytes: &[u8], adapter: PieceAdapter) {
     let state_zip =
         std::fs::read(fixtures().join(format!("tiny_{tag}_state.zip"))).unwrap();
     let weights = spacy_trf::torchzip::load_state_dict(&state_zip).unwrap();
-    let device = spacy_trf::model::cpu_device();
+    let device = spacy_trf::model::default_device();
     let cfg = RobertaConfig {
         vocab_size: cfg_json["vocab_size"].as_u64().unwrap() as usize,
         embedding_width: cfg_json["embedding_width"].as_u64().unwrap() as usize,
@@ -145,8 +145,8 @@ fn check_blob_doc(tag: &str, blob_bytes: &[u8], adapter: PieceAdapter) {
         hidden_act: Activation::Gelu,
         position_style: PositionStyle::CumsumPadOffset,
     };
-    let enc = spacy_trf::model::CpuEncoder::from_state_dict(cfg, weights, &device).unwrap();
-    let pipe = TransformerPipe::<spacy_trf::model::NdArrayB>::from_parts_with_adapter(
+    let enc = spacy_trf::model::RobertaEncoder::from_state_dict(cfg, weights, &device).unwrap();
+    let pipe = TransformerPipe::from_parts_with_adapter(
         enc,
         PieceEncoder::SentencePiece(spp),
         adapter,
@@ -237,8 +237,8 @@ fn run_encoder_cases(tag: &str, cfg: RobertaConfig, blob_path: &str) {
         emb.shape[0], cfg.vocab_size,
         "{tag}: embedding rows vs vocab_size"
     );
-    let device = spacy_trf::model::cpu_device();
-    let enc = spacy_trf::model::CpuEncoder::from_state_dict(cfg, blob.weights, &device)
+    let device = spacy_trf::model::default_device();
+    let enc = spacy_trf::model::RobertaEncoder::from_state_dict(cfg, blob.weights, &device)
         .unwrap_or_else(|e| panic!("{tag} encoder builds: {e}"));
 
     let cases: serde_json::Value = serde_json::from_str(
@@ -266,11 +266,11 @@ fn run_encoder_cases(tag: &str, cfg: RobertaConfig, blob_path: &str) {
         for (i, r) in rows.iter().enumerate() {
             batch[i * maxlen..i * maxlen + r.len()].copy_from_slice(r);
         }
-        let ids_t = burn::tensor::Tensor::<spacy_trf::model::NdArrayB, 2, burn::tensor::Int>::from_data(
+        let ids_t = burn::tensor::Tensor::<2, burn::tensor::Int>::from_data(
             burn::tensor::TensorData::new(batch, [n, maxlen]),
             &device,
         );
-        let got = enc.forward(&ids_t).to_data().to_vec::<f32>().unwrap();
+        let got = enc.forward(&ids_t).to_data().try_to_vec::<f32>().unwrap();
         let exp: ndarray::Array3<f32> = ndarray_npy::read_npy(
             fixtures().join(format!("{tag}_encoder_{name}_out.npy")),
         )

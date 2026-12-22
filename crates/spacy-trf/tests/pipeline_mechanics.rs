@@ -3,9 +3,8 @@
 //! zero rows for whitespace tokens), and empty/whitespace-only docs.
 
 use spacy_trf::bbpe::ByteBpe;
-use spacy_trf::model::{cpu_device, CpuEncoder, NdArrayB, RobertaConfig};
+use spacy_trf::model::{default_device, RobertaConfig};
 use spacy_trf::pipeline::{strided_windows, TokenInput, TransformerPipe};
-use burn::tensor::{Int, Tensor};
 use std::collections::HashMap;
 
 fn fixtures() -> std::path::PathBuf {
@@ -66,7 +65,8 @@ fn tiny_pipe() -> TransformerPipe {
         hidden_act: spacy_trf::model::Activation::Gelu,
         position_style: spacy_trf::model::PositionStyle::CumsumPadOffset,
     };
-    let encoder = spacy_trf::model::RobertaEncoder::<spacy_trf::model::DefaultBackend>::from_state_dict(cfg, weights, &spacy_trf::model::default_device()).unwrap();
+    let encoder =
+        spacy_trf::model::RobertaEncoder::from_state_dict(cfg, weights, &default_device()).unwrap();
     let vocab: HashMap<String, i64> = serde_json::from_str(
         &std::fs::read_to_string(fixtures().join("roberta_vocab.json")).unwrap(),
     )
@@ -78,7 +78,7 @@ fn tiny_pipe() -> TransformerPipe {
         .filter(|(_, v)| *v < 120)
         .collect();
     let bbpe = ByteBpe::new(small, Vec::new());
-    TransformerPipe::<spacy_trf::model::DefaultBackend>::from_parts(encoder, bbpe, 0, 2, 3, 2, 4, 8)
+    TransformerPipe::from_parts(encoder, bbpe, 0, 2, 3, 2, 4, 8)
 }
 
 fn toks<'a>(ws: &'a [(&'a str, bool)]) -> Vec<TokenInput<'a>> {
@@ -171,12 +171,4 @@ fn overlap_averaging_is_applied_for_multi_window_docs() {
     assert_eq!(out.piece_ids, again.piece_ids);
     assert_eq!(out.last_hidden.as_slice().unwrap(), again.last_hidden.as_slice().unwrap());
     assert!(out.token_vectors.nrows() == 8);
-}
-
-// silence unused warning for NdArrayB import (used in type positions above)
-#[allow(dead_code)]
-type _B = NdArrayB;
-#[allow(dead_code)]
-fn _t(dev: &<NdArrayB as burn::tensor::backend::Backend>::Device) {
-    let _ = Tensor::<NdArrayB, 2, Int>::from_data(burn::tensor::TensorData::new(vec![0f32], [1, 1]), dev);
 }

@@ -191,8 +191,8 @@ fn real_xlmr_forward_parity() {
 fn real_xlmr_encoder_parity() {
     let bytes = std::fs::read(blob_path()).unwrap();
     let blob = parse_trf_blob(&bytes).unwrap();
-    let device = spacy_trf::model::cpu_device();
-    let enc = spacy_trf::model::CpuEncoder::from_state_dict(
+    let device = spacy_trf::model::default_device();
+    let enc = spacy_trf::model::RobertaEncoder::from_state_dict(
         RobertaConfig::xlmr_base(),
         blob.weights,
         &device,
@@ -222,12 +222,12 @@ fn real_xlmr_encoder_parity() {
         for (i, r) in rows.iter().enumerate() {
             ids[i * maxlen..i * maxlen + r.len()].copy_from_slice(r);
         }
-        let ids_t = burn::tensor::Tensor::<spacy_trf::model::NdArrayB, 2, burn::tensor::Int>::from_data(
+        let ids_t = burn::tensor::Tensor::<2, burn::tensor::Int>::from_data(
             burn::tensor::TensorData::new(ids, [n, maxlen]),
             &device,
         );
         let out = enc.forward(&ids_t);
-        let got = out.to_data().to_vec::<f32>().unwrap();
+        let got = out.to_data().try_to_vec::<f32>().unwrap();
         let exp: ndarray::Array3<f32> =
             ndarray_npy::read_npy(fixtures().join(format!("xlmr_encoder_{name}_out.npy"))).unwrap();
         let mut m = 0f32;

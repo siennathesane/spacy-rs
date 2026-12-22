@@ -17,7 +17,7 @@
 //! zero rows for whitespace tokens — feed the tagger/parser/ner tok2vec
 //! listeners exactly like sm/md/lg tok2vec outputs.
 
-use burn::tensor::backend::Backend;
+use burn::prelude::*;
 use ndarray::Array2;
 
 use crate::bbpe::{encode_doc, ByteBpe};
@@ -162,12 +162,13 @@ pub struct DocTrfOutput {
     pub width: usize,
 }
 
-/// The transformer pipe (burn-backed). The backend defaults to
-/// [`crate::model::DefaultBackend`] — `Autodetect<Wgpu>` (Metal on macOS)
-/// with the `wgpu` feature, CPU ndarray otherwise; ndarray builds can pin
-/// `TransformerPipe<NdArrayB>` explicitly.
-pub struct TransformerPipe<B: Backend = crate::model::DefaultBackend> {
-    encoder: RobertaEncoder<B>,
+/// The transformer pipe (burn-backed). Burn 0.22 has no backend generic:
+/// the execution backend is ambient (feature flags on the burn dep) and the
+/// tensors carry the unified [`burn::tensor::Device`]. With the crate's
+/// `wgpu` feature the encoder runs on the wgpu runtime's auto-selected
+/// adapter (Metal on macOS), CPU ndarray otherwise.
+pub struct TransformerPipe {
+    encoder: RobertaEncoder,
     piece_encoder: PieceEncoder,
     adapter: PieceAdapter,
     bos_id: i64,
@@ -178,14 +179,14 @@ pub struct TransformerPipe<B: Backend = crate::model::DefaultBackend> {
     batch_size: usize,
 }
 
-impl<B: Backend> TransformerPipe<B> {
+impl TransformerPipe {
     /// Build from explicit parts (other trf models with different encoders).
     /// Accepts any piece encoder (`ByteBpe`, `SentencePiece`, `WordPiece`,
     /// or an already-wrapped [`PieceEncoder`]); the adapter defaults to
     /// [`PieceAdapter::Identity`].
     #[allow(clippy::too_many_arguments)]
-    pub fn from_parts<B2: Backend>(
-        encoder: RobertaEncoder<B2>,
+    pub fn from_parts(
+        encoder: RobertaEncoder,
         piece_encoder: impl Into<PieceEncoder>,
         bos_id: i64,
         eos_id: i64,
@@ -193,7 +194,7 @@ impl<B: Backend> TransformerPipe<B> {
         stride: usize,
         window: usize,
         batch_size: usize,
-    ) -> TransformerPipe<B2> {
+    ) -> TransformerPipe {
         Self::from_parts_with_adapter(
             encoder,
             piece_encoder.into(),
@@ -211,8 +212,8 @@ impl<B: Backend> TransformerPipe<B> {
     /// `Xlmr` or `Camembert`; the bos/eos/unk ids are pre-adapter, i.e. the
     /// raw spp trainer_spec ids).
     #[allow(clippy::too_many_arguments)]
-    pub fn from_parts_with_adapter<B2: Backend>(
-        encoder: RobertaEncoder<B2>,
+    pub fn from_parts_with_adapter(
+        encoder: RobertaEncoder,
         piece_encoder: PieceEncoder,
         adapter: PieceAdapter,
         bos_id: i64,
@@ -221,7 +222,7 @@ impl<B: Backend> TransformerPipe<B> {
         stride: usize,
         window: usize,
         batch_size: usize,
-    ) -> TransformerPipe<B2> {
+    ) -> TransformerPipe {
         TransformerPipe {
             encoder,
             piece_encoder,
@@ -235,7 +236,58 @@ impl<B: Backend> TransformerPipe<B> {
         }
     }
 
-    pub fn encoder(&self) -> &RobertaEncoder<B> {
+    /// Build from a parsed wheel blob (`blob::parse_trf_blob`) + encoder
+    /// config (from `[components.transformer.model]`; use
+    /// `RobertaConfig::roberta_base()` for en_core_web_trf 3.8.0,
+    /// `RobertaConfig::xlmr_base()` for the XLM-R wheels,
+    /// `RobertaConfig::xlmr_for_da()` for da_core_news_trf 3.8.0,
+    /// `RobertaConfig::camembert_for_sl()` for sl_core_news_trf 3.8.0,
+    /// `RobertaConfig::bert_base_chinese()` for zh_core_web_trf 3.8.0 and
+    /// `RobertaConfig::bert_base_german_cased()` for de_dep_news_trf 3.8.0).
+    pub fn from_blob(
+        blob: crate::blob::TrfBlob,
+        cfg: crate::model::RobertaConfig,
+    ) -> Result<Self> {
+        let device = crate::model::default_device();
+        let encoder = RobertaEncoder::from_state_dict(cfg, blob.weights, &device)?;
+        let (bos_id, eos_id, unk_id) = match &blob.piece_encoder {
+            PieceEncoder::ByteBpe(b) => {
+                let resolve = |piece: &str, what: &str| -> Result<i64> {
+                    b.piece_id(piece)
+                        .ok_or_else(|| Error::BadModel(format!("{what} piece '{piece}' not in vocab")))
+                };
+                (
+                    resolve(&blob.bos_piece, "bos")?,
+                    resolve(&blob.eos_piece, "eos")?,
+                    resolve(&blob.unk_piece, "unk")?,
+                )
+            }
+            // SentencePiece wheels carry the special ids in the proto's
+            // trainer_spec (uk/fr 3.8.0: unk 0, bos 1, eos 2, pad -1).
+            PieceEncoder::SentencePiece(s) => (s.bos_id(), s.eos_id(), s.unk_id()),
+            // WordPiece wheels carry the piece names ([CLS]/[SEP]/[UNK]);
+            // ids resolve via the initial-piece lookup (zh: 101/102/100,
+            // de: 3/4/2).
+            PieceEncoder::WordPiece(w) => (
+                w.get_initial(&blob.bos_piece)?,
+                w.get_initial(&blob.eos_piece)?,
+                w.get_initial(&blob.unk_piece)?,
+            ),
+        };
+        Ok(TransformerPipe {
+            encoder,
+            piece_encoder: blob.piece_encoder,
+            adapter: blob.adapter,
+            bos_id,
+            eos_id,
+            unk_id,
+            stride: blob.stride,
+            window: blob.window,
+            batch_size: blob.batch_size.max(1),
+        })
+    }
+
+    pub fn encoder(&self) -> &RobertaEncoder {
         &self.encoder
     }
 
@@ -338,15 +390,12 @@ impl<B: Backend> TransformerPipe<B> {
                 ids[i * max_len..i * max_len + w.len()].copy_from_slice(w);
             }
             let device = self.encoder.device().clone();
-            let ids_tensor = burn::tensor::Tensor::<
-                B,
-                2,
-                burn::tensor::Int,
-            >::from_data(burn::tensor::TensorData::new(ids, [n, max_len]), &device);
+            let ids_tensor =
+                Tensor::<2, Int>::from_data(TensorData::new(ids, [n, max_len]), &device);
             let out = self.encoder.forward(&ids_tensor); // (n, max_len, width)
             let data = out.to_data();
             let vals: Vec<f32> = data
-                .to_vec::<f32>()
+                .try_to_vec::<f32>()
                 .map_err(|e| Error::Unsupported(format!("encoder output f32: {e:?}")))?;
             for (i, w) in batch.iter().enumerate() {
                 let base = i * max_len * width;
@@ -452,63 +501,6 @@ impl<B: Backend> TransformerPipe<B> {
             last_hidden,
             token_vectors,
             width,
-        })
-    }
-}
-
-/// `from_blob` builds on the default backend: `Autodetect<Wgpu>` with the
-/// `wgpu` feature (the auto-selected adapter — Metal on macOS), CPU ndarray
-/// otherwise. Pinned to the concrete type so call sites resolve without
-/// backend annotations.
-impl TransformerPipe<crate::model::DefaultBackend> {
-    /// Build from a parsed wheel blob (`blob::parse_trf_blob`) + encoder
-    /// config (from `[components.transformer.model]`; use
-    /// `RobertaConfig::roberta_base()` for en_core_web_trf 3.8.0,
-    /// `RobertaConfig::xlmr_base()` for the XLM-R wheels,
-    /// `RobertaConfig::xlmr_for_da()` for da_core_news_trf 3.8.0,
-    /// `RobertaConfig::camembert_for_sl()` for sl_core_news_trf 3.8.0,
-    /// `RobertaConfig::bert_base_chinese()` for zh_core_web_trf 3.8.0 and
-    /// `RobertaConfig::bert_base_german_cased()` for de_dep_news_trf 3.8.0).
-    pub fn from_blob(
-        blob: crate::blob::TrfBlob,
-        cfg: crate::model::RobertaConfig,
-    ) -> Result<Self> {
-        let device = crate::model::default_device();
-        let encoder = RobertaEncoder::from_state_dict(cfg, blob.weights, &device)?;
-        let (bos_id, eos_id, unk_id) = match &blob.piece_encoder {
-            PieceEncoder::ByteBpe(b) => {
-                let resolve = |piece: &str, what: &str| -> Result<i64> {
-                    b.piece_id(piece)
-                        .ok_or_else(|| Error::BadModel(format!("{what} piece '{piece}' not in vocab")))
-                };
-                (
-                    resolve(&blob.bos_piece, "bos")?,
-                    resolve(&blob.eos_piece, "eos")?,
-                    resolve(&blob.unk_piece, "unk")?,
-                )
-            }
-            // SentencePiece wheels carry the special ids in the proto's
-            // trainer_spec (uk/fr 3.8.0: unk 0, bos 1, eos 2, pad -1).
-            PieceEncoder::SentencePiece(s) => (s.bos_id(), s.eos_id(), s.unk_id()),
-            // WordPiece wheels carry the piece names ([CLS]/[SEP]/[UNK]);
-            // ids resolve via the initial-piece lookup (zh: 101/102/100,
-            // de: 3/4/2).
-            PieceEncoder::WordPiece(w) => (
-                w.get_initial(&blob.bos_piece)?,
-                w.get_initial(&blob.eos_piece)?,
-                w.get_initial(&blob.unk_piece)?,
-            ),
-        };
-        Ok(TransformerPipe {
-            encoder,
-            piece_encoder: blob.piece_encoder,
-            adapter: blob.adapter,
-            bos_id,
-            eos_id,
-            unk_id,
-            stride: blob.stride,
-            window: blob.window,
-            batch_size: blob.batch_size.max(1),
         })
     }
 }

@@ -15,9 +15,10 @@ unicode-normalization = { workspace = true }
 
 [features]
 default = ["wgpu"]
-# Gate for the DefaultBackend/DefaultDevice aliases in src/model.rs:
-# on = burn Autodetect<Wgpu> (Metal on macOS, auto-selected adapter);
-# off = CPU ndarray (fast venv-free test builds).
+# Gate for `default_device()`/`DefaultDevice` in src/model.rs:
+# on = wgpu runtime, auto-selected adapter (Metal on macOS);
+# off = CPU ndarray (fast venv-free test builds). Requires the burn dep
+# to have the matching burn feature ("wgpu" / "ndarray") enabled.
 wgpu = []
 
 [dev-dependencies]
