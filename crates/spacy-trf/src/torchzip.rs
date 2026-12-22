@@ -56,10 +56,13 @@ pub fn load_state_dict(zip_bytes: &[u8]) -> Result<Vec<TorchTensor>> {
 
     let mut pkl_name = None;
     for i in 0..archive.len() {
+        // zip 9: name() is fallible (encoding validation); a bad name in a
+        // torch archive is a corrupt-archive condition.
         let name = archive
             .by_index(i)
             .map_err(|e| Error::TorchZip(e.to_string()))?
             .name()
+            .map_err(|e| Error::TorchZip(format!("entry {i} name: {e}")))?
             .to_string();
         if name.ends_with("data.pkl") {
             pkl_name = Some(name);
@@ -93,7 +96,7 @@ fn find_storage_file<R: Read + std::io::Seek>(
     let suffix = format!("data/{key}");
     for i in 0..archive.len() {
         let mut f = archive.by_index(i).map_err(|e| Error::TorchZip(e.to_string()))?;
-        if f.name().ends_with(&suffix) {
+        if f.name().map_err(|e| Error::TorchZip(format!("entry {i} name: {e}")))?.ends_with(&suffix) {
             let mut buf = Vec::with_capacity(f.size() as usize);
             f.read_to_end(&mut buf)?;
             return Ok(buf);
