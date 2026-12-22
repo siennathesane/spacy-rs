@@ -1,0 +1,291 @@
+{
+ "results": {
+  "ca_core_news_trf": {
+   "status": "PASS",
+   "detail": "trf-track batch, ByteBPE (RobertaTransformer.v1): 11/12 texts parity; text [2] errors in Python 3.8.21 itself (same upstream blis bug)"
+  },
+  "da_core_news_trf": {
+   "status": "PASS",
+   "note": "11/12 texts; text[2] crashes Python itself (blis gemm empty-tensor bug), Rust handles it"
+  },
+  "de_dep_news_trf": {
+   "status": "PASS",
+   "detail": "trf-track batch, WordPiece (BertTransformer.v1, bert-base-german-cased, Arange positions): 11/12 texts parity; text [2] errors in Python itself (same upstream blis bug)"
+  },
+  "en_core_web_hftrf": {
+   "status": "UNSUPPORTED",
+   "reason": "spacy-transformers (HF hub) stack, not curated-transformers",
+   "detail": "wheel uses factory 'transformer' (spacy-transformers TransformerModel.v3 + 'hf-pytorch' shim resolving hub name 'roberta-base'), not factory 'curated_transformer': its blob graph has NO piece-encoder node (tokenization is an HF tokenizers payload inside the shim), no with_strided_spans attrs, and the 503MB state dict uses HF transformers key layout - none of which the frozen spacy-trf parse_trf_blob/PieceEncoder stack can decode; Rust load fails with 'unsupported: component factory transformer'"
+  },
+  "en_core_web_lg": {
+   "status": "PASS"
+  },
+  "en_core_web_md": {
+   "status": "PASS"
+  },
+  "en_core_web_sm": {
+   "status": "PASS"
+  },
+  "en_core_web_trf": {
+   "status": "PASS",
+   "detail": "trf-track batch (release build): 11/12 texts parity; text [2] errors in Python 3.8.21 itself (blis gemm shape mismatch (1,0) over the empty trf tensor) - upstream bug"
+  },
+  "es_dep_news_trf": {
+   "status": "PASS",
+   "detail": "trf-track batch, WordPiece (BertTransformer.v1, BETO bert-base-spanish-wwm-cased, Arange positions): 11/12 texts parity; text [2] errors in Python itself (same upstream blis bug); needed a det-general lemmatizer fix (lemmatize_det appends every re.sub result incl. non-matching rules)"
+  },
+  "fr_dep_news_trf": {
+   "status": "PASS",
+   "detail": "trf-track batch, SentencePiece UNIGRAM (CamembertTransformer.v1, camembert_adapter): 11/12 texts parity; text [2] errors in Python itself (same upstream blis bug)"
+  },
+  "ja_core_news_lg": {
+   "status": "EXCLUDED",
+   "reason": "language support excluded (external tokenizer deps)"
+  },
+  "ja_core_news_md": {
+   "status": "EXCLUDED",
+   "reason": "language support excluded (external tokenizer deps)"
+  },
+  "ja_core_news_sm": {
+   "status": "EXCLUDED",
+   "reason": "language support excluded (external tokenizer deps)"
+  },
+  "ja_core_news_trf": {
+   "status": "EXCLUDED",
+   "reason": "language support excluded (external tokenizer deps)"
+  },
+  "ko_core_news_lg": {
+   "status": "EXCLUDED",
+   "reason": "language support excluded (external tokenizer deps)"
+  },
+  "ko_core_news_md": {
+   "status": "EXCLUDED",
+   "reason": "language support excluded (external tokenizer deps)"
+  },
+  "ko_core_news_sm": {
+   "status": "EXCLUDED",
+   "reason": "language support excluded (external tokenizer deps)"
+  },
+  "sl_core_news_trf": {
+   "status": "PASS",
+   "note": "11/12 texts; text[2] crashes Python itself (blis gemm empty-tensor bug), Rust handles it"
+  },
+  "xx_sent_ud_sm": {
+   "status": "PASS"
+  },
+  "zh_core_web_lg": {
+   "status": "EXCLUDED",
+   "reason": "external tokenizer engine: 3.8.0 zh packages ship segmenter='pkuseg' (spacy-pkuseg C extension + bundled weights.npz/features.msgpack); char segmenter port exists but does not match pkuseg output"
+  },
+  "zh_core_web_md": {
+   "status": "EXCLUDED",
+   "reason": "external tokenizer engine: 3.8.0 zh packages ship segmenter='pkuseg' (spacy-pkuseg C extension + bundled weights.npz/features.msgpack); char segmenter port exists but does not match pkuseg output"
+  },
+  "zh_core_web_sm": {
+   "status": "EXCLUDED",
+   "reason": "external tokenizer engine: 3.8.0 zh packages ship segmenter='pkuseg' (spacy-pkuseg C extension + bundled weights.npz/features.msgpack); char segmenter port exists but does not match pkuseg output"
+  },
+  "zh_core_web_trf": {
+   "status": "EXCLUDED",
+   "reason": "external tokenizer engine: segmenter='pkuseg' (same as zh sm/md/lg)",
+   "detail": "3.8.0 zh packages ship segmenter='pkuseg' (spacy-pkuseg C extension + bundled assets/pkuseg_model); Python word-segments where the Rust char segmenter splits latin words into chars (9/12 texts mismatch on tokenization, not on the transformer); the bert-base-chinese WordPiece stack itself decodes and runs end-to-end"
+  },
+  "ca_core_news_lg": {
+   "status": "PASS"
+  },
+  "ca_core_news_md": {
+   "status": "PASS"
+  },
+  "ca_core_news_sm": {
+   "status": "PASS"
+  },
+  "da_core_news_lg": {
+   "status": "PASS"
+  },
+  "da_core_news_md": {
+   "status": "PASS"
+  },
+  "da_core_news_sm": {
+   "status": "PASS"
+  },
+  "de_core_news_lg": {
+   "status": "PASS"
+  },
+  "de_core_news_md": {
+   "status": "PASS"
+  },
+  "de_core_news_sm": {
+   "status": "PASS"
+  },
+  "el_core_news_lg": {
+   "status": "PASS"
+  },
+  "el_core_news_md": {
+   "status": "PASS"
+  },
+  "el_core_news_sm": {
+   "status": "PASS"
+  },
+  "es_core_news_lg": {
+   "status": "PASS"
+  },
+  "es_core_news_md": {
+   "status": "PASS"
+  },
+  "es_core_news_sm": {
+   "status": "PASS"
+  },
+  "fi_core_news_sm": {
+   "status": "PASS"
+  },
+  "fr_core_news_lg": {
+   "status": "PASS"
+  },
+  "fr_core_news_md": {
+   "status": "PASS"
+  },
+  "fr_core_news_sm": {
+   "status": "PASS"
+  },
+  "hr_core_news_sm": {
+   "status": "PASS"
+  },
+  "it_core_news_lg": {
+   "status": "PASS"
+  },
+  "it_core_news_md": {
+   "status": "PASS"
+  },
+  "it_core_news_sm": {
+   "status": "PASS"
+  },
+  "lt_core_news_lg": {
+   "status": "PASS"
+  },
+  "lt_core_news_md": {
+   "status": "PASS"
+  },
+  "lt_core_news_sm": {
+   "status": "PASS"
+  },
+  "mk_core_news_lg": {
+   "status": "PASS"
+  },
+  "mk_core_news_md": {
+   "status": "PASS"
+  },
+  "mk_core_news_sm": {
+   "status": "PASS"
+  },
+  "nb_core_news_lg": {
+   "status": "PASS"
+  },
+  "nb_core_news_md": {
+   "status": "PASS"
+  },
+  "nb_core_news_sm": {
+   "status": "PASS"
+  },
+  "nl_core_news_lg": {
+   "status": "PASS"
+  },
+  "nl_core_news_md": {
+   "status": "PASS"
+  },
+  "nl_core_news_sm": {
+   "status": "PASS"
+  },
+  "pt_core_news_lg": {
+   "status": "PASS"
+  },
+  "pt_core_news_md": {
+   "status": "PASS"
+  },
+  "pt_core_news_sm": {
+   "status": "PASS"
+  },
+  "ro_core_news_lg": {
+   "status": "PASS"
+  },
+  "ro_core_news_md": {
+   "status": "PASS"
+  },
+  "ro_core_news_sm": {
+   "status": "PASS"
+  },
+  "sl_core_news_sm": {
+   "status": "PASS"
+  },
+  "sr_core_news_sm": {
+   "status": "PASS"
+  },
+  "sv_core_news_sm": {
+   "status": "PASS"
+  },
+  "xx_ent_wiki_sm": {
+   "status": "PASS"
+  },
+  "pl_core_news_lg": {
+   "status": "PASS"
+  },
+  "pl_core_news_md": {
+   "status": "PASS"
+  },
+  "pl_core_news_sm": {
+   "status": "PASS"
+  },
+  "fi_core_news_lg": {
+   "status": "PASS"
+  },
+  "fi_core_news_md": {
+   "status": "PASS"
+  },
+  "hr_core_news_lg": {
+   "status": "PASS"
+  },
+  "hr_core_news_md": {
+   "status": "PASS"
+  },
+  "ru_core_news_sm": {
+   "status": "PASS"
+  },
+  "sl_core_news_lg": {
+   "status": "PASS"
+  },
+  "sl_core_news_md": {
+   "status": "PASS"
+  },
+  "sr_core_news_lg": {
+   "status": "PASS"
+  },
+  "sr_core_news_md": {
+   "status": "PASS"
+  },
+  "sv_core_news_lg": {
+   "status": "PASS"
+  },
+  "sv_core_news_md": {
+   "status": "PASS"
+  },
+  "uk_core_news_sm": {
+   "status": "PASS"
+  },
+  "uk_core_news_trf": {
+   "status": "PASS",
+   "version": "3.8.0",
+   "note": "11/12 texts; text[2] crashes Python itself (blis gemm empty-tensor bug), Rust handles it"
+  },
+  "ru_core_news_lg": {
+   "status": "PASS"
+  },
+  "ru_core_news_md": {
+   "status": "PASS"
+  },
+  "uk_core_news_lg": {
+   "status": "PASS"
+  },
+  "uk_core_news_md": {
+   "status": "PASS"
+  }
+ }
+}

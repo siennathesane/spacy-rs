@@ -1,0 +1,333 @@
+{
+ "disable_ner": {
+  "disabled": [
+   "senter",
+   "ner"
+  ],
+  "pipe_names": [
+   "tok2vec",
+   "tagger",
+   "parser",
+   "attribute_ruler",
+   "lemmatizer"
+  ],
+  "docs": [
+   {
+    "ents": [],
+    "tags": [
+     "NNP",
+     "VBZ",
+     "VBG",
+     "IN",
+     "VBG",
+     "NNP",
+     "VBD",
+     "IN",
+     "$",
+     "CD",
+     "CD",
+     ".",
+     "NNP",
+     "NNP",
+     "VBD",
+     "RB",
+     "."
+    ],
+    "pos": [
+     "PROPN",
+     "AUX",
+     "VERB",
+     "ADP",
+     "VERB",
+     "PROPN",
+     "VERB",
+     "ADP",
+     "SYM",
+     "NUM",
+     "NUM",
+     "PUNCT",
+     "PROPN",
+     "PROPN",
+     "VERB",
+     "ADV",
+     "PUNCT"
+    ]
+   },
+   {
+    "ents": [],
+    "tags": [
+     "NNP",
+     "NNP",
+     "VBD",
+     "IN",
+     "NNP",
+     "IN",
+     "NNP",
+     ",",
+     "NNP",
+     "NNP",
+     ",",
+     "CD",
+     "IN",
+     "CD",
+     "NN"
+    ],
+    "pos": [
+     "PROPN",
+     "PROPN",
+     "VERB",
+     "ADP",
+     "PROPN",
+     "ADP",
+     "PROPN",
+     "PUNCT",
+     "PROPN",
+     "PROPN",
+     "PUNCT",
+     "NUM",
+     "ADP",
+     "NUM",
+     "NOUN"
+    ]
+   },
+   {
+    "ents": [],
+    "tags": [
+     "PRP",
+     "MD",
+     "RB",
+     "VB",
+     "PRP",
+     "VBZ",
+     "RB",
+     "NN",
+     "."
+    ],
+    "pos": [
+     "PRON",
+     "AUX",
+     "PART",
+     "VERB",
+     "PRON",
+     "AUX",
+     "PART",
+     "NOUN",
+     "PUNCT"
+    ]
+   }
+  ]
+ },
+ "re_enable_ner": {
+  "disabled": [
+   "senter"
+  ],
+  "docs": [
+   {
+    "ents": [
+     [
+      0,
+      5,
+      "ORG"
+     ],
+     [
+      27,
+      31,
+      "GPE"
+     ],
+     [
+      44,
+      54,
+      "MONEY"
+     ],
+     [
+      56,
+      64,
+      "PERSON"
+     ]
+    ]
+   },
+   {
+    "ents": [
+     [
+      4,
+      9,
+      "PERSON"
+     ],
+     [
+      18,
+      28,
+      "GPE"
+     ],
+     [
+      32,
+      55,
+      "DATE"
+     ],
+     [
+      59,
+      65,
+      "TIME"
+     ]
+    ]
+   },
+   {
+    "ents": []
+   }
+  ]
+ },
+ "disable_tok2vec": {
+  "docs": [
+   {
+    "tags": [
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN"
+    ],
+    "pos": [
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN"
+    ]
+   },
+   {
+    "tags": [
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN"
+    ],
+    "pos": [
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN"
+    ]
+   },
+   {
+    "tags": [
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN",
+     "NN"
+    ],
+    "pos": [
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN",
+     "NOUN"
+    ]
+   }
+  ]
+ },
+ "select_pipes": {
+  "inside_disabled": [
+   "senter",
+   "lemmatizer",
+   "ner"
+  ],
+  "after_disabled": [
+   "senter"
+  ],
+  "doc_inside": {
+   "ents": [],
+   "lemmas": [
+    "",
+    "be",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  }
+ },
+ "select_enable": {
+  "disabled": [
+   "tok2vec",
+   "tagger",
+   "parser",
+   "senter",
+   "attribute_ruler",
+   "lemmatizer"
+  ]
+ },
+ "select_conflict": {
+  "error": "[E992] The function `select_pipes` was called with `enable`=['tagger'] and `disable`=['ner'] but that information is con"
+ },
+ "disable_unknown": {
+  "error": "[E001] No component 'nope' found in pipeline. Available names: ['tok2vec', 'tagger', 'parser', 'senter', 'attribute_rule"
+ },
+ "select_noargs": {
+  "error": "[E991] The function `nlp.select_pipes` should be called with either a `disable` argument to list the names of the pipe c"
+ }
+}

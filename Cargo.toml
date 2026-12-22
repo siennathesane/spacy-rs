@@ -10,10 +10,15 @@ license = "MIT"
 [workspace.dependencies]
 spacy-strings = { path = "crates/spacy-strings" }
 spacy-core = { path = "crates/spacy-core" }
+spacy-el = { path = "crates/spacy-el" }
 spacy-tokenizer = { path = "crates/spacy-tokenizer" }
 spacy-nn = { path = "crates/spacy-nn" }
+spacy-vectors = { path = "crates/spacy-vectors" }
 spacy-syntax = { path = "crates/spacy-syntax" }
 spacy-pipeline = { path = "crates/spacy-pipeline" }
+spacy-matcher = { path = "crates/spacy-matcher" }
+spacy-trf = { path = "crates/spacy-trf" }
+spacy-pymorphy = { path = "crates/spacy-pymorphy" }
 ndarray = "0.16"
 ndarray-npy = "0.9"
 zip = { version = "2", default-features = false, features = ["deflate"] }
@@ -24,6 +29,11 @@ serde_json = "1"
 rmp = "0.8"
 rmp-serde = "1"
 elsa = "1"
+flate2 = "1"
+burn = { version = "0.18", default-features = false, features = ["ndarray"] }
+unicode-general-category = "1"
+unicode-normalization = "0.1"
+rayon = "1"
 
 [profile.release]
 opt-level = 3

@@ -4,80 +4,60 @@ A Rust port of the [spaCy](https://spacy.io/) v3.8.21 inference engine,
 targeting **feature parity** with Python spaCy for running trained
 pipelines: faster inference, same outputs.
 
-Training, backprop, and spaCy's Python plugin registry are not planned by
-design — this is a runtime/inference library. This project is not designed
-to be a replacement for spaCy, or to compete with spaCy in any way, but to
-make spaCy's incredibly powerful models and pipelines available to Rust
-workloads.
-
-Features beyond what spaCy provides are out of scope for this project.
+All rights of spaCy are retained by [Explosion AI](https://explosion.ai/) and
+the licensed contributors.
 
 ## Status
 
-Port is in progress, developed crate-by-crate with differential testing
-against Python spaCy (every ported behavior is validated against fixtures
-generated from the real implementation — see [Development](#development)).
+**76 of 88 catalogued Explosion model families pass the parity matrix**
+(see [docs/MODEL_MATRIX.md](docs/MODEL_MATRIX.md)); the rest are
+policy-excluded or documented below. Every ported behavior is validated by
+differential tests against fixtures generated from the real Python
+implementation — see [Development](#development).
 
-| Crate | Contents | Status |
-|---|---|---|
-| `spacy-strings` | StringStore, murmurhash, reserved symbol table | ported, tested |
-| `spacy-core` | Vocab, Lexeme, Doc/Token/Span, Morphology | ported, tested |
-| `spacy-tokenizer` | tokenizer algorithm, English + generated rule data | ported, tested |
-| `spacy-syntax` | arc-eager parser, NER, tagger state machines, scoring | ported, tested |
-| `spacy-pipeline` | confection config parser, model package loading, pipes, attribute ruler, lemmatizer | ported, tested |
-| `spacy` | CLI (JSON output compatible with `doc.to_json()`) | ported |
-| `spacy-nn` | thinc forward passes, model blob deserialization | **in progress** |
+| Crate | Contents |
+|---|---|
+| `spacy-strings` | StringStore, murmurhash variants, reserved symbol table |
+| `spacy-core` | Vocab, Lexeme, Doc/Token/Span, Morphology, SpanGroups, DocBin, extensions |
+| `spacy-tokenizer` | tokenizer algorithm + generated rule data for 75 languages |
+| `spacy-syntax` | arc-eager parser (greedy + beam), NER, tagger state machines, deprojectivize |
+| `spacy-nn` | thinc forward passes, model blob deserialization (incl. torch.save shims) |
+| `spacy-vectors` | Vectors (default + floret), similarity |
+| `spacy-matcher` | user-facing `Matcher` / `PhraseMatcher` |
+| `spacy-trf` | transformer inference (burn): RoBERTa/XLM-R/BERT encoders, ByteBPE/SentencePiece/WordPiece |
+| `spacy-pymorphy` | pymorphy3 engine (OpenCorpora DAWG) for ru/uk lemmatization |
+| `spacy-el` | EntityLinker knowledge base + pluggable `CandidateSource` (OpenSearch-ready) |
+| `spacy-pipeline` | confection config parser, model package loading, all pipe components |
+| `spacy` | CLI (`doc.to_json()`-compatible JSON, `pipe`, `evaluate`, `explain`) |
 
 ## Model support
 
-- **sm, md, lg** — supported targets. md/lg pull in: beam decoding,
-  static vectors (`include_static_vectors`), and the EditTree lemmatizer.
-- **trf** — planned (maybe), via a pure-Rust transformer implementation
-  (burn) incl. WordPiece/SentencePiece tokenizer parity.
+- **sm, md, lg, trf** — all supported tiers. md/lg pull in static vectors,
+  floret vectors, and beam decoding; trf runs pure-Rust transformer
+  inference (burn) with WordPiece/SentencePiece/ByteBPE parity.
+- **en_core_web_hftrf** — unsupported: ships the spacy-transformers/HF
+  stack (a distinct 503MB state-dict format), documented in the matrix.
+- See [docs/MODEL_MATRIX.md](docs/MODEL_MATRIX.md) for per-model results
+  across 88 catalogued Explosion model families.
 
 ## Language support
 
-Language rule data (tokenizer exceptions, affix regexes, stop words, norms)
-is generated from spaCy's source, so the engine is language-agnostic.
-Current state:
+Rule data for **75 languages** is generated from spaCy's source and
+parity-tested per language (39,946-case tokenizer corpus, zero mismatches);
+Chinese ships a ported native character segmenter.
 
-**Supported**
-- English — complete.
-- All rule-tokenizer languages (Spanish, German, French, Chinese, Russian,
-  etc.) — planned; data generation is automated per language.
-
-**Not supported**
-Languages whose spaCy tokenizers depend on external Python NLP libraries —
-Japanese (SudachiPy), Korean (MeCab), Thai (PyThaiNLP), Vietnamese,
-Khmer, and similar. Use Python spaCy for these.
-
-## Roadmap
-
-1. spacy-nn completion + end-to-end sm parity run
-2. User-facing `Matcher` / `PhraseMatcher` → EntityRuler, SpanRuler
-3. `Doc.spans` → SpanCategorizer, SpanFinder; TextCategorizer
-4. Vectors loading + `StaticVectors` + similarity (md/lg critical path)
-5. Beam decoding (md/lg); non-projective `deprojectivize` (required even
-   for sm — the model emits `label||head-label` encodings that Python
-   strips at annotation time)
-6. Senter, EditTreeLemmatizer, Morphologizer full test coverage
-7. DocBin / Doc serialization, `nlp.pipe` batching (rayon), runtime
-   disable/enable, `nlp.evaluate`, `tokenizer.explain()`
-8. Extension attributes + hook/callback registry
-9. Entity linking (bundled-KB loader first; pluggable candidate-generation
-   backend for external stores such as OpenSearch later)
-10. Per-language rule data + tokenizer parity suites
-11. Transformer (trf) support via burn — maybe
+**Not supported**: languages whose spaCy tokenizers require external
+Python NLP libraries — Japanese (SudachiPy), Korean (MeCab), Thai
+(PyThaiNLP), Vietnamese (pyvi). Use Python spaCy for these.
 
 ## Development
 
-Reference source: vendored as a git submodule at `vendor/spaCy`, pinned to
-tag `release-v3.8.21` (commit `cb8edd439`) — after cloning run
+Reference source: vendored as git submodules (`vendor/spaCy` pinned to
+`release-v3.8.21`, `vendor/spacy-transformers`) — after cloning run
 `git submodule update --init`.
 
 ```sh
-cargo test --workspace          # after spacy-nn lands; otherwise per-crate:
-cargo test -p spacy-tokenizer   # etc.
+cargo test --workspace
 
 # Python ground truth (built FROM the vendored submodule, not PyPI):
 uv venv --python 3.12 .venv
@@ -91,6 +71,7 @@ cargo run -p spacy -- /path/to/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0 "Some t
 
 Fixture generators live in `scratch/<crate>/` (Python scripts run with the
 venv); fixtures are committed under `crates/*/tests/fixtures/`.
+The model parity matrix regenerates via `scratch/matrix/run_matrix.py`.
 
 Error-handling convention: flat hand-rolled `Error` enums per crate —
 no `anyhow`, no `thiserror`, no error trees.
