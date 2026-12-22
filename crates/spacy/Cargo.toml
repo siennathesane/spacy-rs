@@ -12,6 +12,7 @@ spacy-nn = { workspace = true }
 spacy-syntax = { workspace = true }
 spacy-pipeline = { workspace = true }
 serde_json = { workspace = true }
+fancy-regex = { workspace = true }
 clap = { version = "4", features = ["derive"] }
 
 [[bin]]
