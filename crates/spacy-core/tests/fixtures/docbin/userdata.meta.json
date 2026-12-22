@@ -1,0 +1,1244 @@
+{
+ "attrs": [
+  65,
+  67,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  452,
+  453,
+  454
+ ],
+ "version": "0.1",
+ "store_user_data": true,
+ "docs": [
+  {
+   "text": "café naïve — über emoji 🙂 test works.",
+   "tokens": [
+    {
+     "text": "café",
+     "idx": 0,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "café",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 1,
+     "left_edge": 0,
+     "right_edge": 0,
+     "ent_iob": "B",
+     "ent_type": "PERSON",
+     "ent_kb_id": "",
+     "norm": "café",
+     "is_sent_start": true,
+     "whitespace": " "
+    },
+    {
+     "text": "naïve",
+     "idx": 5,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "naïve",
+     "morph": "Number=Sing",
+     "dep": "ROOT",
+     "head": 1,
+     "left_edge": 0,
+     "right_edge": 8,
+     "ent_iob": "I",
+     "ent_type": "PERSON",
+     "ent_kb_id": "",
+     "norm": "naïve",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "—",
+     "idx": 11,
+     "tag": ":",
+     "pos": "PUNCT",
+     "lemma": "—",
+     "morph": "",
+     "dep": "punct",
+     "head": 1,
+     "left_edge": 2,
+     "right_edge": 2,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "-",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "über",
+     "idx": 13,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "über",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 4,
+     "left_edge": 3,
+     "right_edge": 3,
+     "ent_iob": "B",
+     "ent_type": "PERSON",
+     "ent_kb_id": "",
+     "norm": "über",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "emoji",
+     "idx": 18,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "emoji",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 5,
+     "left_edge": 3,
+     "right_edge": 4,
+     "ent_iob": "I",
+     "ent_type": "PERSON",
+     "ent_kb_id": "",
+     "norm": "emoji",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "🙂",
+     "idx": 24,
+     "tag": "NNPS",
+     "pos": "PROPN",
+     "lemma": "🙂",
+     "morph": "Number=Plur",
+     "dep": "compound",
+     "head": 7,
+     "left_edge": 3,
+     "right_edge": 5,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "🙂",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "test",
+     "idx": 26,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "test",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 7,
+     "left_edge": 6,
+     "right_edge": 6,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "test",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "works",
+     "idx": 31,
+     "tag": "NNS",
+     "pos": "NOUN",
+     "lemma": "work",
+     "morph": "Number=Plur",
+     "dep": "appos",
+     "head": 1,
+     "left_edge": 3,
+     "right_edge": 8,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "works",
+     "is_sent_start": false,
+     "whitespace": ""
+    },
+    {
+     "text": ".",
+     "idx": 36,
+     "tag": ".",
+     "pos": "PUNCT",
+     "lemma": ".",
+     "morph": "PunctType=Peri",
+     "dep": "punct",
+     "head": 7,
+     "left_edge": 8,
+     "right_edge": 8,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": ".",
+     "is_sent_start": false,
+     "whitespace": ""
+    }
+   ],
+   "ents": [
+    [
+     0,
+     2,
+     "PERSON"
+    ],
+    [
+     3,
+     5,
+     "PERSON"
+    ]
+   ],
+   "sents": [
+    [
+     0,
+     9
+    ]
+   ],
+   "noun_chunks": [
+    [
+     0,
+     2,
+     "NP"
+    ],
+    [
+     3,
+     8,
+     "NP"
+    ]
+   ],
+   "cats": {},
+   "spans": {},
+   "has_unknown_spaces": false
+  },
+  {
+   "text": "The report covers Q1 revenue, Q2 revenue, and projections for Q3.",
+   "tokens": [
+    {
+     "text": "The",
+     "idx": 0,
+     "tag": "DT",
+     "pos": "DET",
+     "lemma": "the",
+     "morph": "Definite=Def|PronType=Art",
+     "dep": "det",
+     "head": 1,
+     "left_edge": 0,
+     "right_edge": 0,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "the",
+     "is_sent_start": true,
+     "whitespace": " "
+    },
+    {
+     "text": "report",
+     "idx": 4,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "report",
+     "morph": "Number=Sing",
+     "dep": "nsubj",
+     "head": 2,
+     "left_edge": 0,
+     "right_edge": 1,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "report",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "covers",
+     "idx": 11,
+     "tag": "VBZ",
+     "pos": "VERB",
+     "lemma": "cover",
+     "morph": "Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
+     "dep": "ROOT",
+     "head": 2,
+     "left_edge": 0,
+     "right_edge": 13,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "covers",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "Q1",
+     "idx": 18,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "Q1",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 4,
+     "left_edge": 3,
+     "right_edge": 3,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "q1",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "revenue",
+     "idx": 21,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "revenue",
+     "morph": "Number=Sing",
+     "dep": "dobj",
+     "head": 2,
+     "left_edge": 3,
+     "right_edge": 12,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "revenue",
+     "is_sent_start": false,
+     "whitespace": ""
+    },
+    {
+     "text": ",",
+     "idx": 28,
+     "tag": ",",
+     "pos": "PUNCT",
+     "lemma": ",",
+     "morph": "PunctType=Comm",
+     "dep": "punct",
+     "head": 4,
+     "left_edge": 5,
+     "right_edge": 5,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": ",",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "Q2",
+     "idx": 30,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "q2",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 7,
+     "left_edge": 6,
+     "right_edge": 6,
+     "ent_iob": "B",
+     "ent_type": "CARDINAL",
+     "ent_kb_id": "",
+     "norm": "q2",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "revenue",
+     "idx": 33,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "revenue",
+     "morph": "Number=Sing",
+     "dep": "conj",
+     "head": 4,
+     "left_edge": 6,
+     "right_edge": 12,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "revenue",
+     "is_sent_start": false,
+     "whitespace": ""
+    },
+    {
+     "text": ",",
+     "idx": 40,
+     "tag": ",",
+     "pos": "PUNCT",
+     "lemma": ",",
+     "morph": "PunctType=Comm",
+     "dep": "punct",
+     "head": 7,
+     "left_edge": 8,
+     "right_edge": 8,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": ",",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "and",
+     "idx": 42,
+     "tag": "CC",
+     "pos": "CCONJ",
+     "lemma": "and",
+     "morph": "ConjType=Cmp",
+     "dep": "cc",
+     "head": 7,
+     "left_edge": 9,
+     "right_edge": 9,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "and",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "projections",
+     "idx": 46,
+     "tag": "NNS",
+     "pos": "NOUN",
+     "lemma": "projection",
+     "morph": "Number=Plur",
+     "dep": "conj",
+     "head": 7,
+     "left_edge": 10,
+     "right_edge": 12,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "projections",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "for",
+     "idx": 58,
+     "tag": "IN",
+     "pos": "ADP",
+     "lemma": "for",
+     "morph": "",
+     "dep": "prep",
+     "head": 10,
+     "left_edge": 11,
+     "right_edge": 12,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "for",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "Q3",
+     "idx": 62,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "Q3",
+     "morph": "Number=Sing",
+     "dep": "pobj",
+     "head": 11,
+     "left_edge": 12,
+     "right_edge": 12,
+     "ent_iob": "B",
+     "ent_type": "PRODUCT",
+     "ent_kb_id": "",
+     "norm": "q3",
+     "is_sent_start": false,
+     "whitespace": ""
+    },
+    {
+     "text": ".",
+     "idx": 64,
+     "tag": ".",
+     "pos": "PUNCT",
+     "lemma": ".",
+     "morph": "PunctType=Peri",
+     "dep": "punct",
+     "head": 2,
+     "left_edge": 13,
+     "right_edge": 13,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": ".",
+     "is_sent_start": false,
+     "whitespace": ""
+    }
+   ],
+   "ents": [
+    [
+     6,
+     7,
+     "CARDINAL"
+    ],
+    [
+     12,
+     13,
+     "PRODUCT"
+    ]
+   ],
+   "sents": [
+    [
+     0,
+     14
+    ]
+   ],
+   "noun_chunks": [
+    [
+     0,
+     2,
+     "NP"
+    ],
+    [
+     3,
+     5,
+     "NP"
+    ],
+    [
+     6,
+     8,
+     "NP"
+    ],
+    [
+     10,
+     11,
+     "NP"
+    ],
+    [
+     12,
+     13,
+     "NP"
+    ]
+   ],
+   "cats": {},
+   "spans": {},
+   "has_unknown_spaces": false
+  },
+  {
+   "text": "New York City mayor Eric Adams announced new housing proposals yesterday.",
+   "tokens": [
+    {
+     "text": "New",
+     "idx": 0,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "New",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 1,
+     "left_edge": 0,
+     "right_edge": 0,
+     "ent_iob": "B",
+     "ent_type": "GPE",
+     "ent_kb_id": "",
+     "norm": "new",
+     "is_sent_start": true,
+     "whitespace": " "
+    },
+    {
+     "text": "York",
+     "idx": 4,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "York",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 2,
+     "left_edge": 0,
+     "right_edge": 1,
+     "ent_iob": "I",
+     "ent_type": "GPE",
+     "ent_kb_id": "",
+     "norm": "york",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "City",
+     "idx": 9,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "City",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 3,
+     "left_edge": 0,
+     "right_edge": 2,
+     "ent_iob": "I",
+     "ent_type": "GPE",
+     "ent_kb_id": "",
+     "norm": "city",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "mayor",
+     "idx": 14,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "mayor",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 5,
+     "left_edge": 0,
+     "right_edge": 3,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "mayor",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "Eric",
+     "idx": 20,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "Eric",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 5,
+     "left_edge": 4,
+     "right_edge": 4,
+     "ent_iob": "B",
+     "ent_type": "PERSON",
+     "ent_kb_id": "",
+     "norm": "eric",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "Adams",
+     "idx": 25,
+     "tag": "NNP",
+     "pos": "PROPN",
+     "lemma": "Adams",
+     "morph": "Number=Sing",
+     "dep": "nsubj",
+     "head": 6,
+     "left_edge": 0,
+     "right_edge": 5,
+     "ent_iob": "I",
+     "ent_type": "PERSON",
+     "ent_kb_id": "",
+     "norm": "adams",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "announced",
+     "idx": 31,
+     "tag": "VBD",
+     "pos": "VERB",
+     "lemma": "announce",
+     "morph": "Tense=Past|VerbForm=Fin",
+     "dep": "ROOT",
+     "head": 6,
+     "left_edge": 0,
+     "right_edge": 11,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "announced",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "new",
+     "idx": 41,
+     "tag": "JJ",
+     "pos": "ADJ",
+     "lemma": "new",
+     "morph": "Degree=Pos",
+     "dep": "amod",
+     "head": 9,
+     "left_edge": 7,
+     "right_edge": 7,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "new",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "housing",
+     "idx": 45,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "housing",
+     "morph": "Number=Sing",
+     "dep": "compound",
+     "head": 9,
+     "left_edge": 8,
+     "right_edge": 8,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "housing",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "proposals",
+     "idx": 53,
+     "tag": "NNS",
+     "pos": "NOUN",
+     "lemma": "proposal",
+     "morph": "Number=Plur",
+     "dep": "dobj",
+     "head": 6,
+     "left_edge": 7,
+     "right_edge": 9,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "proposals",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "yesterday",
+     "idx": 63,
+     "tag": "NN",
+     "pos": "NOUN",
+     "lemma": "yesterday",
+     "morph": "Number=Sing",
+     "dep": "npadvmod",
+     "head": 6,
+     "left_edge": 10,
+     "right_edge": 10,
+     "ent_iob": "B",
+     "ent_type": "DATE",
+     "ent_kb_id": "",
+     "norm": "yesterday",
+     "is_sent_start": false,
+     "whitespace": ""
+    },
+    {
+     "text": ".",
+     "idx": 72,
+     "tag": ".",
+     "pos": "PUNCT",
+     "lemma": ".",
+     "morph": "PunctType=Peri",
+     "dep": "punct",
+     "head": 6,
+     "left_edge": 11,
+     "right_edge": 11,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": ".",
+     "is_sent_start": false,
+     "whitespace": ""
+    }
+   ],
+   "ents": [
+    [
+     0,
+     3,
+     "GPE"
+    ],
+    [
+     4,
+     6,
+     "PERSON"
+    ],
+    [
+     10,
+     11,
+     "DATE"
+    ]
+   ],
+   "sents": [
+    [
+     0,
+     12
+    ]
+   ],
+   "noun_chunks": [
+    [
+     0,
+     6,
+     "NP"
+    ],
+    [
+     7,
+     10,
+     "NP"
+    ]
+   ],
+   "cats": {},
+   "spans": {},
+   "has_unknown_spaces": false
+  },
+  {
+   "text": "It was the best of times, it was the worst of times.",
+   "tokens": [
+    {
+     "text": "It",
+     "idx": 0,
+     "tag": "PRP",
+     "pos": "PRON",
+     "lemma": "it",
+     "morph": "Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs",
+     "dep": "nsubj",
+     "head": 1,
+     "left_edge": 0,
+     "right_edge": 0,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "it",
+     "is_sent_start": true,
+     "whitespace": " "
+    },
+    {
+     "text": "was",
+     "idx": 3,
+     "tag": "VBD",
+     "pos": "AUX",
+     "lemma": "be",
+     "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin",
+     "dep": "ccomp",
+     "head": 8,
+     "left_edge": 0,
+     "right_edge": 5,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "was",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "the",
+     "idx": 7,
+     "tag": "DT",
+     "pos": "DET",
+     "lemma": "the",
+     "morph": "Definite=Def|PronType=Art",
+     "dep": "det",
+     "head": 3,
+     "left_edge": 2,
+     "right_edge": 2,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "the",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "best",
+     "idx": 11,
+     "tag": "JJS",
+     "pos": "ADJ",
+     "lemma": "good",
+     "morph": "Degree=Sup",
+     "dep": "attr",
+     "head": 1,
+     "left_edge": 2,
+     "right_edge": 5,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "best",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "of",
+     "idx": 16,
+     "tag": "IN",
+     "pos": "ADP",
+     "lemma": "of",
+     "morph": "",
+     "dep": "prep",
+     "head": 3,
+     "left_edge": 4,
+     "right_edge": 5,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "of",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "times",
+     "idx": 19,
+     "tag": "NNS",
+     "pos": "NOUN",
+     "lemma": "time",
+     "morph": "Number=Plur",
+     "dep": "pobj",
+     "head": 4,
+     "left_edge": 5,
+     "right_edge": 5,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "times",
+     "is_sent_start": false,
+     "whitespace": ""
+    },
+    {
+     "text": ",",
+     "idx": 24,
+     "tag": ",",
+     "pos": "PUNCT",
+     "lemma": ",",
+     "morph": "PunctType=Comm",
+     "dep": "punct",
+     "head": 8,
+     "left_edge": 6,
+     "right_edge": 6,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": ",",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "it",
+     "idx": 26,
+     "tag": "PRP",
+     "pos": "PRON",
+     "lemma": "it",
+     "morph": "Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs",
+     "dep": "nsubj",
+     "head": 8,
+     "left_edge": 7,
+     "right_edge": 7,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "it",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "was",
+     "idx": 29,
+     "tag": "VBD",
+     "pos": "AUX",
+     "lemma": "be",
+     "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin",
+     "dep": "ROOT",
+     "head": 8,
+     "left_edge": 0,
+     "right_edge": 13,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "was",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "the",
+     "idx": 33,
+     "tag": "DT",
+     "pos": "DET",
+     "lemma": "the",
+     "morph": "Definite=Def|PronType=Art",
+     "dep": "det",
+     "head": 10,
+     "left_edge": 9,
+     "right_edge": 9,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "the",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "worst",
+     "idx": 37,
+     "tag": "JJS",
+     "pos": "ADJ",
+     "lemma": "bad",
+     "morph": "Degree=Sup",
+     "dep": "attr",
+     "head": 8,
+     "left_edge": 9,
+     "right_edge": 12,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "worst",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "of",
+     "idx": 43,
+     "tag": "IN",
+     "pos": "ADP",
+     "lemma": "of",
+     "morph": "",
+     "dep": "prep",
+     "head": 10,
+     "left_edge": 11,
+     "right_edge": 12,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "of",
+     "is_sent_start": false,
+     "whitespace": " "
+    },
+    {
+     "text": "times",
+     "idx": 46,
+     "tag": "NNS",
+     "pos": "NOUN",
+     "lemma": "time",
+     "morph": "Number=Plur",
+     "dep": "pobj",
+     "head": 11,
+     "left_edge": 12,
+     "right_edge": 12,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": "times",
+     "is_sent_start": false,
+     "whitespace": ""
+    },
+    {
+     "text": ".",
+     "idx": 51,
+     "tag": ".",
+     "pos": "PUNCT",
+     "lemma": ".",
+     "morph": "PunctType=Peri",
+     "dep": "punct",
+     "head": 8,
+     "left_edge": 13,
+     "right_edge": 13,
+     "ent_iob": "O",
+     "ent_type": "",
+     "ent_kb_id": "",
+     "norm": ".",
+     "is_sent_start": false,
+     "whitespace": ""
+    }
+   ],
+   "ents": [],
+   "sents": [
+    [
+     0,
+     14
+    ]
+   ],
+   "noun_chunks": [
+    [
+     0,
+     1,
+     "NP"
+    ],
+    [
+     5,
+     6,
+     "NP"
+    ],
+    [
+     7,
+     8,
+     "NP"
+    ],
+    [
+     12,
+     13,
+     "NP"
+    ]
+   ],
+   "cats": {},
+   "spans": {},
+   "has_unknown_spaces": false
+  }
+ ],
+ "user_data": [
+  [
+   [
+    [
+     "._.",
+     "doc_int",
+     null,
+     null
+    ],
+    10
+   ],
+   [
+    [
+     "._.",
+     "doc_mutable",
+     null,
+     null
+    ],
+    [
+     1,
+     2,
+     0
+    ]
+   ],
+   [
+    [
+     "._.",
+     "tok_str",
+     0,
+     null
+    ],
+    "first-0"
+   ],
+   [
+    [
+     "._.",
+     "span_lab",
+     5,
+     17
+    ],
+    "S"
+   ]
+  ],
+  [
+   [
+    [
+     "._.",
+     "doc_int",
+     null,
+     null
+    ],
+    11
+   ],
+   [
+    [
+     "._.",
+     "doc_mutable",
+     null,
+     null
+    ],
+    [
+     1,
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     "._.",
+     "tok_str",
+     0,
+     null
+    ],
+    "first-1"
+   ],
+   [
+    [
+     "._.",
+     "span_lab",
+     4,
+     20
+    ],
+    "S"
+   ]
+  ],
+  [
+   [
+    [
+     "._.",
+     "doc_int",
+     null,
+     null
+    ],
+    12
+   ],
+   [
+    [
+     "._.",
+     "doc_mutable",
+     null,
+     null
+    ],
+    [
+     1,
+     2,
+     2
+    ]
+   ],
+   [
+    [
+     "._.",
+     "tok_str",
+     0,
+     null
+    ],
+    "first-2"
+   ],
+   [
+    [
+     "._.",
+     "span_lab",
+     4,
+     19
+    ],
+    "S"
+   ]
+  ],
+  [
+   [
+    [
+     "._.",
+     "doc_int",
+     null,
+     null
+    ],
+    13
+   ],
+   [
+    [
+     "._.",
+     "doc_mutable",
+     null,
+     null
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     "._.",
+     "tok_str",
+     0,
+     null
+    ],
+    "first-3"
+   ],
+   [
+    [
+     "._.",
+     "span_lab",
+     3,
+     15
+    ],
+    "S"
+   ]
+  ]
+ ]
+}

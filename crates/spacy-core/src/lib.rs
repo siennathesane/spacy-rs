@@ -6,15 +6,25 @@
 //! Inference-only port: no training state, no backprop.
 
 pub mod doc;
+pub mod extensions;
+pub mod hooks;
 pub mod lex_attrs;
 pub mod lex_attrs_data;
 pub mod morphology;
+pub mod msgpack;
 pub mod py_unicode;
+pub mod serialize;
+pub mod span_group;
+pub mod syntax_iterators;
 pub mod vocab;
 
-pub use doc::{Doc, DocAttr, Ent, Span, Token};
+pub use doc::{Doc, DocAttr, Ent, SimRef, Span, Token};
+pub use extensions::{ExtType, ExtValue, Extension, UserKey};
+pub use hooks::Hooks;
 pub use lex_attrs_data::{BASE_NORMS, EN_NUM_WORDS, EN_ORDINAL_WORDS, EN_STOP_WORDS, TLDS, URL_PATTERN};
 pub use morphology::{Morphology, TagMap};
+pub use serialize::{DocBin, DOCBIN_ALL_ATTRS};
+pub use span_group::{AttrValue, SpanData, SpanGroup, SpanGroups, SpanGroupsValue};
 pub use spacy_strings::{hash_string, get_string_id, HashT, StringStore};
 pub use vocab::{derive_lexeme, Lexeme, LexFlags, Lookups, Vocab};
 
@@ -79,6 +89,11 @@ pub enum Error {
     HeadOutOfBounds { index: usize, value: usize },
     /// spaCy E027/E189 etc.: mismatched array lengths.
     LengthMismatch { expected: usize, got: usize },
+    /// spaCy E1014: DocBin data is not zlib msgpack (`.spacy`) format.
+    DocBinFormat,
+    /// spaCy E150-family: wire-format payload shape violations (doc bytes /
+    /// DocBin containers).
+    BadPayload(String),
     Other(String),
 }
 
@@ -102,6 +117,11 @@ impl std::fmt::Display for Error {
             Error::LengthMismatch { expected, got } => {
                 write!(f, "E027/E189: expected {expected} values, got {got}")
             }
+            Error::DocBinFormat => write!(
+                f,
+                "E1014: Error loading DocBin data. It doesn't look like the data is in DocBin (.spacy) format."
+            ),
+            Error::BadPayload(why) => write!(f, "E150: {why}"),
             Error::Other(why) => write!(f, "{why}"),
         }
     }

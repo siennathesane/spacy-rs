@@ -40,7 +40,7 @@ pub struct Doc {
     pub norms_override: Vec<HashT>,
     /// Cached `"".join(t.text_with_ws)` — identical to the Cython `Doc.text`
     /// property (derived from words + spaces).
-    text: String,
+    pub(crate) text: String,
     /// `TokenC.idx` — character offset of each token in the doc
     /// (`idx[i] = idx[i-1] + len(word[i-1]) + spacy[i-1]`, char lengths).
     pub idx: Vec<usize>,
@@ -55,16 +55,35 @@ pub struct Doc {
     pub heads: Vec<usize>,
     pub deps: Vec<HashT>,
     /// `TokenC.ent_iob`: 0="" (unset), 1="I", 2="O", 3="B".
-    ent_iob: Vec<u8>,
+    pub(crate) ent_iob: Vec<u8>,
     /// `TokenC.ent_type`.
-    ent_type: Vec<HashT>,
+    pub(crate) ent_type: Vec<HashT>,
     /// `TokenC.ent_kb_id`.
-    ent_kb_id: Vec<HashT>,
+    pub(crate) ent_kb_id: Vec<HashT>,
     /// `TokenC.sent_start` tri-state: 1 = sentence start, -1 = explicitly
     /// not a start, 0 = unset (`is_sent_start` → None). Token 0 is set to 1
     /// at construction (doc.pyx push_back / issue #2869).
-    sent_start: Vec<i8>,
-    pub cats: std::collections::HashMap<String, f32>,
+    pub(crate) sent_start: Vec<i8>,
+    pub cats: std::collections::HashMap<String, f64>,
+    /// `doc.spans` — named span groups (`SpanGroups` proxy; insertion
+    /// ordered). Created empty like `doc.pyx`'s `self.spans = SpanGroups(self)`.
+    pub spans: crate::span_group::SpanGroups,
+    /// `TokenC.l_edge` — left edge of each token's subtree. Identity at
+    /// construction (push_back: `t.l_edge = self.length`); recomputed by
+    /// `set_children_from_heads` when a parse is loaded. Read by the noun
+    /// chunk iterators (`word.left_edge.i`) and `token.left_edge`.
+    pub l_edge: Vec<usize>,
+    /// `TokenC.r_edge` — right edge of each token's subtree (same lifecycle).
+    pub r_edge: Vec<usize>,
+    /// `doc.user_data` — per-instance storage of `._` extension attribute
+    /// values, keyed like Python's `("._.", name, start, end)` tuples in an
+    /// insertion-ordered map (doc-level: start=end=None; token: start=i,
+    /// end=None; span: start/end = token range). Other user-data keys are not
+    /// produced by this port.
+    pub user_data: Vec<(crate::extensions::UserKey, crate::extensions::ExtValue)>,
+    /// `doc.user_hooks` (subset consulted by doc.pyx at inference): sents,
+    /// similarity, has_vector, vector, vector_norm.
+    pub hooks: crate::hooks::Hooks,
 }
 
 impl Doc {
@@ -119,6 +138,11 @@ impl Doc {
             ent_kb_id: vec![UNSET; n],
             sent_start: vec![0; n],
             cats: std::collections::HashMap::new(),
+            spans: crate::span_group::SpanGroups::new(),
+            l_edge: (0..n).collect(),
+            r_edge: (0..n).collect(),
+            user_data: Vec::new(),
+            hooks: crate::hooks::Hooks::default(),
         };
         if n > 0 {
             // push_back: "Set token.sent_start to 1 for first token" (#2869)
@@ -141,6 +165,57 @@ impl Doc {
 
     pub fn is_empty(&self) -> bool {
         self.words.is_empty()
+    }
+
+    /// Build a stored span record with char offsets computed like
+    /// `Span(doc, start, end, label=..., kb_id=..., span_id=...)` (span.pyx
+    /// `__cinit__`). Hashes come from the vocab string store.
+    pub fn make_span_data(
+        &self,
+        start: usize,
+        end: usize,
+        label: HashT,
+        kb_id: HashT,
+        id: HashT,
+    ) -> crate::span_group::SpanData {
+        crate::span_group::SpanData {
+            id,
+            label,
+            kb_id,
+            ..crate::span_group::SpanData::from_token_range(self, start, end)
+        }
+    }
+
+    /// `doc.spans[key]` with create-on-access (`SpanGroups.setdefault`): an
+    /// absent key gets an empty group named `key` and is stored (many
+    /// call sites rely on assignment-by-access, e.g. spancat's
+    /// `doc.spans[key] = []` then `append`).
+    pub fn spans_entry(&mut self, key: &str) -> &mut crate::span_group::SpanGroup {
+        self.spans.setdefault(key)
+    }
+
+    /// `doc.spans[key] = spans_or_group` (SpanGroups.__setitem__).
+    pub fn set_span_group(
+        &mut self,
+        key: impl Into<String>,
+        value: crate::span_group::SpanGroupsValue,
+    ) {
+        self.spans.set(key, value);
+    }
+
+    /// `doc.spans.get(key)` — read-only lookup (None when absent).
+    pub fn span_group(&self, key: &str) -> Option<&crate::span_group::SpanGroup> {
+        self.spans.get(key)
+    }
+
+    /// `Doc.to_bytes` "spans" field (`self.spans.to_bytes()`).
+    pub fn spans_to_bytes(&self) -> Vec<u8> {
+        self.spans.to_bytes()
+    }
+
+    /// `Doc.from_bytes` "spans" field.
+    pub fn spans_from_bytes(&mut self, bytes: &[u8]) -> Result<()> {
+        self.spans.from_bytes(bytes)
     }
 
     pub fn token(&self, i: usize) -> Token<'_> {
@@ -176,9 +251,16 @@ impl Doc {
         if self.len() == 0 {
             return true;
         }
-        // docs of length 1 always have sentence boundaries (doc.pyx)
-        if attr == DocAttr::SentStart && self.len() == 1 {
-            return true;
+        // special cases for sentence boundaries (doc.pyx): a user hook
+        // providing `sents` counts as full SENT_START annotation
+        if attr == DocAttr::SentStart {
+            if self.hooks.sents.is_some() {
+                return true;
+            }
+            // docs of length 1 always have sentence boundaries (doc.pyx)
+            if self.len() == 1 {
+                return true;
+            }
         }
         let any_or_all = |values: &[HashT], range_start: usize, require_complete: bool| {
             let slice = &values[range_start.min(values.len())..];
@@ -208,10 +290,14 @@ impl Doc {
     }
 
     /// Port of `Doc.sents`: sentence token ranges. Errors like E030 when
-    /// sentence boundaries are unset.
+    /// sentence boundaries are unset. Consults `hooks.sents` like the
+    /// `user_hooks["sents"]` branch of the property.
     pub fn sents(&self) -> Result<Vec<(usize, usize)>> {
         if !self.has_annotation(DocAttr::SentStart, false) {
             return Err(Error::SentencesUnset);
+        }
+        if let Some(hook) = &self.hooks.sents {
+            return Ok(hook(self));
         }
         let mut out = Vec::new();
         let mut start = 0usize;
@@ -305,10 +391,14 @@ impl Doc {
     /// arrays. `I` without an open entity panics (E093 — corrupted data;
     /// impossible when the only writer is `set_ents`). Spans with empty
     /// labels are dropped (incl. the "B with empty type = blocked" case).
+    /// Each span's `kb_id` is the START token's `ent_kb_id` (doc.pyx
+    /// `Doc.ents` builds `Span(self, start, i, label, kb_id=token.ent_kb_id)`
+    /// with the B-token's value).
     pub fn ents(&self) -> Vec<Ent> {
         let mut output = Vec::new();
         let mut start: isize = -1;
         let mut label: HashT = 0;
+        let mut kb_id: HashT = 0;
         for i in 0..self.len() {
             let iob = self.ent_iob[i];
             if iob == 1 {
@@ -321,22 +411,24 @@ impl Doc {
                         start: start as usize,
                         end: i,
                         label,
-                        kb_id: 0,
+                        kb_id,
                     });
                 }
                 start = -1;
                 label = 0;
+                kb_id = 0;
             } else if iob == 3 {
                 if start != -1 {
                     output.push(Ent {
                         start: start as usize,
                         end: i,
                         label,
-                        kb_id: 0,
+                        kb_id,
                     });
                 }
                 start = i as isize;
                 label = self.ent_type[i];
+                kb_id = self.ent_kb_id[i];
             }
         }
         if start != -1 {
@@ -344,12 +436,19 @@ impl Doc {
                 start: start as usize,
                 end: self.len(),
                 label,
-                kb_id: 0,
+                kb_id,
             });
         }
         // remove empty-label spans
         output.retain(|o| o.label != 0);
         output
+    }
+
+    /// Raw write to `TokenC.ent_kb_id` — the `token.ent_kb_id_ = kb_id`
+    /// assignment path of `EntityLinker.set_annotations` (the pipe computes
+    /// which tokens to touch; `ent_kb_id` values are string hashes).
+    pub fn set_ent_kb_id(&mut self, token: usize, kb_id: HashT) {
+        self.ent_kb_id[token] = kb_id;
     }
 
     /// Raw IOB value (`token.ent_iob`): 0="" 1="I" 2="O" 3="B".
@@ -465,7 +564,21 @@ impl Doc {
                 self.sent_start[l_edge[i]] = 1;
             }
         }
+        // Persist TokenC.l_edge / TokenC.r_edge (used by left_edge/right_edge
+        // accessors and the noun chunk iterators).
+        self.l_edge = l_edge;
+        self.r_edge = r_edge;
         let _ = (l_kids, r_kids);
+    }
+
+    /// `token.left_edge` / `token.right_edge` (token.pyx): `doc[c.l_edge]` /
+    /// `doc[c.r_edge]` — token indices into the doc.
+    pub fn left_edge(&self, i: usize) -> usize {
+        self.l_edge[i]
+    }
+
+    pub fn right_edge(&self, i: usize) -> usize {
+        self.r_edge[i]
     }
 }
 
@@ -732,7 +845,8 @@ impl<'a> Token<'a> {
     }
 }
 
-/// Port of `spacy.tokens.Span` (label only; vectors/underscore not ported).
+/// Port of `spacy.tokens.Span` (label + vector accessors; underscore
+/// extension attributes are not ported).
 pub struct Span<'a> {
     pub doc: &'a Doc,
     pub start: usize,
@@ -823,6 +937,294 @@ impl<'a> Span<'a> {
             end,
             label: UNSET,
         })
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Vectors: port of the vector/similarity accessors from token.pyx,
+// doc.pyx and span.pyx (spaCy v3.8.21). The vocab's vectors table is the
+// ported `spacy_vectors::Vectors`; `vectors.attr` is always ORTH for the
+// default-mode tables we port, so the "attr" used by every guard below is
+// the token/lexeme orth hash (`Token.get_struct_attr(c, ORTH)` == c.lex.orth).
+// The `doc.tensor` fallback branches (token.vector/has_vector return tensor
+// rows when the vocab has no vectors but a tok2vec tensor was computed) are
+// not modeled: the Rust Doc carries no tensor — pipeline tensors live in the
+// spacy-pipeline pipes. The W007 (no vectors) / W008 (no vector for an
+// operand) warnings have no Rust channel; the returned values are identical.
+// Python caches `_vector`/`_vector_norm` on Doc/Span; we recompute (the
+// cached and recomputed values are identical).
+// ---------------------------------------------------------------------------
+
+/// Python's duck-typed `other` argument of the similarity accessors
+/// (`Doc`, `Span`, `Token` or `Lexeme`).
+#[derive(Clone, Copy)]
+pub enum SimRef<'a> {
+    Doc(&'a Doc),
+    Span(&'a Span<'a>),
+    Token(&'a Token<'a>),
+    Lexeme(&'a crate::vocab::Lexeme),
+}
+
+impl<'a> SimRef<'a> {
+    /// The orth hash when `other` is a Token or Lexeme (the single-token
+    /// attr-equality guards only apply to those types).
+    fn single_orth(&self) -> Option<HashT> {
+        match self {
+            SimRef::Doc(_) | SimRef::Span(_) => None,
+            SimRef::Token(t) => Some(t.orth()),
+            SimRef::Lexeme(l) => Some(l.orth),
+        }
+    }
+
+    /// The per-token attr (orth) sequence for Doc/Span others; the
+    /// "equal length + all attrs equal -> 1.0" guard is only applied
+    /// between Doc/Span pairs (`isinstance(other, (Doc, Span))`).
+    fn attr_seq(&self) -> Option<Vec<HashT>> {
+        match self {
+            SimRef::Doc(d) => Some(d.words.clone()),
+            SimRef::Span(s) => Some(s.doc.words[s.start..s.end].to_vec()),
+            SimRef::Token(_) | SimRef::Lexeme(_) => None,
+        }
+    }
+
+    /// `other.vector` — dispatches to the type's own accessor.
+    fn vector(&self, vocab: &crate::vocab::Vocab) -> Vec<f32> {
+        match self {
+            SimRef::Doc(d) => d.vector(),
+            SimRef::Span(s) => s.vector(),
+            SimRef::Token(t) => t.vector(),
+            // Lexeme.vector(vocab) == vocab.get_vector(orth)
+            SimRef::Lexeme(l) => l.vector(vocab),
+        }
+    }
+
+    /// `other.vector_norm` — dispatches to the type's own accessor.
+    fn vector_norm(&self, vocab: &crate::vocab::Vocab) -> f64 {
+        match self {
+            SimRef::Doc(d) => d.vector_norm(),
+            SimRef::Span(s) => s.vector_norm(),
+            SimRef::Token(t) => t.vector_norm(),
+            SimRef::Lexeme(l) => l.vector_norm(vocab),
+        }
+    }
+}
+
+/// `sum(t.vector for t in self) / len(self)` (doc.pyx/span.pyx): per-
+/// component f32 accumulation in token order (numpy adds the f32 arrays
+/// pairwise elementwise) followed by an f32 division by the token count.
+fn mean_token_vector(vocab: &crate::vocab::Vocab, words: &[HashT]) -> Vec<f32> {
+    let width = vocab.vectors_length();
+    let mut acc = vec![0.0f32; width];
+    for &orth in words {
+        for (c, v) in vocab.get_vector(orth).into_iter().enumerate() {
+            acc[c] += v;
+        }
+    }
+    let n = words.len() as f32;
+    for v in acc.iter_mut() {
+        *v /= n;
+    }
+    acc
+}
+
+impl Doc {
+    /// Port of `Doc.vector` (doc.pyx): empty doc or an empty vectors table
+    /// → `zeros((vectors_length,), dtype="f")`; otherwise the mean of the
+    /// token vectors over ALL tokens (tokens without vectors contribute
+    /// zero vectors). The `tensor.mean(axis=0)` branch is not modeled.
+    /// Consults `hooks.vector` first (`user_hooks["vector"]`).
+    pub fn vector(&self) -> Vec<f32> {
+        if let Some(hook) = &self.hooks.vector {
+            return hook(self);
+        }
+        let width = self.vocab.vectors_length();
+        if self.len() == 0 {
+            return vec![0.0; width];
+        }
+        if self.vocab.vectors.as_ref().map_or(0, |v| v.size()) > 0 {
+            return mean_token_vector(&self.vocab, &self.words);
+        }
+        vec![0.0; width]
+    }
+
+    /// Port of `Doc.has_vector` (doc.pyx): any token has a vector when the
+    /// table is non-empty; the `tensor.size` fallback is not modeled.
+    /// Consults `hooks.has_vector` first (`user_hooks["has_vector"]`).
+    pub fn has_vector(&self) -> bool {
+        if let Some(hook) = &self.hooks.has_vector {
+            return hook(self);
+        }
+        if self.vocab.vectors.as_ref().map_or(0, |v| v.size()) > 0 {
+            self.words.iter().any(|&w| self.vocab.has_vector(w))
+        } else {
+            false
+        }
+    }
+
+    /// Port of `Doc.vector_norm` (doc.pyx): `cdef double norm` accumulated
+    /// over `self.vector` as `norm += value * value` — each product rounds
+    /// to f32 first (value is an np.float32) before widening into the f64
+    /// accumulator — then `sqrt` (f64). Unlike Token/Span, which accumulate
+    /// in f32 throughout. Consults `hooks.vector_norm` first
+    /// (`user_hooks["vector_norm"]`).
+    pub fn vector_norm(&self) -> f64 {
+        if let Some(hook) = &self.hooks.vector_norm {
+            return hook(self);
+        }
+        let norm: f64 = self
+            .vector()
+            .iter()
+            .map(|v| f64::from(*v * *v))
+            .sum();
+        if norm != 0.0 {
+            norm.sqrt()
+        } else {
+            0.0
+        }
+    }
+
+    /// Port of `Doc.similarity` (doc.pyx) for a Doc other. Consults
+    /// `hooks.similarity` first (`user_hooks["similarity"]`).
+    pub fn similarity(&self, other: &Doc) -> f64 {
+        if let Some(hook) = &self.hooks.similarity {
+            return hook(self, SimRef::Doc(other));
+        }
+        self.similarity_ref(SimRef::Doc(other))
+    }
+
+    /// Port of `Doc.similarity` (doc.pyx 604-650) for any supported other:
+    /// attr-equality shortcuts first (single-token vs Token/Lexeme; equal
+    /// length with identical attr sequences vs Doc/Span), then the
+    /// `dot / (norm * norm)` cosine with the zero-norm → 0.0 guard.
+    pub fn similarity_ref(&self, other: SimRef<'_>) -> f64 {
+        if self.len() == 1 {
+            if let Some(o) = other.single_orth() {
+                if o == self.words[0] {
+                    return 1.0;
+                }
+            }
+        }
+        if let Some(ys) = other.attr_seq() {
+            if self.words.len() == ys.len() && self.words == ys.as_slice() {
+                return 1.0;
+            }
+        }
+        let my_norm = self.vector_norm();
+        let other_norm = other.vector_norm(&self.vocab);
+        // W007 fires here when vectors.n_keys == 0 (no-op in Rust).
+        if my_norm == 0.0 || other_norm == 0.0 {
+            // W008 fires when either operand has no vector (no-op in Rust).
+            return 0.0;
+        }
+        let other_vec = other.vector(&self.vocab);
+        spacy_vectors::cosine_similarity(&self.vector(), &other_vec, my_norm, other_norm)
+    }
+}
+
+impl Token<'_> {
+    /// Port of `Token.vector` (token.pyx): `vocab.get_vector(orth)` — the
+    /// table row for the token's orth hash, zero vector when OOV.
+    pub fn vector(&self) -> Vec<f32> {
+        self.doc.vocab.get_vector(self.orth())
+    }
+
+    /// Port of `Token.has_vector` (token.pyx): `vocab.has_vector(orth)`.
+    pub fn has_vector(&self) -> bool {
+        self.doc.vocab.has_vector(self.orth())
+    }
+
+    /// Port of `Token.vector_norm` (token.pyx): f32 accumulation of squares
+    /// over the token vector, f32 sqrt (`xp.sqrt(total) if total != 0.`).
+    pub fn vector_norm(&self) -> f64 {
+        crate::vocab::norm_f32(&self.vector())
+    }
+
+    /// Port of `Token.similarity` (token.pyx) for a Token other.
+    pub fn similarity(&self, other: &Token<'_>) -> f64 {
+        self.similarity_ref(SimRef::Token(other))
+    }
+
+    /// Port of `Token.similarity` (token.pyx 208-242) for any supported
+    /// other. NOTE the asymmetry kept from Python: a Token other (or
+    /// Lexeme) with the same attr value short-circuits to 1.0, but a Doc/
+    /// Span other never does (even a single-token Doc) — those go through
+    /// the cosine, which is ≈1.0 but not exactly 1.0.
+    pub fn similarity_ref(&self, other: SimRef<'_>) -> f64 {
+        if let Some(o) = other.single_orth() {
+            if o == self.orth() {
+                return 1.0;
+            }
+        }
+        let my_norm = self.vector_norm();
+        let other_norm = other.vector_norm(&self.doc.vocab);
+        if my_norm == 0.0 || other_norm == 0.0 {
+            return 0.0;
+        }
+        let other_vec = other.vector(&self.doc.vocab);
+        spacy_vectors::cosine_similarity(&self.vector(), &other_vec, my_norm, other_norm)
+    }
+}
+
+impl Span<'_> {
+    /// Port of `Span.vector` (span.pyx): empty span → `zeros(vectors_length)`;
+    /// otherwise the mean of the token vectors. Unlike Doc.vector there is
+    /// no table-size gate here (an empty table just contributes zero
+    /// vectors through the mean).
+    pub fn vector(&self) -> Vec<f32> {
+        let width = self.doc.vocab.vectors_length();
+        if self.len() == 0 {
+            vec![0.0; width]
+        } else {
+            mean_token_vector(&self.doc.vocab, &self.doc.words[self.start..self.end])
+        }
+    }
+
+    /// Port of `Span.has_vector` (span.pyx): any token has a vector when
+    /// the table is non-empty; the `tensor.size` fallback is not modeled.
+    pub fn has_vector(&self) -> bool {
+        if self.doc.vocab.vectors.as_ref().map_or(0, |v| v.size()) > 0 {
+            self.doc.words[self.start..self.end]
+                .iter()
+                .any(|&w| self.doc.vocab.has_vector(w))
+        } else {
+            false
+        }
+    }
+
+    /// Port of `Span.vector_norm` (span.pyx): f32 accumulation of squares,
+    /// f32 sqrt (like Token, unlike Doc's f64 accumulation).
+    pub fn vector_norm(&self) -> f64 {
+        crate::vocab::norm_f32(&self.vector())
+    }
+
+    /// Port of `Span.similarity` (span.pyx) for a Span other.
+    pub fn similarity(&self, other: &Span<'_>) -> f64 {
+        self.similarity_ref(SimRef::Span(other))
+    }
+
+    /// Port of `Span.similarity` (span.pyx 335-381) — identical guard
+    /// structure to `Doc.similarity`.
+    pub fn similarity_ref(&self, other: SimRef<'_>) -> f64 {
+        if self.len() == 1 {
+            if let Some(o) = other.single_orth() {
+                if o == self.doc.words[self.start] {
+                    return 1.0;
+                }
+            }
+        }
+        if let Some(ys) = other.attr_seq() {
+            let xs = &self.doc.words[self.start..self.end];
+            if xs.len() == ys.len() && xs == ys.as_slice() {
+                return 1.0;
+            }
+        }
+        let my_norm = self.vector_norm();
+        let other_norm = other.vector_norm(&self.doc.vocab);
+        if my_norm == 0.0 || other_norm == 0.0 {
+            return 0.0;
+        }
+        let other_vec = other.vector(&self.doc.vocab);
+        spacy_vectors::cosine_similarity(&self.vector(), &other_vec, my_norm, other_norm)
     }
 }
 

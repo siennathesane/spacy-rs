@@ -71,6 +71,16 @@ pub struct Vocab {
     /// Stop words used by the `is_stop` lexeme flag (`string.lower() in
     /// stops`, port of `lex_attrs.is_stop` with the model's stop set).
     pub stop_words: HashSet<String>,
+    /// `Vocab.vectors` (vocab.pyx): None until a vectors table is loaded
+    /// (`vocab.vectors = Vectors(...)` / `Vocab.from_disk`). en_core_web_sm
+    /// ships an empty table; md/lg load 20k-row tables here.
+    pub vectors: Option<Arc<spacy_vectors::Vectors>>,
+    /// `Vocab.get_noun_chunks` (vocab.pyx): the language's `noun_chunks`
+    /// syntax iterator used by `Doc.noun_chunks`; None → E894. Set via
+    /// `syntax_iterators::wire_noun_chunks` (defaults.syntax_iterators
+    /// wiring).
+    pub get_noun_chunks:
+        Option<fn(&crate::doc::Doc) -> crate::Result<Vec<(usize, usize, HashT)>>>,
 }
 
 impl Vocab {
@@ -116,6 +126,46 @@ impl Vocab {
         self.lexemes.insert(orth, Box::new(lx.clone()));
         lx
     }
+
+    /// Replace the vectors table (`vocab.vectors = vectors` / the from_disk
+    /// wiring). NOTE the Python setter also merges `vectors.strings` into the
+    /// StringStore, and `Vocab.from_disk` clears the lexeme cache afterwards
+    /// (`self.length = 0; self._by_orth = PreshMap()`) so lexemes re-derive
+    /// with `lex.id` from the loaded table. Our lexeme cache is append-only,
+    /// so callers must load vectors BEFORE any lexeme derivation (the package
+    /// loader does: strings.json -> vectors -> process).
+    pub fn set_vectors(&mut self, vectors: Option<Arc<spacy_vectors::Vectors>>) {
+        self.vectors = vectors;
+    }
+
+    /// Port of `Vocab.vectors_length` (vocab.pyx): the table's column count
+    /// (`vectors.shape[1]`); 0 when no vectors are loaded.
+    pub fn vectors_length(&self) -> usize {
+        self.vectors.as_ref().map_or(0, |v| v.n_cols())
+    }
+
+    /// Port of `Vocab.has_vector(orth)` (vocab.pyx): looks up the lexeme,
+    /// takes its `vectors.attr` value (always ORTH for the default-mode
+    /// tables we port, i.e. the orth hash itself) and checks
+    /// `key in vectors`.
+    pub fn has_vector(&self, orth: HashT) -> bool {
+        match &self.vectors {
+            Some(v) => v.contains(orth),
+            None => false,
+        }
+    }
+
+    /// Port of `Vocab.get_vector(orth)` (vocab.pyx): the table row for the
+    /// orth hash when the key has a vector, else a zero vector of the table's
+    /// width (`xp.zeros((self.vectors_length,), dtype="f")`).
+    pub fn get_vector(&self, orth: HashT) -> Vec<f32> {
+        match &self.vectors {
+            Some(v) if v.contains(orth) => {
+                v.getitem(orth).unwrap_or_default()
+            }
+            _ => vec![0.0; self.vectors_length()],
+        }
+    }
 }
 
 impl Default for Vocab {
@@ -127,13 +177,16 @@ impl Default for Vocab {
             lookups: Lookups::default(),
             lang: String::new(),
             stop_words: HashSet::new(),
+            vectors: None,
+            get_noun_chunks: None,
         }
     }
 }
 
-/// Port of `spacy.tokens.Lexeme` (the `LexemeC` struct). `rank`/`cluster`
-/// come from the vectors/cluster tables which en_core_web_sm does not ship,
-/// so they are always OOV_RANK/0 at inference.
+/// Port of `spacy.tokens.Lexeme` (the `LexemeC` struct). `rank` comes from
+/// the vectors table (`lex.id = vectors.key2row.get(orth, OOV_RANK)`, set at
+/// lexeme derivation — a lexeme derived before vectors load keeps OOV_RANK,
+/// matching Python); `cluster` has no cluster table at inference → 0.
 #[derive(Debug, Default, Clone)]
 pub struct Lexeme {
     pub orth: HashT,
@@ -158,6 +211,37 @@ impl Lexeme {
             rank: OOV_RANK,
             ..Default::default()
         }
+    }
+
+    /// Port of `Lexeme.vector` (lexeme.pyx): `vocab.get_vector(self.orth)`.
+    /// Python raises E010 when `vectors_length == 0`; here an empty table
+    /// yields an empty vector (callers that need the error check the width).
+    pub fn vector(&self, vocab: &Vocab) -> Vec<f32> {
+        vocab.get_vector(self.orth)
+    }
+
+    /// Port of `Lexeme.has_vector` (lexeme.pyx): `vocab.has_vector(orth)`.
+    pub fn has_vector(&self, vocab: &Vocab) -> bool {
+        vocab.has_vector(self.orth)
+    }
+
+    /// Port of `Lexeme.vector_norm` (lexeme.pyx):
+    /// `numpy.sqrt((vector**2).sum())` — f32 accumulation, f32 sqrt.
+    pub fn vector_norm(&self, vocab: &Vocab) -> f64 {
+        let vector = self.vector(vocab);
+        norm_f32(&vector)
+    }
+}
+
+/// f32-accumulated L2 norm (`(vector**2).sum()` then `xp.sqrt` on a float32
+/// array), returned as f64. Sequential accumulation stands in for numpy's
+/// pairwise `.sum()` (last-ulp differences, ~1e-7 relative).
+pub(crate) fn norm_f32(vector: &[f32]) -> f64 {
+    let total: f32 = vector.iter().map(|v| v * v).sum();
+    if total == 0.0 {
+        0.0
+    } else {
+        f64::from(f32::sqrt(total))
     }
 }
 
@@ -252,11 +336,18 @@ pub fn derive_lexeme(vocab: &Vocab, s: &str, orth: HashT) -> Lexeme {
         prefix: prefix_h,
         suffix: suffix_h,
         // No brown-cluster table in the model → 0 (`lexeme_cluster` lookup
-        // default). No vectors → `lex.id = OOV_RANK` (set below).
+        // default).
         cluster: 0,
         lang: lang_h,
         length,
-        rank: OOV_RANK,
+        // vocab.pyx `_new_lexeme`:
+        //   `lex.id = self.vectors.key2row.get(lex.orth, OOV_RANK)`
+        // (or OOV_RANK directly when the vocab has no vectors table).
+        rank: vocab
+            .vectors
+            .as_ref()
+            .and_then(|v| v.row_for_key(orth))
+            .unwrap_or(OOV_RANK),
         flags,
     }
 }
