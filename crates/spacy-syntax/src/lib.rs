@@ -5,9 +5,11 @@
 //! `spacy/pipeline/{transition_parser,dep_parser,ner,tagger}.pyx`, and the
 //! step-model scoring of `spacy/ml/parser_model.pyx`, spaCy v3.8.21.
 //!
-//! Greedy decoding first (argmax move); beam decoding later. All inference
-//! paths are differentially tested against the real spaCy systems (see
-//! `tests/`).
+//! Greedy decoding (argmax move) and beam decoding (`crate::beam`: thinc
+//! `Beam` + `_beam_utils.BeamBatch`, exposed via
+//! `TransitionParser::parse_beam` / `EntityRecognizer::recognize_beam` and
+//! their `*_with_scores` variants). All inference paths are differentially
+//! tested against the real spaCy systems (see `tests/`).
 //!
 //! # Seams
 //!
@@ -25,6 +27,7 @@
 //!   the string store (production constructors accept an interner closure).
 
 pub mod arc_eager;
+pub mod beam;
 pub mod greedy;
 pub mod model;
 pub mod ner;
@@ -35,6 +38,7 @@ pub mod tagger;
 pub mod transition;
 
 pub use arc_eager::{ArcEager, BREAK, LEFT, MOVE_NAMES, N_MOVES, REDUCE, RIGHT, SHIFT};
+pub use beam::{beam_loop_with_observer, beam_parse_states, Beam};
 pub use greedy::{arg_max_if_valid, greedy_loop};
 pub use model::{activation_for, Activation, ParserModel};
 pub use ner::{BiluMooreNer, BEGIN, IN, LAST, MISSING, MOVE_NAMES as NER_MOVE_NAMES, OUT, UNIT};
@@ -62,6 +66,10 @@ pub enum Error {
     UnknownTransition(String),
     /// A state invariant was violated (out-of-range arc, feature id, ...).
     BadState(String),
+    /// A beam invariant was violated (zero width / class count, a non-done
+    /// beam with no unfinished state, an advance that produced no
+    /// candidates).
+    BadBeam(String),
     /// Parameter shapes disagree.
     ShapeMismatch { expected: Vec<usize>, got: Vec<usize> },
     /// Feature not supported by this port (incl. pending spacy-nn pieces).
@@ -78,6 +86,7 @@ impl std::fmt::Display for Error {
             Error::UnknownLabel(label) => write!(f, "unknown label: {label}"),
             Error::UnknownTransition(name) => write!(f, "unknown transition: {name}"),
             Error::BadState(why) => write!(f, "bad state: {why}"),
+            Error::BadBeam(why) => write!(f, "bad beam: {why}"),
             Error::ShapeMismatch { expected, got } => {
                 write!(f, "shape mismatch: expected {expected:?}, got {got:?}")
             }
