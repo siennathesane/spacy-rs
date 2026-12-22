@@ -1,0 +1,30 @@
+{
+  "ids":[
+    [
+      0,
+      5,
+      17,
+      3,
+      99,
+      2
+    ],
+    [
+      0,
+      42,
+      2,
+      1,
+      1,
+      1
+    ]
+  ],
+  "vocab_size":120,
+  "hidden":16,
+  "intermediate":32,
+  "layers":2,
+  "heads":2,
+  "padding_idx":1,
+  "layer_norm_eps":0.00001,
+  "max_position_embeddings":40,
+  "type_vocab_size":1,
+  "torch_seed":42
+}

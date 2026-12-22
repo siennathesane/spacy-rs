@@ -1,0 +1,20 @@
+{
+  "cases":[
+    {
+      "name":"tiny",
+      "rows":1,
+      "maxlen":14
+    },
+    {
+      "name":"window3",
+      "rows":3,
+      "maxlen":152
+    },
+    {
+      "name":"padded",
+      "rows":3,
+      "maxlen":152
+    }
+  ],
+  "padding_idx":1
+}

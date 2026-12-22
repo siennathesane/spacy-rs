@@ -1,0 +1,10 @@
+{
+  "ids":[
+    [
+      0,
+      20920,
+      2
+    ]
+  ],
+  "out_file":"encoder_tiny_out.npy"
+}

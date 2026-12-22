@@ -1,0 +1,18 @@
+{
+  "python":{
+    "spacy":"3.8.21",
+    "spacy_curated_transformers":"0.3.1",
+    "curated_transformers":"0.1.1",
+    "curated_tokenizers":"0.0.10",
+    "torch":"2.9.1"
+  },
+  "uk_model":{
+    "base":"ukr-models/xlm-roberta-base-uk",
+    "vocab_size_hf":31274,
+    "spp_pieces":31272,
+    "stride":168,
+    "window":216,
+    "batch_size":384,
+    "adapter":"xlmr"
+  }
+}

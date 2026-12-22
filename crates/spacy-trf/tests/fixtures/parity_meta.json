@@ -1,0 +1,18 @@
+{
+ "python": {
+  "spacy": "3.8.21",
+  "spacy_curated_transformers": "0.3.1",
+  "curated_transformers": "0.1.1",
+  "torch": "2.9.1"
+ },
+ "note": "max abs diff achieved recorded in parity_meta.json",
+ "achieved_rust_vs_python_max_abs": {
+  "encoder_last_hidden_real_roberta": 3.147e-05,
+  "pipeline_piece_hidden_real": 1.943e-05,
+  "pipeline_token_vectors_real": 1.943e-05,
+  "tiny_committed_encoder": 4.768e-07,
+  "piece_ids_and_lengths": "exact (asserted)",
+  "bpe_piece_ids": "exact on 50 corpus cases incl. unicode/emoji",
+  "target": 0.01
+ }
+}
