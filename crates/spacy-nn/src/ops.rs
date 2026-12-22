@@ -259,3 +259,104 @@ mod tests {
         assert_eq!(which[1], 0);
     }
 }
+
+/// thinc `NumpyOps.reduce_first` (ops.py + starts_ends): one output row per
+/// sequence — the FIRST row of each. All lengths must be > 0.
+pub fn reduce_first(x: &Array2<f32>, lengths: &[usize]) -> Result<Array2<f32>> {
+    if lengths.is_empty() {
+        return Ok(Array2::zeros((0, x.ncols())));
+    }
+    if lengths.iter().any(|&l| l == 0) {
+        return Err(Error::Unsupported("reduce_first: all sequence lengths must be > 0".into()));
+    }
+    let mut out = Array2::<f32>::zeros((lengths.len(), x.ncols()));
+    let mut start = 0usize;
+    for (i, &l) in lengths.iter().enumerate() {
+        out.row_mut(i).assign(&x.row(start));
+        start += l;
+    }
+    Ok(out)
+}
+
+/// thinc `NumpyOps.reduce_last`: one output row per sequence — the LAST row.
+pub fn reduce_last(x: &Array2<f32>, lengths: &[usize]) -> Result<Array2<f32>> {
+    if lengths.is_empty() {
+        return Ok(Array2::zeros((0, x.ncols())));
+    }
+    if lengths.iter().any(|&l| l == 0) {
+        return Err(Error::Unsupported("reduce_last: all sequence lengths must be > 0".into()));
+    }
+    let mut out = Array2::<f32>::zeros((lengths.len(), x.ncols()));
+    let mut start = 0usize;
+    for (i, &l) in lengths.iter().enumerate() {
+        out.row_mut(i).assign(&x.row(start + l - 1));
+        start += l;
+    }
+    Ok(out)
+}
+
+/// thinc `NumpyOps.reduce_mean` via `cpu_reduce_mean` (cpu_kernels.hh): the
+/// accumulator starts at zero and adds `scale * row` per row with
+/// `scale = (1. / length)` computed IN f32 — i.e. mean via scaled
+/// accumulation, NOT sum-then-divide. Zero-length rows are skipped
+/// (accumulate nothing; row stays zero). B == 0 or O == 0 -> zeros((B, O)).
+pub fn reduce_mean(x: &Array2<f32>, lengths: &[usize]) -> Result<Array2<f32>> {
+    let mut out = Array2::<f32>::zeros((lengths.len(), x.ncols()));
+    let mut start = 0usize;
+    for (i, &l) in lengths.iter().enumerate() {
+        if start + l > x.nrows() {
+            return Err(Error::Unsupported("reduce_mean: lengths must sum up to the number of rows".into()));
+        }
+        if l > 0 {
+            let scale = 1.0f32 / (l as f32);
+            let mut acc = out.row_mut(i);
+            for r in start..start + l {
+                let row = x.row(r);
+                for c in 0..acc.len() {
+                    acc[c] += scale * row[c];
+                }
+            }
+        }
+        start += l;
+    }
+    Ok(out)
+}
+
+/// thinc `NumpyOps.reduce_max` via `cpu_reduce_max` (cpu_kernels.hh): the
+/// first row seeds the max; strictly-greater replaces (first index wins
+/// ties). Zero-length sequences raise (all lengths must be > 0).
+pub fn reduce_max(x: &Array2<f32>, lengths: &[usize]) -> Result<Array2<f32>> {
+    let mut out = Array2::<f32>::zeros((lengths.len(), x.ncols()));
+    let mut start = 0usize;
+    for (i, &l) in lengths.iter().enumerate() {
+        if l == 0 {
+            return Err(Error::Unsupported("reduce_max: all sequence lengths must be > 0".into()));
+        }
+        if start + l > x.nrows() {
+            return Err(Error::Unsupported("reduce_max: lengths must sum up to the number of rows".into()));
+        }
+        {
+            let mut acc = out.row_mut(i);
+            acc.assign(&x.row(start));
+            for r in start + 1..start + l {
+                let row = x.row(r);
+                for c in 0..acc.len() {
+                    if row[c] > acc[c] {
+                        acc[c] = row[c];
+                    }
+                }
+            }
+        }
+        start += l;
+    }
+    Ok(out)
+}
+
+/// thinc `Ops.sigmoid` (not inplace): clip to [-20, 20], then
+/// `1 / (1 + exp(-x))`.
+pub fn sigmoid(x: &Array2<f32>) -> Array2<f32> {
+    x.mapv(|v| {
+        let v = v.clamp(-20.0, 20.0);
+        1.0 / (1.0 + (-v).exp())
+    })
+}

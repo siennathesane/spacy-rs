@@ -9,7 +9,9 @@
 //! - hashing: `thinc/backends/numpy_ops.pyx::MurmurHash3_x86_128_uint64`
 //! - layers: `thinc/layers/{hashembed,maxout,layernorm,linear,softmax,chain,
 //!   concatenate,with_array,expand_window,residual,list2ragged,ragged2list,
-//!   list2array,array_getitem,dropout,noop}.py`
+//!   list2array,array_getitem,dropout,noop}.py` + spaCy's
+//!   `spacy/ml/staticvectors.py::StaticVectors` (include_static_vectors
+//!   branch of `MultiHashEmbed`)
 //! - kernels: `thinc/backends/cpu_kernels.hh::{seq2col,cpu_maxout,
 //!   cpu_gather_add}`, `backends/ops.py::{flatten,unflatten,softmax,affine}`
 //! - spaCy composites: `spacy/ml/models/tok2vec.py`, `spacy/ml/
@@ -21,6 +23,8 @@ pub mod hash;
 pub mod msgpack;
 pub mod ops;
 pub mod precompute;
+
+use std::sync::Arc;
 
 use ndarray::{Array2, Array3};
 use spacy_strings::HashT;
@@ -36,6 +40,7 @@ pub enum Error {
     Io(std::io::Error),
     Msgpack(String),
     Npy(String),
+    Vectors(String),
     Unsupported(String),
     ShapeMismatch { expected: Vec<usize>, got: Vec<usize> },
     BadModel(String),
@@ -47,6 +52,7 @@ impl std::fmt::Display for Error {
             Error::Io(e) => write!(f, "io error: {e}"),
             Error::Msgpack(e) => write!(f, "msgpack error: {e}"),
             Error::Npy(e) => write!(f, "npy error: {e}"),
+            Error::Vectors(e) => write!(f, "vectors error: {e}"),
             Error::Unsupported(what) => write!(f, "unsupported: {what}"),
             Error::ShapeMismatch { expected, got } => {
                 write!(f, "shape mismatch: expected {expected:?}, got {got:?}")
@@ -61,6 +67,12 @@ impl std::error::Error for Error {}
 impl From<std::io::Error> for Error {
     fn from(e: std::io::Error) -> Self {
         Error::Io(e)
+    }
+}
+
+impl From<spacy_vectors::Error> for Error {
+    fn from(e: spacy_vectors::Error) -> Self {
+        Error::Vectors(e.to_string())
     }
 }
 
@@ -138,6 +150,9 @@ pub enum Input {
     /// Legacy: per-document lists of feature row-ids (single column).
     /// Equivalent to `ListInts2` with n_cols = 1.
     Ids(Vec<Vec<HashT>>),
+    /// A 2-tuple input (thinc passes tuples through layers like
+    /// `with_getitem`; spaCy's spancat model takes `(docs, spans)`).
+    Tuple(Box<Input>, Box<Input>),
 }
 
 impl Input {
@@ -153,6 +168,7 @@ impl Input {
             Input::List2(xs) => xs.iter().map(|x| x.nrows()).sum(),
             Input::ListInts2(xs) => xs.iter().map(|x| x.n_rows()).sum(),
             Input::Ids(xs) => xs.iter().map(|x| x.len()).sum(),
+            Input::Tuple(a, b) => a.n_rows() + b.n_rows(),
         }
     }
 
@@ -278,6 +294,64 @@ pub enum Layer {
         tok2vec: Box<Layer>,
         lower: Box<PrecomputableAffine>,
         upper: Option<Box<Layer>>,
+    },
+    /// spaCy `StaticVectors` (`spacy/ml/staticvectors.py`, the
+    /// include_static_vectors branch of MultiHashEmbed): gather the
+    /// vocab vectors rows for the input key ids (ORTH hashes) and project
+    /// them with the learned W (nO, nM), nM = vectors width. The serialized
+    /// model blob only carries W (nO, nM) + dims — exactly like spaCy, the
+    /// vectors table is RUNTIME state (`docs[0].vocab.vectors`), injected
+    /// via `Layer::set_static_vectors` together with the index of the
+    /// input column holding the ORTH ids (spaCy reads
+    /// `doc.to_array(key_attr)` from the Doc objects; the Rust seam packs
+    /// them as an extra column of the per-doc feature matrices).
+    StaticVectors {
+        w: Array2<f32>, // param "W": (nO, nM)
+        nO: usize,
+        nM: usize,
+        vectors: Option<Arc<spacy_vectors::Vectors>>,
+        orth_column: Option<usize>,
+    },
+    /// thinc `Logistic.v1` ("logistic"; deprecated alias of
+    /// sigmoid_activation): elementwise `sigmoid(clip(X, -20, 20))`.
+    /// The output layer of spaCy's `spacy.LinearLogistic.v1` scorer
+    /// (spancat / span_finder).
+    Logistic,
+    /// thinc pooling layers (`reduce_first/reduce_last/reduce_mean/
+    /// reduce_max`): Ragged (T, C) -> Floats2d (B, C), one row per sequence.
+    /// ReduceMean accumulates `row * (1/len)` (scaled accumulation, f32);
+    /// ReduceMax seeds with the first row (strictly-greater replaces).
+    ReduceFirst,
+    ReduceLast,
+    ReduceMean,
+    ReduceMax,
+    /// thinc `with_getitem(idx, layer)`: apply `inner` to the idx-th element
+    /// of a tuple input and replace it (spancat root: idx 0 = the docs).
+    WithGetItem { idx: usize, inner: Box<Layer> },
+    /// spaCy `extract_spans` (`spacy/ml/extract_spans.py`): input is a tuple
+    /// (Ragged source (T, C) + lengths, Ragged-int (start, end) table +
+    /// per-doc counts); output is a Ragged of the gathered rows with
+    /// per-SPAN lengths. Doc-relative starts are offset by the source
+    /// lengths. The all-empty case mirrors the Python: data stays
+    /// zeros_like(source data) with zero lengths per doc.
+    ExtractSpans,
+    /// spaCy span_finder `flattener()` — node name "Flattener":
+    /// List[Floats2d] -> Floats2d (row concatenation).
+    Flattener,
+    /// thinc `tuplify` ("tuple(a, b)"): run each child on the same input and
+    /// join the outputs into a tuple. spaCy's `spacy.EntityLinker.v2` graph
+    /// roots its chain with `tuple(chain(tok2vec, list2ragged), span_maker)`.
+    /// Two children only (the only shape spaCy composes); the runtime input
+    /// is normally pre-shaped by the caller (see SpanMaker).
+    Tuple(Vec<Layer>),
+    /// spaCy `span_maker` (ml/models/entity_linker.py, attrs n_sents):
+    /// derives the per-entity (start, end) token table from doc.ents +
+    /// doc.sents. Reads Doc objects, so `forward` here is always an error —
+    /// the pipeline seam precomputes the table and normalizes the loaded
+    /// graph to the spancat `(docs, spans)` tuple shape, where this node is
+    /// replaced by the tok2vec half under a `with_getitem(0, ...)`.
+    SpanMaker {
+        n_sents: usize,
     },
 }
 
@@ -476,7 +550,83 @@ impl Layer {
                 }
                 Ok(cur)
             }
+            Layer::StaticVectors {
+                w,
+                nO,
+                vectors,
+                orth_column,
+                ..
+            } => {
+                let vectors = vectors.as_ref().ok_or_else(|| {
+                    Error::Unsupported(
+                        "static_vectors layer has no vectors table; hydrate with \
+                         Layer::set_static_vectors (spaCy reads docs[0].vocab.vectors \
+                         at forward time)"
+                            .into(),
+                    )
+                })?;
+                let orth_column = orth_column.ok_or_else(|| {
+                    Error::Unsupported(
+                        "static_vectors layer has no orth_column set; hydrate with \
+                         Layer::set_static_vectors"
+                            .into(),
+                    )
+                })?;
+                match input {
+                    // Per-doc feature matrices (the List[Doc] stand-in):
+                    // flatten each doc's key ids, output one Ragged with the
+                    // per-doc lengths (`Ragged(vectors_data, [len(doc)])`).
+                    Input::ListInts2(docs) => {
+                        let lengths: Vec<usize> = docs.iter().map(|d| d.n_rows()).collect();
+                        let mut ids = Vec::with_capacity(lengths.iter().sum());
+                        for doc in docs {
+                            ids.extend(doc.column(orth_column));
+                        }
+                        static_vectors_forward(w, *nO, vectors, &ids, &lengths)
+                    }
+                    Input::Ints2(x) => {
+                        let ids = x.column(orth_column);
+                        let lengths = vec![x.n_rows()];
+                        static_vectors_forward(w, *nO, vectors, &ids, &lengths)
+                    }
+                    Input::Ints1(ids) => {
+                        let lengths = vec![ids.len()];
+                        static_vectors_forward(w, *nO, vectors, ids, &lengths)
+                    }
+                    _ => Err(Error::Unsupported(
+                        "static_vectors expects ListInts2/Ints2/Ints1 key ids".into(),
+                    )),
+                }
+            }
             Layer::Concat(layers) => {
+                // Per-doc int-matrix input (the List[Doc] stand-in, used by
+                // the MultiHashEmbed include_static_vectors graph whose
+                // concatenate gets List[Doc]): flatten each child's per-token
+                // output, hstack, and report the input's per-doc lengths
+                // (thinc concatenate._list_forward unflattens by the input
+                // lengths).
+                if matches!(input, Input::ListInts2(_) | Input::Ids(_)) {
+                    let docs = input.as_list_ints2()?;
+                    let lens: Vec<usize> = docs.iter().map(|d| d.n_rows()).collect();
+                    let mut flats: Vec<Array2<f32>> = Vec::with_capacity(layers.len());
+                    for layer in layers {
+                        match layer.forward(input)? {
+                            Input::List2(out) => flats.push(ops::concat_rows(&out)),
+                            Input::Ragged { data, .. } => flats.push(data),
+                            other => {
+                                return Err(Error::Unsupported(format!(
+                                    "concatenate child produced {} rows for ListInts2 input",
+                                    other.n_rows()
+                                )))
+                            }
+                        }
+                    }
+                    let stacked = hstack(&flats);
+                    return Ok(Input::Ragged {
+                        data: stacked,
+                        lengths: lens,
+                    });
+                }
                 match input {
                     Input::List2(docs) => {
                         // thinc concatenate._list_forward: flatten each child's
@@ -499,9 +649,16 @@ impl Layer {
                     }
                     Input::Ragged { lengths, .. } => {
                         let mut datas = Vec::with_capacity(layers.len());
+                        let mut all_dense = true;
                         for layer in layers {
                             match layer.forward(input)? {
-                                Input::Ragged { data, .. } => datas.push(data),
+                                Input::Ragged { data, .. } => {
+                                    all_dense = false;
+                                    datas.push(data)
+                                }
+                                // pooling children (reduce_*) reduce the
+                                // ragged rows to one row per sequence
+                                Input::Array2(out) => datas.push(out),
                                 other => {
                                     return Err(Error::Unsupported(format!(
                                         "concatenate child produced {} rows for Ragged input",
@@ -510,10 +667,16 @@ impl Layer {
                                 }
                             }
                         }
-                        Ok(Input::Ragged {
-                            data: hstack(&datas),
-                            lengths: lengths.clone(),
-                        })
+                        if all_dense {
+                            // fully reduced (spancat mean_max_reducer): the
+                            // sequence structure is consumed -> Floats2d
+                            Ok(Input::Array2(hstack(&datas)))
+                        } else {
+                            Ok(Input::Ragged {
+                                data: hstack(&datas),
+                                lengths: lengths.clone(),
+                            })
+                        }
                     }
                     _ => {
                         // Array/int inputs: children receive the same input,
@@ -643,6 +806,147 @@ impl Layer {
                  PrecomputableAffine::hidden_for_states() + the upper Linear layer"
                     .into(),
             )),
+            Layer::Logistic => {
+                let x = expect_array2(input, "logistic")?;
+                Ok(Input::Array2(ops::sigmoid(x)))
+            }
+            Layer::ReduceFirst => match input {
+                Input::Ragged { data, lengths } => {
+                    Ok(Input::Array2(ops::reduce_first(data, lengths)?))
+                }
+                _ => Err(Error::Unsupported("reduce_first expects Ragged".into())),
+            },
+            Layer::ReduceLast => match input {
+                Input::Ragged { data, lengths } => {
+                    Ok(Input::Array2(ops::reduce_last(data, lengths)?))
+                }
+                _ => Err(Error::Unsupported("reduce_last expects Ragged".into())),
+            },
+            Layer::ReduceMean => match input {
+                Input::Ragged { data, lengths } => {
+                    Ok(Input::Array2(ops::reduce_mean(data, lengths)?))
+                }
+                _ => Err(Error::Unsupported("reduce_mean expects Ragged".into())),
+            },
+            Layer::ReduceMax => match input {
+                Input::Ragged { data, lengths } => {
+                    Ok(Input::Array2(ops::reduce_max(data, lengths)?))
+                }
+                _ => Err(Error::Unsupported("reduce_max expects Ragged".into())),
+            },
+            Layer::WithGetItem { idx, inner } => match input {
+                Input::Tuple(a, b) => {
+                    if *idx == 0 {
+                        let ya = inner.forward(a)?;
+                        Ok(Input::Tuple(Box::new(ya), b.clone()))
+                    } else {
+                        let yb = inner.forward(b)?;
+                        Ok(Input::Tuple(a.clone(), Box::new(yb)))
+                    }
+                }
+                _ => Err(Error::Unsupported(
+                    "with_getitem expects a Tuple input".into(),
+                )),
+            },
+            Layer::ExtractSpans => {
+                let (x, spans) = match input {
+                    Input::Tuple(a, b) => (a.as_ref(), b.as_ref()),
+                    _ => {
+                        return Err(Error::Unsupported(
+                            "extract_spans expects a (Ragged, RaggedInts) tuple".into(),
+                        ))
+                    }
+                };
+                let (x_data, x_lengths) = match x {
+                    Input::Ragged { data, lengths } => (data, lengths),
+                    _ => {
+                        return Err(Error::Unsupported(
+                            "extract_spans source must be Ragged".into(),
+                        ))
+                    }
+                };
+                let (spans_data, spans_lengths) = match spans {
+                    Input::RaggedInts { data, lengths } => (data, lengths),
+                    _ => {
+                        return Err(Error::Unsupported(
+                            "extract_spans spans must be RaggedInts".into(),
+                        ))
+                    }
+                };
+                let width = x_data.ncols();
+                let n_spans: usize = spans_lengths.iter().sum();
+                if n_spans == 0 {
+                    // spaCy: Y = Ragged(zeros(X.dataXd.shape), zeros(len(X.lengths)))
+                    return Ok(Input::Ragged {
+                        data: Array2::<f32>::zeros(x_data.dim()),
+                        lengths: vec![0usize; x_lengths.len()],
+                    });
+                }
+                // Y.data = X.dataXd[indices] — one ROW PER GATHERED TOKEN
+                // (len(indices) = sum of per-span token counts);
+                // Y.lengths = per-SPAN token counts (end - start).
+                let total_span_tokens: usize = (0..spans_data.n_rows())
+                    .map(|s| spans_data.get(s, 1) as usize - spans_data.get(s, 0) as usize)
+                    .sum();
+                let mut out = Array2::<f32>::zeros((total_span_tokens, width));
+                let mut out_row = 0usize;
+                let mut offset = 0usize;
+                let mut span_i = 0usize;
+                for (i, &doc_len) in x_lengths.iter().enumerate() {
+                    for _ in 0..spans_lengths.get(i).copied().unwrap_or(0) {
+                        let start = spans_data.get(span_i, 0) as usize;
+                        let end = spans_data.get(span_i, 1) as usize;
+                        span_i += 1;
+                        for t in start..end {
+                            if offset + t >= x_data.nrows() {
+                                return Err(Error::Unsupported(format!(
+                                    "extract_spans: span index {} out of range ({} rows)",
+                                    offset + t,
+                                    x_data.nrows()
+                                )));
+                            }
+                            out.row_mut(out_row).assign(&x_data.row(offset + t));
+                            out_row += 1;
+                        }
+                    }
+                    offset += doc_len;
+                }
+                let lengths: Vec<usize> = (0..n_spans)
+                    .map(|s| spans_data.get(s, 1) as usize - spans_data.get(s, 0) as usize)
+                    .collect();
+                Ok(Input::Ragged { data: out, lengths })
+            }
+            Layer::Flattener => match input {
+                Input::List2(xs) => Ok(Input::Array2(ops::concat_rows(xs))),
+                Input::Ragged { data, .. } => Ok(Input::Array2(data.clone())),
+                _ => Err(Error::Unsupported(
+                    "Flattener expects List2/Ragged".into(),
+                )),
+            },
+            Layer::Tuple(children) => {
+                // thinc tuplify: each child sees the same input; outputs join
+                // into a tuple. spaCy composes exactly two (the EntityLinker
+                // tok2vec chain + span_maker); for that shape the caller
+                // feeds a 2-tuple whose first element the tok2vec half
+                // consumes and whose second element replaces the span_maker
+                // output (span_maker reads Doc objects — see SpanMaker).
+                if children.len() == 2 {
+                    let ya = children[0].forward(input)?;
+                    let yb = children[1].forward(input)?;
+                    Ok(Input::Tuple(Box::new(ya), Box::new(yb)))
+                } else {
+                    Err(Error::Unsupported(format!(
+                        "tuplify with {} children is not supported (spaCy composes two)",
+                        children.len()
+                    )))
+                }
+            }
+            Layer::SpanMaker { .. } => Err(Error::Unsupported(
+                "span_maker needs doc.ents/doc.sents; the pipeline seam precomputes its \
+                 (start, end) table and normalizes the graph to the spancat (docs, spans) \
+                 tuple shape before running it"
+                    .into(),
+            )),
         }
     }
 
@@ -656,6 +960,67 @@ impl Layer {
                 upper,
             } => Some((tok2vec, lower, upper.as_deref())),
             _ => None,
+        }
+    }
+
+    /// True when the graph contains a `static_vectors` node (i.e. the
+    /// include_static_vectors embedding). Callers must append the ORTH ids
+    /// as an extra column of the per-doc feature matrices and hydrate the
+    /// table via `set_static_vectors`.
+    pub fn has_static_vectors(&self) -> bool {
+        match self {
+            Layer::StaticVectors { .. } => true,
+            Layer::Chain(xs) | Layer::Concat(xs) => xs.iter().any(Layer::has_static_vectors),
+            Layer::WithArray { inner, .. } | Layer::Residual(inner) => {
+                inner.has_static_vectors()
+            }
+            Layer::WithGetItem { inner, .. } => inner.has_static_vectors(),
+            Layer::Tuple(xs) => xs.iter().any(Layer::has_static_vectors),
+            Layer::ParserModel { tok2vec, .. } => tok2vec.has_static_vectors(),
+            _ => false,
+        }
+    }
+
+    /// Inject the runtime vectors table and the input column index holding
+    /// the key ids (ORTH) into every `static_vectors` node. spaCy passes the
+    /// Doc objects into the layer and reads `doc.to_array(key_attr)` there;
+    /// here the ids travel as an extra feature column (append ORTH last so
+    /// the HashEmbed column indices of the sibling embed branch are
+    /// unaffected), so `orth_column` is typically `n_cols - 1`.
+    pub fn set_static_vectors(
+        &mut self,
+        vectors: Arc<spacy_vectors::Vectors>,
+        orth_column: usize,
+    ) {
+        match self {
+            Layer::StaticVectors {
+                vectors: slot,
+                orth_column: col,
+                ..
+            } => {
+                *slot = Some(vectors);
+                *col = Some(orth_column);
+            }
+            Layer::Chain(xs) | Layer::Concat(xs) => {
+                for x in xs {
+                    x.set_static_vectors(vectors.clone(), orth_column);
+                }
+            }
+            Layer::WithArray { inner, .. } | Layer::Residual(inner) => {
+                inner.set_static_vectors(vectors, orth_column)
+            }
+            Layer::WithGetItem { inner, .. } => {
+                inner.set_static_vectors(vectors, orth_column)
+            }
+            Layer::Tuple(xs) => {
+                for x in xs {
+                    x.set_static_vectors(vectors.clone(), orth_column);
+                }
+            }
+            Layer::ParserModel { tok2vec, .. } => {
+                tok2vec.set_static_vectors(vectors, orth_column)
+            }
+            _ => {}
         }
     }
 
@@ -751,4 +1116,67 @@ fn unflatten_ints(x: &Ints2, lengths: &[usize], pad: usize) -> Result<Vec<Ints2>
         start += l;
     }
     Ok(out)
+}
+
+/// spaCy `StaticVectors.forward` (`spacy/ml/staticvectors.py`):
+///   rows = vocab.vectors.find(keys=keys)         # -1 for OOV keys
+///   V = vocab.vectors.data[rows]                 # numpy wraps -1 -> last row
+///   vectors_data = gemm(V, W, trans2=True)       # V @ W^T
+///   vectors_data[rows < 0] = 0                   # OOV -> zero vector
+///   output = Ragged(vectors_data, [len(doc) for doc in docs])
+/// Missing keys are gathered as zeros (equivalent pre-gemm) and the output
+/// rows are zeroed afterwards exactly like the Python, so the result matches
+/// bit-for-bit (an all-zero input row times W could produce -0.0 cells).
+/// The `token_count == 0` shortcut returns an empty (0, nO) Ragged with an
+/// empty lengths array, mirroring `_handle_empty`.
+fn static_vectors_forward(
+    w: &Array2<f32>,
+    n_o: usize,
+    vectors: &spacy_vectors::Vectors,
+    ids: &[u64],
+    lengths: &[usize],
+) -> Result<Input> {
+    if ids.is_empty() {
+        return Ok(Input::Ragged {
+            data: Array2::<f32>::zeros((0, n_o)),
+            lengths: Vec::new(),
+        });
+    }
+    // Python's StaticVectors.forward branches on vectors.mode (staticvectors.py):
+    // floret tables ship an EMPTY key2row, so `find` would miss every key and
+    // zero every output row — floret takes the get_batch char-ngram-mean path
+    // with NO negative-row zero-mask (every key composes a row).
+    if vectors.mode == spacy_vectors::Mode::Floret {
+        let v = vectors.get_batch(ids)?;
+        let out = affine(&v, w, &[]);
+        return Ok(Input::Ragged {
+            data: out,
+            lengths: lengths.to_vec(),
+        });
+    }
+    let rows = vectors.find_keys(ids);
+    let n_m = w.ncols();
+    let mut v = Array2::<f32>::zeros((ids.len(), n_m));
+    for (i, &r) in rows.iter().enumerate() {
+        if r >= 0 {
+            let row = r as usize;
+            if row >= vectors.n_rows() {
+                return Err(Error::BadModel(format!(
+                    "static vectors row {row} out of range ({} rows)",
+                    vectors.n_rows()
+                )));
+            }
+            v.row_mut(i).assign(&vectors.data.row(row));
+        }
+    }
+    let mut out = affine(&v, w, &[]);
+    for (i, &r) in rows.iter().enumerate() {
+        if r < 0 {
+            out.row_mut(i).fill(0.0);
+        }
+    }
+    Ok(Input::Ragged {
+        data: out,
+        lengths: lengths.to_vec(),
+    })
 }

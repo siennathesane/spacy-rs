@@ -459,10 +459,39 @@ fn build_queue(
     let name = info.name.as_str();
     let rest = &queue[1..];
 
+    // thinc `tuplify` ("tuple(" + ", ".join(child names) + ")"): run every
+    // child on the same input and join the outputs into a tuple (spaCy's
+    // EntityLinker.v2 graph roots its chain with
+    // `tuple(chain(tok2vec, list2ragged), span_maker)`).
+    if let Some(inner) = unwrap_name(name, "tuple(") {
+        let max_k = blob.nodes.len().saturating_sub(next).min(16);
+        for k in 2..=max_k {
+            if next + k > blob.nodes.len() {
+                break;
+            }
+            if join_blob_names(&blob.nodes[next..next + k], ", ") != inner {
+                continue;
+            }
+            let child_slots: Vec<usize> = (next..next + k).collect();
+            let mut deeper_queue = rest.to_vec();
+            deeper_queue.extend_from_slice(&child_slots);
+            let (mut layers, next2) = match build_queue(blob, &deeper_queue, next + k) {
+                Ok(r) => r,
+                Err(_) => continue,
+            };
+            if layers.len() < k {
+                continue;
+            }
+            let children = layers.split_off(layers.len() - k);
+            layers.insert(0, Layer::Tuple(children));
+            return Ok((layers, next2));
+        }
+    }
+
     // Single-child wrappers: the child occupies slot `next` and is popped
     // after `rest` (BFS tail), so its layer comes back as the deeper call's
     // last entry.
-    for (prefix, wrap) in [("with_array(", 0usize), ("residual(", 1usize)] {
+    for (prefix, wrap) in [("with_array(", 0usize), ("residual(", 1usize), ("with_getitem(", 2usize)] {
         if let Some(inner) = unwrap_name(name, prefix) {
             if next >= blob.nodes.len() || blob.nodes[next].name != inner {
                 return Err(Error::BadModel(format!(
@@ -483,11 +512,33 @@ fn build_queue(
                         pad,
                     }
                 }
-                _ => Layer::Residual(Box::new(child)),
+                1 => Layer::Residual(Box::new(child)),
+                _ => Layer::WithGetItem {
+                    // attrs {"idx": int} (thinc with_getitem.v1); spancat
+                    // roots use 0 (the docs side of the (docs, spans) tuple)
+                    idx: info.attr_i64("idx").unwrap_or(0).max(0) as usize,
+                    inner: Box::new(child),
+                },
             };
             layers.insert(0, layer);
             return Ok((layers, next2));
         }
+    }
+
+    // spacy-curated-transformers `LastTransformerLayerListener.v1`
+    // (en_core_web_trf et al.): custom-named SINGLE-CHILD wrappers — the
+    // listener's subtree (with_ragged_last_layer -> reduce_mean) occupies
+    // the following slots, so each of these must consume its child slot to
+    // keep the siblings' slot pointers aligned. Inference semantics for
+    // both: passthrough for the shared upstream tensor fed by the pipeline
+    // seam (the pooling subtree is a no-op consumer at inference).
+    if name == "last_transformer_layer_listener" || name == "with_ragged_last_layer" {
+        let mut deeper_queue = rest.to_vec();
+        deeper_queue.push(next);
+        let (mut layers, next2) = build_queue(blob, &deeper_queue, next + 1)?;
+        layers.pop();
+        layers.insert(0, Layer::Nop);
+        return Ok((layers, next2));
     }
 
     // spaCy TransitionModel root: [tok2vec chain, precomputable_affine, upper?]
@@ -628,6 +679,15 @@ fn build_leaf(info: &NodeBlob) -> Result<Layer> {
         "extract_features" => Ok(Layer::ExtractFeatures {
             columns: info.attr_str_list("columns").unwrap_or_default(),
         }),
+        // spaCy span_maker (ml/models/entity_linker.py): produces the
+        // per-entity (start, end) token table from doc.ents + doc.sents with
+        // the attrs["n_sents"] window. It reads Doc objects, so its forward
+        // cannot run over raw feature ids — the pipeline seam precomputes
+        // the table and normalizes the loaded graph to the spancat
+        // (docs, spans) tuple shape (see spacy-pipeline entity_linker).
+        "span_maker" => Ok(Layer::SpanMaker {
+            n_sents: info.attr_i64("n_sents").unwrap_or(0).max(0) as usize,
+        }),
         "list2ragged" => Ok(Layer::List2Ragged),
         "ragged2list" => Ok(Layer::Ragged2List),
         "list2array" => Ok(Layer::List2Array),
@@ -698,12 +758,37 @@ fn build_leaf(info: &NodeBlob) -> Result<Layer> {
             let b = params("b")?.to_f32_vec()?;
             Ok(Layer::Linear { w, b })
         }
+        "static_vectors" => {
+            // spaCy `spacy/ml/staticvectors.py::StaticVectors`: params W
+            // (nO, nM), dims {nO, nM}, attrs {key_attr, dropout_rate}. The
+            // vectors table is runtime state (docs[0].vocab.vectors), so it
+            // is hydrated after load via `Layer::set_static_vectors`.
+            let w = params("W")?.to_array2()?;
+            Ok(Layer::StaticVectors {
+                nO: info.dim("nO").unwrap_or(w.nrows()),
+                nM: info.dim("nM").unwrap_or(w.ncols()),
+                w,
+                vectors: None,
+                orth_column: None,
+            })
+        }
         "softmax" => Ok(Layer::Softmax {
             w: params("W")?.to_array2()?,
             b: params("b")?.to_f32_vec()?,
             normalize: info.attr_bool("softmax_normalize").unwrap_or(true),
             temperature: info.attr_f64("softmax_temperature").unwrap_or(1.0) as f32,
         }),
+        // thinc Logistic.v1 / sigmoid_activation (no params)
+        "logistic" | "sigmoid_activation" => Ok(Layer::Logistic),
+        // thinc pooling layers (no params)
+        "reduce_first" => Ok(Layer::ReduceFirst),
+        "reduce_last" => Ok(Layer::ReduceLast),
+        "reduce_mean" => Ok(Layer::ReduceMean),
+        "reduce_max" => Ok(Layer::ReduceMax),
+        // spaCy spacy/ml/extract_spans.py (no params)
+        "extract_spans" => Ok(Layer::ExtractSpans),
+        // spaCy span_finder flattener() — Model("Flattener", ...)
+        "Flattener" => Ok(Layer::Flattener),
         "precomputable_affine" => {
             let w_raw = params("W")?;
             let n_i = info

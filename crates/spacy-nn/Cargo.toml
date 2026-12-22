@@ -6,6 +6,7 @@ license.workspace = true
 
 [dependencies]
 spacy-strings = { workspace = true }
+spacy-vectors = { workspace = true }
 ndarray = { workspace = true }
 ndarray-npy = { workspace = true }
 zip = { workspace = true }
