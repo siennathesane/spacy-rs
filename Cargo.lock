@@ -3533,7 +3533,7 @@ dependencies = [
 
 [[package]]
 name = "spacy"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "clap",
  "fancy-regex",
@@ -3548,7 +3548,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-core"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "elsa",
  "fancy-regex",
@@ -3561,7 +3561,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-el"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "serde_json",
  "spacy-core",
@@ -3570,7 +3570,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-matcher"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "fancy-regex",
  "rmp-serde",
@@ -3582,7 +3582,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-nn"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "ndarray",
  "ndarray-npy",
@@ -3595,7 +3595,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-pipeline"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "fancy-regex",
  "ndarray",
@@ -3616,7 +3616,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-pymorphy"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "serde_json",
  "unicode-general-category",
@@ -3624,7 +3624,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-strings"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "elsa",
  "serde_json",
@@ -3632,7 +3632,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-syntax"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "ndarray",
  "serde",
@@ -3643,7 +3643,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-tokenizer"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "fancy-regex",
  "serde_json",
@@ -3652,7 +3652,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-trf"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "burn",
  "ndarray",
@@ -3666,7 +3666,7 @@ dependencies = [
 
 [[package]]
 name = "spacy-vectors"
-version = "0.1.0"
+version = "3.8.21"
 dependencies = [
  "ndarray",
  "ndarray-npy",
